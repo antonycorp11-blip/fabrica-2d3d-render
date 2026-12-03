@@ -1,0 +1,1001 @@
+{
+  "titulo": "Saímos no Apocalipse Usando um Zumbi de Disfarce",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 52.46,
+  "scenes": [
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.496,
+            0,
+            -0.2
+          ],
+          "expressao": "orgulhoso",
+          "pose": "apontando_cima",
+          "animacao": "comemoracao_salto",
+          "overlay": "nenhum",
+          "itemMao": "cafeteira",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.93,
+            0,
+            -0.4
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.8,
+          2.5,
+          5.8
+        ],
+        "alvo": [
+          -0.2,
+          1.9,
+          -2.2
+        ],
+        "fov": 47
+      },
+      "id": "b031_c01_mercadinho_noite",
+      "start": 0.0,
+      "end": 7.241
+    },
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "impacto_shake",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.62,
+            0,
+            0.1
+          ],
+          "expressao": "choque",
+          "pose": "caindo_susto",
+          "animacao": "susto_panico_impacto",
+          "overlay": "exclamacao",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.744,
+            0,
+            -0.3
+          ],
+          "expressao": "choque",
+          "pose": "idle_respirando",
+          "animacao": "tremor_raiva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.3,
+          5.5
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -1.5
+        ],
+        "fov": 48
+      },
+      "vfx": [
+        "linhas_velocidade"
+      ],
+      "id": "b031_c02_mercadinho_noite",
+      "start": 7.241,
+      "end": 13.758
+    },
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "handheld_tensao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "zumbi_corredor",
+          "pos": [
+            -1.05,
+            0,
+            -2.8
+          ],
+          "expressao": "raiva_extrema",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "veia_raiva",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -0.62,
+            0,
+            -1.2
+          ]
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.124,
+            0,
+            -0.5
+          ],
+          "expressao": "determinado",
+          "pose": "comemorando_y",
+          "animacao": "aceno_energetico",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -0.248,
+            0,
+            -0.4
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.05,
+            0,
+            0.6
+          ],
+          "expressao": "panico",
+          "pose": "maos_cabeca_panico",
+          "animacao": "tremor_raiva",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.4,
+          2.45,
+          5.8
+        ],
+        "alvo": [
+          -0.5,
+          1.85,
+          -2.0
+        ],
+        "fov": 48
+      },
+      "id": "b032_c01_mercadinho_noite",
+      "start": 13.758,
+      "end": 26.741
+    },
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.186,
+            0,
+            0.1
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "apontando_frente",
+          "animacao": "aceno_energetico",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          1.0,
+          2.15,
+          4.0
+        ],
+        "alvo": [
+          -0.3,
+          1.9,
+          0.1
+        ],
+        "fov": 44
+      },
+      "id": "b033_c01_mercadinho_noite",
+      "start": 26.741,
+      "end": 33.061
+    },
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "zumbi_corredor",
+          "pos": [
+            -1.05,
+            0,
+            -2.4
+          ],
+          "expressao": "choque",
+          "pose": "caindo_susto",
+          "animacao": "tremor_raiva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.372,
+            0,
+            0.2
+          ],
+          "expressao": "alegria_plena",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            0.992,
+            0,
+            0.9
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.248,
+            0,
+            0.5
+          ],
+          "expressao": "gritando",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "cafeteira",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.05,
+            0,
+            1.1
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.4,
+          2.4,
+          5.8
+        ],
+        "alvo": [
+          0.2,
+          1.8,
+          -1.5
+        ],
+        "fov": 48
+      },
+      "id": "b034_c01_mercadinho_noite",
+      "start": 33.061,
+      "end": 40.344
+    },
+    {
+      "cenario": "rua_bairro_apocalipse",
+      "camera": "handheld_tensao",
+      "transicao": "whip_pan_horizontal",
+      "personagens": [
+        {
+          "personagem": "zumbi_corredor",
+          "pos": [
+            -1.05,
+            0,
+            -2.0
+          ],
+          "expressao": "raiva_extrema",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.88,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -1.05,
+            0,
+            -1.0
+          ]
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.744,
+            0,
+            0.5
+          ],
+          "expressao": "choque",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            0.868,
+            0,
+            0.6
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.124,
+            0,
+            0.9
+          ],
+          "expressao": "panico",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.05,
+            0,
+            0.9
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.5,
+          6.8
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -2.2
+        ],
+        "fov": 48
+      },
+      "vfx": [
+        "linhas_velocidade"
+      ],
+      "id": "b034_c02_rua_bairro_apocalipse",
+      "start": 40.344,
+      "end": 47.628
+    },
+    {
+      "cenario": "quintal_bunker_noite",
+      "camera": "contra_plongee_epico",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.868,
+            0,
+            0.2
+          ],
+          "expressao": "choque",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            0.186,
+            0,
+            -0.2
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.124,
+            0,
+            0.6
+          ],
+          "expressao": "gritando",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            0.744,
+            0,
+            -0.1
+          ]
+        }
+      ],
+      "cenarioOpts": {
+        "aberto": true
+      },
+      "cameraOpts": {
+        "pos": [
+          -1.4,
+          1.4,
+          5.2
+        ],
+        "alvo": [
+          0.4,
+          1.8,
+          -1.0
+        ],
+        "fov": 48
+      },
+      "id": "b035_c01_quintal_bunker_noite",
+      "start": 47.628,
+      "end": 52.46,
+      "badge": {
+        "icone": "🎬",
+        "texto": "EP COMPLETO NO CANAL!",
+        "x": 0.5,
+        "y": 0.12,
+        "tamanho": 38
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.0,
+      "end": 0.569,
+      "text": "Tony arrancou"
+    },
+    {
+      "start": 0.569,
+      "end": 1.139,
+      "text": "fuzível sem"
+    },
+    {
+      "start": 1.139,
+      "end": 1.708,
+      "text": "barulho"
+    },
+    {
+      "start": 1.708,
+      "end": 2.088,
+      "text": "nenhum e"
+    },
+    {
+      "start": 2.088,
+      "end": 2.468,
+      "text": "guardou no"
+    },
+    {
+      "start": 2.468,
+      "end": 2.848,
+      "text": "bolso."
+    },
+    {
+      "start": 3.268,
+      "end": 3.728,
+      "text": "Só faltava"
+    },
+    {
+      "start": 3.728,
+      "end": 4.188,
+      "text": "o café."
+    },
+    {
+      "start": 4.728,
+      "end": 5.155,
+      "text": "Ele esticou"
+    },
+    {
+      "start": 5.155,
+      "end": 5.581,
+      "text": "o braço"
+    },
+    {
+      "start": 5.581,
+      "end": 6.008,
+      "text": "na ponta"
+    },
+    {
+      "start": 6.008,
+      "end": 6.428,
+      "text": "dos pés,"
+    },
+    {
+      "start": 6.908,
+      "end": 7.641,
+      "text": "encostando o"
+    },
+    {
+      "start": 7.641,
+      "end": 8.375,
+      "text": "pacote e"
+    },
+    {
+      "start": 8.375,
+      "end": 9.108,
+      "text": "esbarrou numa"
+    },
+    {
+      "start": 9.108,
+      "end": 9.768,
+      "text": "pirâmide inteira"
+    },
+    {
+      "start": 9.768,
+      "end": 10.428,
+      "text": "de latas"
+    },
+    {
+      "start": 10.428,
+      "end": 11.088,
+      "text": "de milho"
+    },
+    {
+      "start": 11.088,
+      "end": 11.328,
+      "text": "verde."
+    },
+    {
+      "start": 11.908,
+      "end": 12.341,
+      "text": "O estrondo"
+    },
+    {
+      "start": 12.341,
+      "end": 12.775,
+      "text": "equilibrou pelo"
+    },
+    {
+      "start": 12.775,
+      "end": 13.208,
+      "text": "quarteiro"
+    },
+    {
+      "start": 13.208,
+      "end": 13.508,
+      "text": "inteiro."
+    },
+    {
+      "start": 13.758,
+      "end": 14.236,
+      "text": "Do corredor"
+    },
+    {
+      "start": 14.236,
+      "end": 14.713,
+      "text": "escuro dos"
+    },
+    {
+      "start": 14.713,
+      "end": 15.191,
+      "text": "fundos, um"
+    },
+    {
+      "start": 15.191,
+      "end": 15.644,
+      "text": "zumbi corredor"
+    },
+    {
+      "start": 15.644,
+      "end": 16.098,
+      "text": "disparou em"
+    },
+    {
+      "start": 16.098,
+      "end": 16.551,
+      "text": "alta"
+    },
+    {
+      "start": 16.551,
+      "end": 17.071,
+      "text": "velocidade direto"
+    },
+    {
+      "start": 17.071,
+      "end": 17.591,
+      "text": "na direção"
+    },
+    {
+      "start": 17.591,
+      "end": 18.111,
+      "text": "do Tony."
+    },
+    {
+      "start": 18.531,
+      "end": 18.851,
+      "text": "Não dava"
+    },
+    {
+      "start": 18.851,
+      "end": 19.171,
+      "text": "tempo de"
+    },
+    {
+      "start": 19.171,
+      "end": 19.491,
+      "text": "chegar na"
+    },
+    {
+      "start": 19.491,
+      "end": 19.731,
+      "text": "porta."
+    },
+    {
+      "start": 20.131,
+      "end": 20.644,
+      "text": "Tony ficou"
+    },
+    {
+      "start": 20.644,
+      "end": 21.158,
+      "text": "encorralado atrás"
+    },
+    {
+      "start": 21.158,
+      "end": 21.671,
+      "text": "do balcão"
+    },
+    {
+      "start": 21.671,
+      "end": 22.051,
+      "text": "do caixa."
+    },
+    {
+      "start": 22.491,
+      "end": 22.991,
+      "text": "Mas antes"
+    },
+    {
+      "start": 22.991,
+      "end": 23.491,
+      "text": "que a"
+    },
+    {
+      "start": 23.491,
+      "end": 23.991,
+      "text": "criatura pulasse,"
+    },
+    {
+      "start": 24.331,
+      "end": 24.678,
+      "text": "Pedrinho entrou"
+    },
+    {
+      "start": 24.678,
+      "end": 25.024,
+      "text": "bem no"
+    },
+    {
+      "start": 25.024,
+      "end": 25.371,
+      "text": "meio do"
+    },
+    {
+      "start": 25.371,
+      "end": 25.931,
+      "text": "corredor, abrindo"
+    },
+    {
+      "start": 25.931,
+      "end": 26.491,
+      "text": "os braços."
+    },
+    {
+      "start": 26.741,
+      "end": 28.836,
+      "text": "Ei, amigão,",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 29.476,
+      "end": 30.196,
+      "text": "a fila",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 30.196,
+      "end": 30.916,
+      "text": "do pão",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 30.916,
+      "end": 31.636,
+      "text": "francês é",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 31.636,
+      "end": 32.196,
+      "text": "lá nos",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 32.196,
+      "end": 32.756,
+      "text": "fundos.",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 33.063,
+      "end": 33.583,
+      "text": "O corredor"
+    },
+    {
+      "start": 33.583,
+      "end": 34.103,
+      "text": "freou o"
+    },
+    {
+      "start": 34.103,
+      "end": 34.623,
+      "text": "confuso por"
+    },
+    {
+      "start": 34.623,
+      "end": 35.163,
+      "text": "dois segundos,"
+    },
+    {
+      "start": 35.163,
+      "end": 35.703,
+      "text": "o tempo"
+    },
+    {
+      "start": 35.703,
+      "end": 36.243,
+      "text": "exato para"
+    },
+    {
+      "start": 36.243,
+      "end": 36.616,
+      "text": "o Pedrinho"
+    },
+    {
+      "start": 36.616,
+      "end": 36.99,
+      "text": "empurrar um"
+    },
+    {
+      "start": 36.99,
+      "end": 37.363,
+      "text": "carrinho de"
+    },
+    {
+      "start": 37.363,
+      "end": 37.773,
+      "text": "compras na"
+    },
+    {
+      "start": 37.773,
+      "end": 38.183,
+      "text": "frente dele."
+    },
+    {
+      "start": 38.703,
+      "end": 39.116,
+      "text": "Só que"
+    },
+    {
+      "start": 39.116,
+      "end": 39.53,
+      "text": "o carrinho"
+    },
+    {
+      "start": 39.53,
+      "end": 39.943,
+      "text": "bateu na"
+    },
+    {
+      "start": 39.943,
+      "end": 40.463,
+      "text": "vitrine e"
+    },
+    {
+      "start": 40.463,
+      "end": 40.983,
+      "text": "disparou o"
+    },
+    {
+      "start": 40.983,
+      "end": 41.503,
+      "text": "alarme da"
+    },
+    {
+      "start": 41.503,
+      "end": 42.103,
+      "text": "loja inteira."
+    },
+    {
+      "start": 42.583,
+      "end": 42.896,
+      "text": "A rua"
+    },
+    {
+      "start": 42.896,
+      "end": 43.21,
+      "text": "acordou na"
+    },
+    {
+      "start": 43.21,
+      "end": 43.523,
+      "text": "hora."
+    },
+    {
+      "start": 43.983,
+      "end": 44.43,
+      "text": "Tony agarrou"
+    },
+    {
+      "start": 44.43,
+      "end": 44.876,
+      "text": "o braço"
+    },
+    {
+      "start": 44.876,
+      "end": 45.323,
+      "text": "do Pedrinho"
+    },
+    {
+      "start": 45.323,
+      "end": 45.876,
+      "text": "e disparou"
+    },
+    {
+      "start": 45.876,
+      "end": 46.43,
+      "text": "pelo asfalto"
+    },
+    {
+      "start": 46.43,
+      "end": 46.983,
+      "text": "em direção"
+    },
+    {
+      "start": 46.983,
+      "end": 47.423,
+      "text": "ao Bunker."
+    },
+    {
+      "start": 47.688,
+      "end": 48.568,
+      "text": "Corre, Pedrinho.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 48.868,
+      "end": 49.201,
+      "text": "Eu nunca",
+      "speaker": "TONY"
+    },
+    {
+      "start": 49.201,
+      "end": 49.535,
+      "text": "pensei que",
+      "speaker": "TONY"
+    },
+    {
+      "start": 49.535,
+      "end": 49.868,
+      "text": "ia gritar",
+      "speaker": "TONY"
+    },
+    {
+      "start": 49.868,
+      "end": 50.258,
+      "text": "isso pro",
+      "speaker": "TONY"
+    },
+    {
+      "start": 50.258,
+      "end": 50.648,
+      "text": "morto vivo.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 50.868,
+      "end": 51.458,
+      "text": "Mas acelera",
+      "speaker": "TONY"
+    },
+    {
+      "start": 51.458,
+      "end": 52.048,
+      "text": "essa perna.",
+      "speaker": "TONY"
+    }
+  ]
+}

@@ -1,0 +1,843 @@
+{
+  "titulo": "As 3 Regras para Morar com um Zumbi no Bunker",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 51.42,
+  "scenes": [
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.93,
+            0,
+            -0.2
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "chave_bunker",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.496,
+            0,
+            0.2
+          ],
+          "expressao": "panico",
+          "pose": "segurando_objeto",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "cafeteira",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.05,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.6,
+          2.3,
+          5.8
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -0.3
+        ],
+        "fov": 46
+      },
+      "id": "b007_c01_bunker_tony_interior",
+      "start": 0.0,
+      "end": 4.219
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.248,
+            0,
+            0.4
+          ],
+          "expressao": "gritando",
+          "pose": "segurando_objeto",
+          "animacao": "tremor_raiva",
+          "overlay": "suor_3gotas",
+          "itemMao": "cafeteira",
+          "falando": true,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -1.2,
+          2.15,
+          4.1
+        ],
+        "alvo": [
+          0.4,
+          1.95,
+          0.4
+        ],
+        "fov": 44
+      },
+      "id": "b008_c01_bunker_tony_interior",
+      "start": 4.219,
+      "end": 11.006
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.744,
+            0,
+            -0.1
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "chave_bunker",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.93,
+            0,
+            0.4
+          ],
+          "expressao": "choque",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "cafeteira",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.4,
+          2.3,
+          5.8
+        ],
+        "alvo": [
+          -0.2,
+          1.75,
+          -0.2
+        ],
+        "fov": 46
+      },
+      "id": "b009_c01_bunker_tony_interior",
+      "start": 11.006,
+      "end": 19.251
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.248,
+            0,
+            0.2
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "aceno_alto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          1.0,
+          2.1,
+          4.0
+        ],
+        "alvo": [
+          -0.4,
+          1.9,
+          0.2
+        ],
+        "fov": 44
+      },
+      "id": "b010_c01_bunker_tony_interior",
+      "start": 19.251,
+      "end": 28.321
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.868,
+            0,
+            -0.2
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.868,
+            0,
+            0.3
+          ],
+          "expressao": "entediado",
+          "pose": "maos_cintura",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.4,
+          2.35,
+          5.9
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -0.2
+        ],
+        "fov": 46
+      },
+      "id": "b011_c01_bunker_tony_interior",
+      "start": 28.321,
+      "end": 36.116
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cameraOpts": {
+        "pos": [
+          -0.5,
+          2.3,
+          4.4
+        ],
+        "alvo": [
+          2.2,
+          1.9,
+          -2.5
+        ],
+        "fov": 42
+      },
+      "id": "b011_c02_bunker_tony_interior",
+      "start": 36.116,
+      "end": 42.351
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "impacto_shake",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.992,
+            0,
+            -0.2
+          ],
+          "expressao": "raiva_extrema",
+          "pose": "correndo",
+          "animacao": "tremor_raiva",
+          "overlay": "veia_raiva",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -0.062,
+            0,
+            0.1
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.744,
+            0,
+            0.3
+          ],
+          "expressao": "panico",
+          "pose": "caindo_susto",
+          "animacao": "susto_panico_impacto",
+          "overlay": "exclamacao",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.05,
+            0,
+            0.6
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.2,
+          5.8
+        ],
+        "alvo": [
+          0.2,
+          1.8,
+          0.0
+        ],
+        "fov": 47
+      },
+      "vfx": [
+        "linhas_velocidade"
+      ],
+      "id": "b012_c01_bunker_tony_interior",
+      "start": 42.351,
+      "end": 51.42,
+      "badge": {
+        "icone": "🎬",
+        "texto": "EP COMPLETO NO CANAL!",
+        "x": 0.5,
+        "y": 0.12,
+        "tamanho": 38
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.0,
+      "end": 0.485,
+      "text": "Tony recuou"
+    },
+    {
+      "start": 0.485,
+      "end": 0.969,
+      "text": "até encostar"
+    },
+    {
+      "start": 0.969,
+      "end": 1.454,
+      "text": "na escada"
+    },
+    {
+      "start": 1.454,
+      "end": 1.961,
+      "text": "de aço,"
+    },
+    {
+      "start": 1.961,
+      "end": 2.467,
+      "text": "segurando a"
+    },
+    {
+      "start": 2.467,
+      "end": 2.974,
+      "text": "cafeteira como"
+    },
+    {
+      "start": 2.974,
+      "end": 3.321,
+      "text": "se fosse"
+    },
+    {
+      "start": 3.321,
+      "end": 3.667,
+      "text": "uma espada"
+    },
+    {
+      "start": 3.667,
+      "end": 4.014,
+      "text": "medieval."
+    },
+    {
+      "start": 4.219,
+      "end": 4.779,
+      "text": "Fica longe,",
+      "speaker": "TONY"
+    },
+    {
+      "start": 4.779,
+      "end": 5.339,
+      "text": "Pedrinho.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 5.559,
+      "end": 5.872,
+      "text": "Não dá",
+      "speaker": "TONY"
+    },
+    {
+      "start": 5.872,
+      "end": 6.186,
+      "text": "mais um",
+      "speaker": "TONY"
+    },
+    {
+      "start": 6.186,
+      "end": 6.499,
+      "text": "passo.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 6.919,
+      "end": 7.312,
+      "text": "Eu fiz",
+      "speaker": "TONY"
+    },
+    {
+      "start": 7.312,
+      "end": 7.706,
+      "text": "três aulas",
+      "speaker": "TONY"
+    },
+    {
+      "start": 7.706,
+      "end": 8.099,
+      "text": "de karate",
+      "speaker": "TONY"
+    },
+    {
+      "start": 8.099,
+      "end": 8.666,
+      "text": "pelo YouTube",
+      "speaker": "TONY"
+    },
+    {
+      "start": 8.666,
+      "end": 9.232,
+      "text": "e não",
+      "speaker": "TONY"
+    },
+    {
+      "start": 9.232,
+      "end": 9.799,
+      "text": "tenho medo",
+      "speaker": "TONY"
+    },
+    {
+      "start": 9.799,
+      "end": 10.106,
+      "text": "de usar",
+      "speaker": "TONY"
+    },
+    {
+      "start": 10.106,
+      "end": 10.412,
+      "text": "-se a",
+      "speaker": "TONY"
+    },
+    {
+      "start": 10.412,
+      "end": 10.719,
+      "text": "cafeteira.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 11.006,
+      "end": 11.698,
+      "text": "Em vez"
+    },
+    {
+      "start": 11.698,
+      "end": 12.389,
+      "text": "de avançar"
+    },
+    {
+      "start": 12.389,
+      "end": 13.081,
+      "text": "rosnando, Pedrinho"
+    },
+    {
+      "start": 13.081,
+      "end": 13.601,
+      "text": "parou, colocou"
+    },
+    {
+      "start": 13.601,
+      "end": 14.121,
+      "text": "a chave"
+    },
+    {
+      "start": 14.121,
+      "end": 14.641,
+      "text": "reserva"
+    },
+    {
+      "start": 14.641,
+      "end": 15.181,
+      "text": "direitinho em"
+    },
+    {
+      "start": 15.181,
+      "end": 15.721,
+      "text": "cima da"
+    },
+    {
+      "start": 15.721,
+      "end": 16.261,
+      "text": "mesa e"
+    },
+    {
+      "start": 16.261,
+      "end": 16.594,
+      "text": "olhou para"
+    },
+    {
+      "start": 16.594,
+      "end": 16.928,
+      "text": "a cafeteira"
+    },
+    {
+      "start": 16.928,
+      "end": 17.261,
+      "text": "com uma"
+    },
+    {
+      "start": 17.261,
+      "end": 17.654,
+      "text": "cara de"
+    },
+    {
+      "start": 17.654,
+      "end": 18.048,
+      "text": "quem não"
+    },
+    {
+      "start": 18.048,
+      "end": 18.441,
+      "text": "dormia há"
+    },
+    {
+      "start": 18.441,
+      "end": 19.001,
+      "text": "uma semana."
+    },
+    {
+      "start": 19.251,
+      "end": 20.551,
+      "text": "Calma, Tony,",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 21.191,
+      "end": 21.898,
+      "text": "eu só",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 21.898,
+      "end": 22.604,
+      "text": "vim devolver",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 22.604,
+      "end": 23.311,
+      "text": "sua chave",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 23.311,
+      "end": 25.671,
+      "text": "e…",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 25.671,
+      "end": 26.451,
+      "text": "esse café",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 26.451,
+      "end": 27.231,
+      "text": "aí é",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 27.231,
+      "end": 28.011,
+      "text": "sem açúcar?",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 28.321,
+      "end": 28.809,
+      "text": "Tony ficou"
+    },
+    {
+      "start": 28.809,
+      "end": 29.296,
+      "text": "cinco segundos"
+    },
+    {
+      "start": 29.296,
+      "end": 29.784,
+      "text": "congelado."
+    },
+    {
+      "start": 30.204,
+      "end": 30.777,
+      "text": "Aqueles zumbis"
+    },
+    {
+      "start": 30.777,
+      "end": 31.351,
+      "text": "não só"
+    },
+    {
+      "start": 31.351,
+      "end": 31.924,
+      "text": "sabiam abrir"
+    },
+    {
+      "start": 31.924,
+      "end": 32.517,
+      "text": "fechadura, como"
+    },
+    {
+      "start": 32.517,
+      "end": 33.111,
+      "text": "ainda tinha"
+    },
+    {
+      "start": 33.111,
+      "end": 33.704,
+      "text": "restrição"
+    },
+    {
+      "start": 33.704,
+      "end": 34.244,
+      "text": "a alimentar."
+    },
+    {
+      "start": 35.784,
+      "end": 36.311,
+      "text": "Mas antes"
+    },
+    {
+      "start": 36.311,
+      "end": 36.837,
+      "text": "que ele"
+    },
+    {
+      "start": 36.837,
+      "end": 37.364,
+      "text": "relaxasse demais,"
+    },
+    {
+      "start": 37.904,
+      "end": 38.337,
+      "text": "o micro"
+    },
+    {
+      "start": 38.337,
+      "end": 38.771,
+      "text": "-ondas do"
+    },
+    {
+      "start": 38.771,
+      "end": 39.204,
+      "text": "bunker terminou"
+    },
+    {
+      "start": 39.204,
+      "end": 39.577,
+      "text": "de esquentar"
+    },
+    {
+      "start": 39.577,
+      "end": 39.951,
+      "text": "a água"
+    },
+    {
+      "start": 39.951,
+      "end": 40.324,
+      "text": "e soltou"
+    },
+    {
+      "start": 40.324,
+      "end": 40.797,
+      "text": "um bipiagudo"
+    },
+    {
+      "start": 40.797,
+      "end": 41.271,
+      "text": "com a"
+    },
+    {
+      "start": 41.271,
+      "end": 41.744,
+      "text": "luz vermelha"
+    },
+    {
+      "start": 41.744,
+      "end": 42.144,
+      "text": "piscando."
+    },
+    {
+      "start": 42.351,
+      "end": 42.846,
+      "text": "Na mesma"
+    },
+    {
+      "start": 42.846,
+      "end": 43.341,
+      "text": "fração de"
+    },
+    {
+      "start": 43.341,
+      "end": 43.836,
+      "text": "segundo, o"
+    },
+    {
+      "start": 43.836,
+      "end": 44.329,
+      "text": "rosto educado"
+    },
+    {
+      "start": 44.329,
+      "end": 44.823,
+      "text": "do Pedrinho"
+    },
+    {
+      "start": 44.823,
+      "end": 45.316,
+      "text": "desapareceu."
+    },
+    {
+      "start": 45.916,
+      "end": 46.349,
+      "text": "Os olhos"
+    },
+    {
+      "start": 46.349,
+      "end": 46.783,
+      "text": "dele travaram"
+    },
+    {
+      "start": 46.783,
+      "end": 47.216,
+      "text": "no brilho"
+    },
+    {
+      "start": 47.216,
+      "end": 47.636,
+      "text": "vermelho."
+    },
+    {
+      "start": 47.636,
+      "end": 48.309,
+      "text": "As mãos"
+    },
+    {
+      "start": 48.309,
+      "end": 48.983,
+      "text": "levantaram e"
+    },
+    {
+      "start": 48.983,
+      "end": 49.656,
+      "text": "ele avançou"
+    },
+    {
+      "start": 49.656,
+      "end": 50.076,
+      "text": "na direção"
+    },
+    {
+      "start": 50.076,
+      "end": 50.496,
+      "text": "da mesa,"
+    },
+    {
+      "start": 50.496,
+      "end": 50.916,
+      "text": "derrubando a"
+    },
+    {
+      "start": 50.916,
+      "end": 51.256,
+      "text": "caneca."
+    }
+  ]
+}

@@ -1,0 +1,6043 @@
+{
+  "titulo": "Trancado no Bunker com Meu Vizinho Zumbi | Ep. 01 | A Chave Reserva",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 501.08,
+  "vozes": {
+    "NARRADOR": "Puck",
+    "TONY": "Fenrir",
+    "PEDRINHO": "Charon",
+    "RADIO": "Kore"
+  },
+  "scenes": [
+    {
+      "cenario": "quarto_tony_noite",
+      "camera": "contra_plongee_epico",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.55,
+            1.52,
+            -5.0
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "comemorando_y",
+          "animacao": "tremor_raiva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.88,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "janelaCamadaReal": true,
+        "hora": "03:17"
+      },
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          1.95,
+          1.8
+        ],
+        "alvo": [
+          -0.1,
+          3.0,
+          -4.45
+        ],
+        "fov": 45
+      },
+      "id": "b001_c01_quarto_tony_noite",
+      "start": 0.2,
+      "end": 2.545,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "quarto_tony_noite",
+      "camera": "multi_plano_profundidade",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.55,
+            1.52,
+            -5.0
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "comemorando_y",
+          "animacao": "tremor_raiva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.88,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            1.3,
+            0,
+            1.1
+          ],
+          "expressao": "choque",
+          "pose": "caindo_susto",
+          "animacao": "tremor_raiva",
+          "overlay": "exclamacao",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.9,
+          "fase": 0,
+          "emFrenteFg": true
+        }
+      ],
+      "cenarioOpts": {
+        "janelaCamadaReal": true,
+        "hora": "03:17"
+      },
+      "cameraOpts": {
+        "pos": [
+          -1.2,
+          2.25,
+          5.4
+        ],
+        "alvo": [
+          0.1,
+          2.05,
+          -2.0
+        ],
+        "fov": 46
+      },
+      "id": "b001_c02_quarto_tony_noite",
+      "start": 2.545,
+      "end": 4.889,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "quarto_tony_noite",
+      "camera": "close_up_reacao",
+      "transicao": "zoom_punch",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            0.0,
+            0,
+            0.5
+          ],
+          "expressao": "panico",
+          "pose": "maos_cabeca_panico",
+          "animacao": "susto_panico_impacto",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "vfx": [
+        "linhas_velocidade"
+      ],
+      "id": "b001_c03_quarto_tony_noite",
+      "start": 4.889,
+      "end": 7.234,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "quarto_tony_noite",
+      "camera": "aereo_plongee",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -1.6,
+            0,
+            -0.3
+          ],
+          "expressao": "gritando",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.4,
+            0,
+            0.7
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.2,
+          6.2,
+          5.2
+        ],
+        "alvo": [
+          0.0,
+          1.2,
+          -1.2
+        ],
+        "fov": 48
+      },
+      "id": "b002_c01_quarto_tony_noite",
+      "start": 7.234,
+      "end": 8.995,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "sala_tv_tony",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "whip_pan_horizontal",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -1.7,
+            0,
+            0.7
+          ],
+          "expressao": "choque",
+          "pose": "segurando_objeto",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "controle_tv",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -0.8,
+            0,
+            0.4
+          ]
+        }
+      ],
+      "cenarioOpts": {
+        "manchete": "CORRAM TODOS!"
+      },
+      "cameraOpts": {
+        "pos": [
+          -3.4,
+          2.45,
+          5.2
+        ],
+        "alvo": [
+          0.4,
+          1.9,
+          -2.2
+        ],
+        "fov": 46
+      },
+      "id": "b002_c02_sala_tv_tony",
+      "start": 8.995,
+      "end": 11.197,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "sala_tv_tony",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cenarioOpts": {
+        "manchete": "APOCALIPSE ZUMBI"
+      },
+      "cameraOpts": {
+        "pos": [
+          0.5,
+          2.25,
+          1.6
+        ],
+        "alvo": [
+          0.5,
+          2.25,
+          -3.7
+        ],
+        "fov": 40
+      },
+      "id": "b002_c03_sala_tv_tony",
+      "start": 11.197,
+      "end": 13.398,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "sala_tv_tony",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cenarioOpts": {
+        "manchete": "FIM DO MUNDO"
+      },
+      "cameraOpts": {
+        "pos": [
+          0.4,
+          2.25,
+          1.3
+        ],
+        "alvo": [
+          0.5,
+          2.25,
+          -3.7
+        ],
+        "fov": 38
+      },
+      "id": "b003_c01_sala_tv_tony",
+      "start": 13.398,
+      "end": 20.908,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "sala_tv_tony",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.6,
+            0,
+            0.4
+          ],
+          "expressao": "malicia",
+          "pose": "bracos_cruzados",
+          "animacao": "respiracao_viva",
+          "overlay": "brilho_olhos",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          3.2,
+          2.4,
+          5.2
+        ],
+        "alvo": [
+          -0.3,
+          1.85,
+          -1.0
+        ],
+        "fov": 45
+      },
+      "id": "b004_c01_sala_tv_tony",
+      "start": 20.908,
+      "end": 24.546,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "quintal_bunker_noite",
+      "camera": "aereo_plongee",
+      "transicao": "whip_pan_vertical",
+      "personagens": [],
+      "cameraOpts": {
+        "pos": [
+          -1.2,
+          6.6,
+          5.4
+        ],
+        "alvo": [
+          0.7,
+          0.55,
+          -1.6
+        ],
+        "fov": 48
+      },
+      "id": "b004_c02_quintal_bunker_noite",
+      "start": 24.546,
+      "end": 28.183,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "cozinha_preparo_tony",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            1.1,
+            0,
+            -0.2
+          ],
+          "expressao": "orgulhoso",
+          "pose": "segurando_objeto",
+          "animacao": "entrada_pop_elastico",
+          "overlay": "nenhum",
+          "itemMao": "papel_higienico",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.8,
+          2.6,
+          5.8
+        ],
+        "alvo": [
+          0.2,
+          1.75,
+          -0.6
+        ],
+        "fov": 46
+      },
+      "id": "b004_c03_cozinha_preparo_tony",
+      "start": 28.183,
+      "end": 32.629,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "cozinha_preparo_tony",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.9,
+            0,
+            -0.2
+          ],
+          "expressao": "entediado",
+          "pose": "segurando_objeto",
+          "animacao": "apontar_enfase",
+          "overlay": "nenhum",
+          "itemMao": "cafeteira",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          3.0,
+          2.6,
+          5.8
+        ],
+        "alvo": [
+          -0.2,
+          1.85,
+          -0.4
+        ],
+        "fov": 46
+      },
+      "id": "b004_c04_cozinha_preparo_tony",
+      "start": 32.629,
+      "end": 37.075,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "quintal_bunker_noite",
+      "camera": "multi_plano_profundidade",
+      "transicao": "whip_pan_horizontal",
+      "personagens": [
+        {
+          "personagem": "zumbi_infectado",
+          "pos": [
+            -2.4,
+            0,
+            -3.5
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.88,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -1.6,
+            0,
+            -2.5
+          ]
+        },
+        {
+          "personagem": "zumbi_corredor",
+          "pos": [
+            2.2,
+            0,
+            -3.4
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.88,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.2,
+            0,
+            1.3
+          ],
+          "expressao": "suspeita",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "chave_bunker",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.2,
+            0,
+            0.7
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.0,
+          2.4,
+          6.2
+        ],
+        "alvo": [
+          0.3,
+          1.5,
+          -2.0
+        ],
+        "fov": 48
+      },
+      "id": "b005_c01_quintal_bunker_noite",
+      "start": 37.075,
+      "end": 40.967,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "quintal_bunker_noite",
+      "camera": "contra_plongee_epico",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.85,
+            0.2,
+            -0.4
+          ],
+          "expressao": "alegria_plena",
+          "pose": "comemorando_y",
+          "animacao": "comemoracao_salto",
+          "overlay": "nenhum",
+          "itemMao": "chave_bunker",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "aberto": true
+      },
+      "cameraOpts": {
+        "pos": [
+          -1.0,
+          1.25,
+          4.8
+        ],
+        "alvo": [
+          0.8,
+          2.0,
+          -1.2
+        ],
+        "fov": 47
+      },
+      "id": "b005_c02_quintal_bunker_noite",
+      "start": 40.967,
+      "end": 44.469,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "fade_dramatico",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.4,
+            0,
+            -0.2
+          ],
+          "expressao": "alivio",
+          "pose": "comemorando_y",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -3.0,
+          2.6,
+          5.8
+        ],
+        "alvo": [
+          0.2,
+          1.85,
+          -1.4
+        ],
+        "fov": 47
+      },
+      "id": "b005_c03_bunker_tony_interior",
+      "start": 44.469,
+      "end": 48.361,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cameraOpts": {
+        "pos": [
+          -0.1,
+          2.25,
+          4.9
+        ],
+        "alvo": [
+          -2.2,
+          1.5,
+          -0.3
+        ],
+        "fov": 46
+      },
+      "id": "b005_c04_bunker_tony_interior",
+      "start": 48.361,
+      "end": 51.864,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "pull_out_revelacao",
+      "transicao": "flash_branco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.45,
+            0,
+            -0.35
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "segurando_objeto",
+          "animacao": "aceno_energetico",
+          "overlay": "nenhum",
+          "itemMao": "caneca",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.45,
+            0,
+            0.35
+          ],
+          "expressao": "panico",
+          "pose": "maos_cabeca_panico",
+          "animacao": "susto_panico_impacto",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.4,
+          6.4
+        ],
+        "alvo": [
+          0.0,
+          1.75,
+          -0.3
+        ],
+        "fov": 48
+      },
+      "id": "b006_c01_bunker_tony_interior",
+      "start": 51.864,
+      "end": 58.328,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.35,
+            0,
+            -0.25
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "chave_bunker",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.4,
+            0,
+            0.3
+          ],
+          "expressao": "estresse_assimetrico",
+          "pose": "dor_costas",
+          "animacao": "tremor_raiva",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.2,
+          2.35,
+          6.0
+        ],
+        "alvo": [
+          0.0,
+          1.75,
+          -0.4
+        ],
+        "fov": 46
+      },
+      "id": "b006_c02_bunker_tony_interior",
+      "start": 58.328,
+      "end": 65.438,
+      "capitulo": {
+        "dia": "03:17",
+        "titulo": "A INVASÃO NA JANELA",
+        "cor": "#FACC15"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.5,
+            0,
+            -0.2
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "chave_bunker",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.8,
+            0,
+            0.2
+          ],
+          "expressao": "panico",
+          "pose": "segurando_objeto",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "cafeteira",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.8,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.6,
+          2.3,
+          5.8
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -0.3
+        ],
+        "fov": 46
+      },
+      "id": "b007_c01_bunker_tony_interior",
+      "start": 65.438,
+      "end": 69.657,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.4,
+            0,
+            0.4
+          ],
+          "expressao": "gritando",
+          "pose": "segurando_objeto",
+          "animacao": "tremor_raiva",
+          "overlay": "suor_3gotas",
+          "itemMao": "cafeteira",
+          "falando": true,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -1.2,
+          2.15,
+          4.1
+        ],
+        "alvo": [
+          0.4,
+          1.95,
+          0.4
+        ],
+        "fov": 44
+      },
+      "id": "b008_c01_bunker_tony_interior",
+      "start": 69.657,
+      "end": 76.444,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.2,
+            0,
+            -0.1
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "chave_bunker",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.5,
+            0,
+            0.4
+          ],
+          "expressao": "choque",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "cafeteira",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.4,
+          2.3,
+          5.8
+        ],
+        "alvo": [
+          -0.2,
+          1.75,
+          -0.2
+        ],
+        "fov": 46
+      },
+      "id": "b009_c01_bunker_tony_interior",
+      "start": 76.444,
+      "end": 84.689,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.4,
+            0,
+            0.2
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "aceno_alto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          1.0,
+          2.1,
+          4.0
+        ],
+        "alvo": [
+          -0.4,
+          1.9,
+          0.2
+        ],
+        "fov": 44
+      },
+      "id": "b010_c01_bunker_tony_interior",
+      "start": 84.689,
+      "end": 93.759,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.4,
+            0,
+            -0.2
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.4,
+            0,
+            0.3
+          ],
+          "expressao": "entediado",
+          "pose": "maos_cintura",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.4,
+          2.35,
+          5.9
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -0.2
+        ],
+        "fov": 46
+      },
+      "id": "b011_c01_bunker_tony_interior",
+      "start": 93.759,
+      "end": 101.554,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cameraOpts": {
+        "pos": [
+          -0.5,
+          2.3,
+          4.4
+        ],
+        "alvo": [
+          2.2,
+          1.9,
+          -2.5
+        ],
+        "fov": 42
+      },
+      "id": "b011_c02_bunker_tony_interior",
+      "start": 101.554,
+      "end": 107.789,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "impacto_shake",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.6,
+            0,
+            -0.2
+          ],
+          "expressao": "raiva_extrema",
+          "pose": "correndo",
+          "animacao": "tremor_raiva",
+          "overlay": "veia_raiva",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -0.1,
+            0,
+            0.1
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.2,
+            0,
+            0.3
+          ],
+          "expressao": "panico",
+          "pose": "caindo_susto",
+          "animacao": "susto_panico_impacto",
+          "overlay": "exclamacao",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            2.0,
+            0,
+            0.6
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.2,
+          5.8
+        ],
+        "alvo": [
+          0.2,
+          1.8,
+          0.0
+        ],
+        "fov": 47
+      },
+      "vfx": [
+        "linhas_velocidade"
+      ],
+      "id": "b012_c01_bunker_tony_interior",
+      "start": 107.789,
+      "end": 116.856,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.6,
+            0,
+            -0.3
+          ],
+          "expressao": "alivio",
+          "pose": "sentado_mesa",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.3,
+            0,
+            0.2
+          ],
+          "expressao": "alivio",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "papel_higienico",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.6,
+          2.4,
+          6.0
+        ],
+        "alvo": [
+          -0.1,
+          1.75,
+          -0.3
+        ],
+        "fov": 46
+      },
+      "id": "b013_c01_bunker_tony_interior",
+      "start": 116.856,
+      "end": 124.015,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "aereo_plongee",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.8,
+            0,
+            -0.4
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.1,
+            0,
+            0.4
+          ],
+          "expressao": "pensativo",
+          "pose": "apontando_cima",
+          "animacao": "apontar_enfase",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.4,
+          5.8,
+          5.0
+        ],
+        "alvo": [
+          -0.2,
+          1.3,
+          -0.4
+        ],
+        "fov": 48
+      },
+      "id": "b013_c02_bunker_tony_interior",
+      "start": 124.015,
+      "end": 131.175,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.4,
+            0,
+            -0.3
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "caneca",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.3,
+            0,
+            0.2
+          ],
+          "expressao": "orgulhoso",
+          "pose": "segurando_objeto",
+          "animacao": "apontar_enfase",
+          "overlay": "nenhum",
+          "itemMao": "cafeteira",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.6,
+          2.35,
+          5.9
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -0.3
+        ],
+        "fov": 46
+      },
+      "badge": {
+        "icone": "📋",
+        "texto": "3 REGRAS DE SOBREVIVÊNCIA",
+        "x": 0.78,
+        "y": 0.12,
+        "tamanho": 30
+      },
+      "id": "b014_c01_bunker_tony_interior",
+      "start": 131.175,
+      "end": 139.647,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.3,
+            0,
+            -0.2
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.2,
+            0,
+            0.2
+          ],
+          "expressao": "suspeita",
+          "pose": "bracos_cruzados",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.4,
+          2.3,
+          5.7
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -0.2
+        ],
+        "fov": 46
+      },
+      "id": "b014_c02_bunker_tony_interior",
+      "start": 139.647,
+      "end": 147.348,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.3,
+            0,
+            0.4
+          ],
+          "expressao": "suspeita",
+          "pose": "apontando_frente",
+          "animacao": "apontar_enfase",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -1.1,
+          2.15,
+          4.1
+        ],
+        "alvo": [
+          0.3,
+          1.95,
+          0.4
+        ],
+        "fov": 44
+      },
+      "id": "b015_c01_bunker_tony_interior",
+      "start": 147.348,
+      "end": 155.118,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.3,
+            0,
+            0.2
+          ],
+          "expressao": "triste_desolado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          1.1,
+          2.1,
+          4.0
+        ],
+        "alvo": [
+          -0.3,
+          1.9,
+          0.2
+        ],
+        "fov": 44
+      },
+      "id": "b016_c01_bunker_tony_interior",
+      "start": 155.118,
+      "end": 166.603,
+      "capitulo": {
+        "dia": "DIA 01",
+        "titulo": "AS 3 REGRAS DO BUNKER",
+        "cor": "#38BDF8"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "pull_out_revelacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.5,
+            0,
+            -0.3
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "sentado_mesa",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.4,
+            0,
+            0.3
+          ],
+          "expressao": "choque",
+          "pose": "maos_cabeca_panico",
+          "animacao": "respiracao_viva",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.4,
+          6.4
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -0.3
+        ],
+        "fov": 47
+      },
+      "id": "b017_c01_bunker_tony_interior",
+      "start": 166.603,
+      "end": 177.532,
+      "capitulo": {
+        "dia": "DIA 03",
+        "titulo": "O SINAL NO RÁDIO",
+        "cor": "#A855F7"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "insert_objeto_macro",
+      "transicao": "fade_dramatico",
+      "personagens": [],
+      "cameraOpts": {
+        "pos": [
+          0.2,
+          2.0,
+          3.8
+        ],
+        "alvo": [
+          0.6,
+          1.35,
+          0.6
+        ],
+        "fov": 40
+      },
+      "id": "b017_c02_bunker_tony_interior",
+      "start": 177.532,
+      "end": 186.473,
+      "capitulo": {
+        "dia": "DIA 03",
+        "titulo": "O SINAL NO RÁDIO",
+        "cor": "#A855F7"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.8,
+            0,
+            0.2
+          ],
+          "expressao": "choque",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "radio",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.5,
+            0,
+            -0.3
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.2,
+          2.3,
+          5.5
+        ],
+        "alvo": [
+          0.2,
+          1.75,
+          -0.2
+        ],
+        "fov": 45
+      },
+      "id": "b018_c01_bunker_tony_interior",
+      "start": 186.473,
+      "end": 203.031,
+      "capitulo": {
+        "dia": "DIA 03",
+        "titulo": "O SINAL NO RÁDIO",
+        "cor": "#A855F7"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.2,
+            0,
+            0.4
+          ],
+          "expressao": "panico",
+          "pose": "segurando_objeto",
+          "animacao": "tremor_raiva",
+          "overlay": "exclamacao",
+          "itemMao": "radio",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -1.0,
+          2.15,
+          4.0
+        ],
+        "alvo": [
+          0.2,
+          1.95,
+          0.4
+        ],
+        "fov": 44
+      },
+      "id": "b019_c01_bunker_tony_interior",
+      "start": 203.031,
+      "end": 211.381,
+      "capitulo": {
+        "dia": "DIA 03",
+        "titulo": "O SINAL NO RÁDIO",
+        "cor": "#A855F7"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "handheld_tensao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.6,
+            0,
+            0.3
+          ],
+          "expressao": "panico",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "lanterna",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.6,
+            0,
+            0.5
+          ]
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -2.2,
+            0,
+            -0.2
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "andando_firme",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -0.4,
+            0,
+            0.1
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.4,
+          6.2
+        ],
+        "alvo": [
+          0.0,
+          1.75,
+          -0.4
+        ],
+        "fov": 48
+      },
+      "vfx": [
+        "chuva_relampago"
+      ],
+      "id": "b020_c01_bunker_tony_interior",
+      "start": 211.381,
+      "end": 218.219,
+      "capitulo": {
+        "dia": "DIA 05",
+        "titulo": "FALHA NO GERADOR (18%)",
+        "cor": "#EF4444"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "whip_pan_horizontal",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.6,
+            0,
+            0.3
+          ],
+          "expressao": "choque",
+          "pose": "segurando_objeto",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "lanterna",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -0.6,
+            0,
+            0.1
+          ]
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.5,
+            0,
+            -0.5
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "alerta": true,
+        "energia": 18
+      },
+      "cameraOpts": {
+        "pos": [
+          -2.8,
+          2.4,
+          5.8
+        ],
+        "alvo": [
+          0.4,
+          1.85,
+          -2.5
+        ],
+        "fov": 48
+      },
+      "id": "b020_c02_bunker_gerador_tunel",
+      "start": 218.219,
+      "end": 225.056,
+      "capitulo": {
+        "dia": "DIA 05",
+        "titulo": "FALHA NO GERADOR (18%)",
+        "cor": "#EF4444"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cenarioOpts": {
+        "alerta": true,
+        "energia": 18
+      },
+      "cameraOpts": {
+        "pos": [
+          -1.2,
+          3.2,
+          0.4
+        ],
+        "alvo": [
+          -1.4,
+          3.4,
+          -4.8
+        ],
+        "fov": 42
+      },
+      "id": "b021_c01_bunker_gerador_tunel",
+      "start": 225.056,
+      "end": 230.202,
+      "capitulo": {
+        "dia": "DIA 05",
+        "titulo": "FALHA NO GERADOR (18%)",
+        "cor": "#EF4444"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.2,
+            0,
+            -0.6
+          ],
+          "expressao": "raiva_extrema",
+          "pose": "comemorando_y",
+          "animacao": "tremor_raiva",
+          "overlay": "veia_raiva",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.2,
+            0,
+            0.3
+          ],
+          "expressao": "panico",
+          "pose": "maos_cabeca_panico",
+          "animacao": "susto_panico_impacto",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "alerta": true,
+        "energia": 18
+      },
+      "cameraOpts": {
+        "pos": [
+          2.8,
+          2.4,
+          5.8
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -1.2
+        ],
+        "fov": 47
+      },
+      "id": "b021_c02_bunker_gerador_tunel",
+      "start": 230.202,
+      "end": 236.49,
+      "capitulo": {
+        "dia": "DIA 05",
+        "titulo": "FALHA NO GERADOR (18%)",
+        "cor": "#EF4444"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.3,
+            0,
+            0.3
+          ],
+          "expressao": "gritando",
+          "pose": "apontando_frente",
+          "animacao": "tremor_raiva",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "alerta": true,
+        "energia": 18
+      },
+      "cameraOpts": {
+        "pos": [
+          1.0,
+          2.15,
+          4.1
+        ],
+        "alvo": [
+          -0.3,
+          1.9,
+          0.3
+        ],
+        "fov": 44
+      },
+      "id": "b022_c01_bunker_gerador_tunel",
+      "start": 236.49,
+      "end": 241.745,
+      "capitulo": {
+        "dia": "DIA 05",
+        "titulo": "FALHA NO GERADOR (18%)",
+        "cor": "#EF4444"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.9,
+            0,
+            0.1
+          ],
+          "expressao": "alivio",
+          "pose": "comemorando_y",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.5,
+            0,
+            -0.5
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "alerta": true,
+        "energia": 18
+      },
+      "cameraOpts": {
+        "pos": [
+          -2.6,
+          2.35,
+          5.7
+        ],
+        "alvo": [
+          0.2,
+          1.8,
+          -1.8
+        ],
+        "fov": 47
+      },
+      "id": "b023_c01_bunker_gerador_tunel",
+      "start": 241.745,
+      "end": 249.019,
+      "capitulo": {
+        "dia": "DIA 05",
+        "titulo": "FALHA NO GERADOR (18%)",
+        "cor": "#EF4444"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.2,
+            0,
+            0.3
+          ],
+          "expressao": "triste_desolado",
+          "pose": "dor_costas",
+          "animacao": "desolacao_cabeca_baixa",
+          "overlay": "linhas_depressao",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "alerta": true,
+        "energia": 18
+      },
+      "cameraOpts": {
+        "pos": [
+          1.2,
+          2.2,
+          4.3
+        ],
+        "alvo": [
+          -0.2,
+          1.85,
+          0.3
+        ],
+        "fov": 45
+      },
+      "id": "b023_c02_bunker_gerador_tunel",
+      "start": 249.019,
+      "end": 257.91,
+      "capitulo": {
+        "dia": "DIA 05",
+        "titulo": "FALHA NO GERADOR (18%)",
+        "cor": "#EF4444"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "aereo_plongee",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.2,
+            0,
+            0.2
+          ],
+          "expressao": "pensativo",
+          "pose": "bracos_cruzados",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.4,
+            0,
+            -0.4
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "alerta": true,
+        "energia": 18
+      },
+      "cameraOpts": {
+        "pos": [
+          -0.4,
+          5.8,
+          5.2
+        ],
+        "alvo": [
+          0.2,
+          1.4,
+          -1.0
+        ],
+        "fov": 48
+      },
+      "id": "b024_c01_bunker_gerador_tunel",
+      "start": 257.91,
+      "end": 265.14,
+      "capitulo": {
+        "dia": "DIA 05",
+        "titulo": "FALHA NO GERADOR (18%)",
+        "cor": "#EF4444"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.1,
+            0,
+            0.2
+          ],
+          "expressao": "malicia",
+          "pose": "apontando_cima",
+          "animacao": "entrada_pop_elastico",
+          "overlay": "brilho_olhos",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.4,
+            0,
+            -0.3
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "alerta": true,
+        "energia": 18
+      },
+      "cameraOpts": {
+        "pos": [
+          2.6,
+          2.35,
+          5.7
+        ],
+        "alvo": [
+          0.1,
+          1.85,
+          -0.8
+        ],
+        "fov": 46
+      },
+      "id": "b024_c02_bunker_gerador_tunel",
+      "start": 265.14,
+      "end": 273.131,
+      "capitulo": {
+        "dia": "DIA 05",
+        "titulo": "FALHA NO GERADOR (18%)",
+        "cor": "#EF4444"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.2,
+            0,
+            0.3
+          ],
+          "expressao": "malicia",
+          "pose": "bracos_cruzados",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "alerta": true,
+        "energia": 18
+      },
+      "cameraOpts": {
+        "pos": [
+          1.0,
+          2.15,
+          4.1
+        ],
+        "alvo": [
+          -0.2,
+          1.9,
+          0.3
+        ],
+        "fov": 44
+      },
+      "id": "b025_c01_bunker_gerador_tunel",
+      "start": 273.131,
+      "end": 281.035,
+      "capitulo": {
+        "dia": "DIA 05",
+        "titulo": "FALHA NO GERADOR (18%)",
+        "cor": "#EF4444"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.2,
+            0,
+            0.2
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "aceno_alto",
+          "animacao": "aceno_energetico",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "alerta": true,
+        "energia": 18
+      },
+      "cameraOpts": {
+        "pos": [
+          -1.0,
+          2.1,
+          4.0
+        ],
+        "alvo": [
+          0.2,
+          1.9,
+          0.2
+        ],
+        "fov": 44
+      },
+      "id": "b026_c01_bunker_gerador_tunel",
+      "start": 281.035,
+      "end": 285.449,
+      "capitulo": {
+        "dia": "DIA 05",
+        "titulo": "FALHA NO GERADOR (18%)",
+        "cor": "#EF4444"
+      }
+    },
+    {
+      "cenario": "quintal_bunker_noite",
+      "camera": "aereo_plongee",
+      "transicao": "fade_dramatico",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.2,
+            0,
+            -0.5
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "andando_firme",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            0.8,
+            0,
+            0.5
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.4,
+            0,
+            -0.8
+          ],
+          "expressao": "suspeita",
+          "pose": "segurando_objeto",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "lanterna",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -0.4,
+            0,
+            0.3
+          ]
+        }
+      ],
+      "cenarioOpts": {
+        "aberto": true
+      },
+      "cameraOpts": {
+        "pos": [
+          -1.5,
+          6.2,
+          5.8
+        ],
+        "alvo": [
+          0.2,
+          1.0,
+          -1.0
+        ],
+        "fov": 48
+      },
+      "id": "b027_c01_quintal_bunker_noite",
+      "start": 285.449,
+      "end": 291.647,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "rua_bairro_apocalipse",
+      "camera": "plano_geral_estabelecedor",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "zumbi_infectado",
+          "pos": [
+            -4.2,
+            0,
+            -3.5
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "andando_firme",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.85,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -3.0,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.6,
+            0,
+            0.4
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "andando_firme",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            0.2,
+            0,
+            0.5
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -3.4,
+            0,
+            0.8
+          ],
+          "expressao": "suspeita",
+          "pose": "segurando_objeto",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "lanterna",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -1.5,
+            0,
+            0.9
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.6,
+          7.0
+        ],
+        "alvo": [
+          -0.4,
+          1.8,
+          -3.0
+        ],
+        "fov": 48
+      },
+      "id": "b027_c02_rua_bairro_apocalipse",
+      "start": 291.647,
+      "end": 299.91,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "rua_bairro_apocalipse",
+      "camera": "multi_plano_profundidade",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "zumbi_corredor",
+          "pos": [
+            -3.8,
+            0,
+            -3.4
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "andando_firme",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -2.2,
+            0,
+            -3.2
+          ]
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.8,
+            0,
+            0.4
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "andando_firme",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            0.8,
+            0,
+            0.4
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.8,
+            0,
+            0.8
+          ],
+          "expressao": "estresse_assimetrico",
+          "pose": "dor_costas",
+          "animacao": "caminhada_alegre",
+          "overlay": "suor_3gotas",
+          "itemMao": "lanterna",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            2.1,
+            0,
+            0.8
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.2,
+          2.5,
+          6.6
+        ],
+        "alvo": [
+          0.0,
+          1.75,
+          -2.5
+        ],
+        "fov": 47
+      },
+      "id": "b028_c01_rua_bairro_apocalipse",
+      "start": 299.91,
+      "end": 307.199,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "rua_bairro_apocalipse",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "zumbi_corredor",
+          "pos": [
+            -1.8,
+            0,
+            -3.0
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "andando_firme",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.2,
+            0,
+            -3.0
+          ]
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.2,
+            0,
+            0.4
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "aceno_alto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.2,
+            0,
+            0.7
+          ],
+          "expressao": "alivio",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "lanterna",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.8,
+          2.35,
+          6.2
+        ],
+        "alvo": [
+          0.2,
+          1.8,
+          -1.8
+        ],
+        "fov": 47
+      },
+      "id": "b028_c02_rua_bairro_apocalipse",
+      "start": 307.199,
+      "end": 314.487,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "rua_bairro_apocalipse",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.3,
+            0,
+            0.5
+          ],
+          "expressao": "entediado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "lanterna",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -0.9,
+          2.1,
+          4.1
+        ],
+        "alvo": [
+          0.3,
+          1.9,
+          0.5
+        ],
+        "fov": 44
+      },
+      "id": "b029_c01_rua_bairro_apocalipse",
+      "start": 314.487,
+      "end": 319.596,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "whip_pan_horizontal",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.6,
+            0,
+            0.3
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "andando_firme",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -0.4,
+            0,
+            -0.3
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -3.0,
+            0,
+            0.8
+          ],
+          "expressao": "alegria_plena",
+          "pose": "segurando_objeto",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "lanterna",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -1.4,
+            0,
+            0.4
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.8,
+          2.5,
+          5.9
+        ],
+        "alvo": [
+          0.2,
+          1.9,
+          -2.5
+        ],
+        "fov": 48
+      },
+      "id": "b030_c01_mercadinho_noite",
+      "start": 319.596,
+      "end": 328.603,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cameraOpts": {
+        "pos": [
+          0.4,
+          2.6,
+          1.8
+        ],
+        "alvo": [
+          0.4,
+          2.4,
+          -3.6
+        ],
+        "fov": 44
+      },
+      "id": "b030_c02_mercadinho_noite",
+      "start": 328.603,
+      "end": 336.709,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.8,
+            0,
+            -0.2
+          ],
+          "expressao": "orgulhoso",
+          "pose": "apontando_cima",
+          "animacao": "comemoracao_salto",
+          "overlay": "nenhum",
+          "itemMao": "cafeteira",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.5,
+            0,
+            -0.4
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.8,
+          2.5,
+          5.8
+        ],
+        "alvo": [
+          -0.2,
+          1.9,
+          -2.2
+        ],
+        "fov": 47
+      },
+      "id": "b031_c01_mercadinho_noite",
+      "start": 336.709,
+      "end": 343.95,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "impacto_shake",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            1.0,
+            0,
+            0.1
+          ],
+          "expressao": "choque",
+          "pose": "caindo_susto",
+          "animacao": "susto_panico_impacto",
+          "overlay": "exclamacao",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.2,
+            0,
+            -0.3
+          ],
+          "expressao": "choque",
+          "pose": "idle_respirando",
+          "animacao": "tremor_raiva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.3,
+          5.5
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -1.5
+        ],
+        "fov": 48
+      },
+      "vfx": [
+        "linhas_velocidade"
+      ],
+      "id": "b031_c02_mercadinho_noite",
+      "start": 343.95,
+      "end": 350.467,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "handheld_tensao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "zumbi_corredor",
+          "pos": [
+            -3.5,
+            0,
+            -2.8
+          ],
+          "expressao": "raiva_extrema",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "veia_raiva",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -1.0,
+            0,
+            -1.2
+          ]
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.2,
+            0,
+            -0.5
+          ],
+          "expressao": "determinado",
+          "pose": "comemorando_y",
+          "animacao": "aceno_energetico",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -0.4,
+            0,
+            -0.4
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            2.0,
+            0,
+            0.6
+          ],
+          "expressao": "panico",
+          "pose": "maos_cabeca_panico",
+          "animacao": "tremor_raiva",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.4,
+          2.45,
+          5.8
+        ],
+        "alvo": [
+          -0.5,
+          1.85,
+          -2.0
+        ],
+        "fov": 48
+      },
+      "id": "b032_c01_mercadinho_noite",
+      "start": 350.467,
+      "end": 363.45,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.3,
+            0,
+            0.1
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "apontando_frente",
+          "animacao": "aceno_energetico",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          1.0,
+          2.15,
+          4.0
+        ],
+        "alvo": [
+          -0.3,
+          1.9,
+          0.1
+        ],
+        "fov": 44
+      },
+      "id": "b033_c01_mercadinho_noite",
+      "start": 363.45,
+      "end": 369.77,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "mercadinho_noite",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "zumbi_corredor",
+          "pos": [
+            -2.6,
+            0,
+            -2.4
+          ],
+          "expressao": "choque",
+          "pose": "caindo_susto",
+          "animacao": "tremor_raiva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -0.6,
+            0,
+            0.2
+          ],
+          "expressao": "alegria_plena",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.6,
+            0,
+            0.9
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.4,
+            0,
+            0.5
+          ],
+          "expressao": "gritando",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "cafeteira",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            2.6,
+            0,
+            1.1
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.4,
+          2.4,
+          5.8
+        ],
+        "alvo": [
+          0.2,
+          1.8,
+          -1.5
+        ],
+        "fov": 48
+      },
+      "id": "b034_c01_mercadinho_noite",
+      "start": 369.77,
+      "end": 377.053,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "rua_bairro_apocalipse",
+      "camera": "handheld_tensao",
+      "transicao": "whip_pan_horizontal",
+      "personagens": [
+        {
+          "personagem": "zumbi_corredor",
+          "pos": [
+            -4.0,
+            0,
+            -2.0
+          ],
+          "expressao": "raiva_extrema",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.88,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            -1.8,
+            0,
+            -1.0
+          ]
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.2,
+            0,
+            0.5
+          ],
+          "expressao": "choque",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.4,
+            0,
+            0.6
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.2,
+            0,
+            0.9
+          ],
+          "expressao": "panico",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            2.4,
+            0,
+            0.9
+          ]
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.5,
+          6.8
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -2.2
+        ],
+        "fov": 48
+      },
+      "vfx": [
+        "linhas_velocidade"
+      ],
+      "id": "b034_c02_rua_bairro_apocalipse",
+      "start": 377.053,
+      "end": 384.337,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "quintal_bunker_noite",
+      "camera": "contra_plongee_epico",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.4,
+            0,
+            0.2
+          ],
+          "expressao": "choque",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            0.3,
+            0,
+            -0.2
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.2,
+            0,
+            0.6
+          ],
+          "expressao": "gritando",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "moverPara": [
+            1.2,
+            0,
+            -0.1
+          ]
+        }
+      ],
+      "cenarioOpts": {
+        "aberto": true
+      },
+      "cameraOpts": {
+        "pos": [
+          -1.4,
+          1.4,
+          5.2
+        ],
+        "alvo": [
+          0.4,
+          1.8,
+          -1.0
+        ],
+        "fov": 48
+      },
+      "id": "b035_c01_quintal_bunker_noite",
+      "start": 384.337,
+      "end": 389.172,
+      "capitulo": {
+        "dia": "DIA 07",
+        "titulo": "EXPEDIÇÃO NOTURNA",
+        "cor": "#F59E0B"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "flash_branco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.9,
+            0,
+            0.2
+          ],
+          "expressao": "alegria_plena",
+          "pose": "comemorando_y",
+          "animacao": "comemoracao_salto",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.5,
+            0,
+            -0.4
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "comemorando_y",
+          "animacao": "aceno_energetico",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cenarioOpts": {
+        "alerta": false,
+        "energia": 100
+      },
+      "cameraOpts": {
+        "pos": [
+          -2.8,
+          2.4,
+          5.8
+        ],
+        "alvo": [
+          0.3,
+          1.85,
+          -2.4
+        ],
+        "fov": 48
+      },
+      "id": "b036_c01_bunker_gerador_tunel",
+      "start": 389.172,
+      "end": 395.876,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    },
+    {
+      "cenario": "bunker_gerador_tunel",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cenarioOpts": {
+        "alerta": false,
+        "energia": 100
+      },
+      "cameraOpts": {
+        "pos": [
+          -1.2,
+          3.2,
+          0.4
+        ],
+        "alvo": [
+          -1.4,
+          3.3,
+          -4.8
+        ],
+        "fov": 42
+      },
+      "id": "b036_c02_bunker_gerador_tunel",
+      "start": 395.876,
+      "end": 401.24,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "fade_dramatico",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.4,
+            0,
+            0.1
+          ],
+          "expressao": "alivio",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "caneca",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.5,
+            0,
+            -0.3
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "caneca",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.6,
+          2.35,
+          5.7
+        ],
+        "alvo": [
+          0.2,
+          1.85,
+          -0.8
+        ],
+        "fov": 46
+      },
+      "id": "b037_c01_bunker_tony_interior",
+      "start": 401.24,
+      "end": 410.043,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    },
+    {
+      "cenario": "bunker_tony_interior",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            0.8,
+            0,
+            0.2
+          ],
+          "expressao": "choque",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "exclamacao",
+          "itemMao": "caneca",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            -1.4,
+            0,
+            -0.3
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.8,
+          2.4,
+          5.8
+        ],
+        "alvo": [
+          -0.2,
+          1.85,
+          -1.0
+        ],
+        "fov": 46
+      },
+      "id": "b037_c02_bunker_tony_interior",
+      "start": 410.043,
+      "end": 420.801,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "pull_out_revelacao",
+      "transicao": "flash_branco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.8,
+            0,
+            0.4
+          ],
+          "expressao": "choque",
+          "pose": "maos_cabeca_panico",
+          "animacao": "susto_panico_impacto",
+          "overlay": "exclamacao",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.8,
+            0,
+            0.2
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -0.4,
+          2.5,
+          6.4
+        ],
+        "alvo": [
+          0.0,
+          2.25,
+          -3.6
+        ],
+        "fov": 48
+      },
+      "id": "b038_c01_bunker_porta_nivel2",
+      "start": 420.801,
+      "end": 431.152,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          3.6,
+          1.4
+        ],
+        "alvo": [
+          0.0,
+          3.6,
+          -4.3
+        ],
+        "fov": 44
+      },
+      "id": "b038_c02_bunker_porta_nivel2",
+      "start": 431.152,
+      "end": 439.621,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.6,
+            0,
+            0.4
+          ],
+          "expressao": "panico",
+          "pose": "segurando_objeto",
+          "animacao": "tremor_raiva",
+          "overlay": "suor_3gotas",
+          "itemMao": "radio",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.7,
+            0,
+            0.2
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -2.2,
+          2.4,
+          5.8
+        ],
+        "alvo": [
+          0.0,
+          2.1,
+          -2.5
+        ],
+        "fov": 47
+      },
+      "id": "b039_c01_bunker_porta_nivel2",
+      "start": 439.621,
+      "end": 445.151,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.7,
+            0,
+            0.4
+          ],
+          "expressao": "choque",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "radio",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.6,
+            0,
+            0.2
+          ],
+          "expressao": "triste_desolado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "chave_bunker",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.2,
+          2.4,
+          5.8
+        ],
+        "alvo": [
+          0.0,
+          2.1,
+          -2.5
+        ],
+        "fov": 47
+      },
+      "id": "b040_c01_bunker_porta_nivel2",
+      "start": 445.151,
+      "end": 455.513,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.3,
+            0,
+            0.5
+          ],
+          "expressao": "panico",
+          "pose": "maos_cabeca_panico",
+          "animacao": "susto_panico_impacto",
+          "overlay": "exclamacao",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.2,
+            0,
+            0.3
+          ],
+          "expressao": "triste_desolado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "frasco_cura",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.25,
+          4.9
+        ],
+        "alvo": [
+          0.0,
+          1.95,
+          0.3
+        ],
+        "fov": 45
+      },
+      "id": "b041_c01_bunker_porta_nivel2",
+      "start": 455.513,
+      "end": 468.233,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.3,
+            0,
+            0.4
+          ],
+          "expressao": "gritando",
+          "pose": "apontando_frente",
+          "animacao": "tremor_raiva",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          1.0,
+          2.15,
+          4.0
+        ],
+        "alvo": [
+          -0.3,
+          1.95,
+          0.4
+        ],
+        "fov": 44
+      },
+      "id": "b042_c01_bunker_porta_nivel2",
+      "start": 468.233,
+      "end": 475.236,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.3,
+            0,
+            0.3
+          ],
+          "expressao": "triste_desolado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -1.0,
+          2.1,
+          4.0
+        ],
+        "alvo": [
+          0.3,
+          1.9,
+          0.3
+        ],
+        "fov": 44
+      },
+      "id": "b043_c01_bunker_porta_nivel2",
+      "start": 475.236,
+      "end": 479.644,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "pull_out_revelacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.6,
+            0,
+            0.4
+          ],
+          "expressao": "determinado",
+          "pose": "maos_cintura",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.6,
+            0,
+            0.3
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.55,
+          6.8
+        ],
+        "alvo": [
+          0.0,
+          2.25,
+          -3.5
+        ],
+        "fov": 48
+      },
+      "badge": {
+        "icone": "🔥",
+        "texto": "EP 02: ABRE OU TRANCA? COMENTA!",
+        "x": 0.72,
+        "y": 0.12,
+        "tamanho": 28
+      },
+      "id": "b044_c01_bunker_porta_nivel2",
+      "start": 479.644,
+      "end": 501.08,
+      "capitulo": {
+        "dia": "DIA 10",
+        "titulo": "PROJETO LÁZARO",
+        "cor": "#22C55E"
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.2,
+      "end": 1.353,
+      "text": "Três da manhã e o vizinho"
+    },
+    {
+      "start": 1.353,
+      "end": 2.973,
+      "text": "Pedrinho estava tentando morder a"
+    },
+    {
+      "start": 2.973,
+      "end": 3.873,
+      "text": "janela do meu quarto."
+    },
+    {
+      "start": 4.313,
+      "end": 4.753,
+      "text": "Detalhe."
+    },
+    {
+      "start": 4.753,
+      "end": 6.653,
+      "text": "O Pedrinho morreu na terça -feira"
+    },
+    {
+      "start": 6.653,
+      "end": 7.053,
+      "text": "passada."
+    },
+    {
+      "start": 7.234,
+      "end": 8.452,
+      "text": "Tony pulou da cama, correu para"
+    },
+    {
+      "start": 8.452,
+      "end": 9.212,
+      "text": "a sala e ligou a TV."
+    },
+    {
+      "start": 9.652,
+      "end": 11.092,
+      "text": "No plantão ao vivo, o apresentador"
+    },
+    {
+      "start": 11.092,
+      "end": 12.652,
+      "text": "já estava chorando e mandando todo"
+    },
+    {
+      "start": 12.652,
+      "end": 13.172,
+      "text": "mundo rezar."
+    },
+    {
+      "start": 13.398,
+      "end": 13.878,
+      "text": "Atenção!",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 14.458,
+      "end": 16.818,
+      "text": "Trancaram as pontes, o exército sumiu",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 16.818,
+      "end": 18.698,
+      "text": "e os mortos estão andando pela",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 18.698,
+      "end": 19.178,
+      "text": "cidade.",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 19.698,
+      "end": 20.598,
+      "text": "Boa sorte a todos!",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 20.908,
+      "end": 21.476,
+      "text": "Mas calma."
+    },
+    {
+      "start": 21.796,
+      "end": 23.456,
+      "text": "Tony gastou toda herança da Tia"
+    },
+    {
+      "start": 23.456,
+      "end": 24.816,
+      "text": "Marlene num banque no quintal."
+    },
+    {
+      "start": 25.156,
+      "end": 26.576,
+      "text": "Por cinco anos chamaram ele de"
+    },
+    {
+      "start": 26.576,
+      "end": 26.936,
+      "text": "maluco."
+    },
+    {
+      "start": 27.276,
+      "end": 28.776,
+      "text": "Agora era a hora dele brilhar."
+    },
+    {
+      "start": 29.276,
+      "end": 30.216,
+      "text": "Correu para a cozinha e pegou"
+    },
+    {
+      "start": 30.216,
+      "end": 30.576,
+      "text": "essencial."
+    },
+    {
+      "start": 30.996,
+      "end": 32.536,
+      "text": "Doze rolos de papel higiênico e"
+    },
+    {
+      "start": 32.536,
+      "end": 33.016,
+      "text": "a cafeteira."
+    },
+    {
+      "start": 33.396,
+      "end": 34.376,
+      "text": "Água ele via depois."
+    },
+    {
+      "start": 34.756,
+      "end": 35.756,
+      "text": "Sem café às três da manhã,"
+    },
+    {
+      "start": 35.876,
+      "end": 36.836,
+      "text": "ele mesmo virava zumbi."
+    },
+    {
+      "start": 37.075,
+      "end": 38.465,
+      "text": "Equipado, atravessou o quintal,"
+    },
+    {
+      "start": 38.665,
+      "end": 40.245,
+      "text": "desviando dos vizinhos sem educação,"
+    },
+    {
+      "start": 40.565,
+      "end": 42.245,
+      "text": "abriu o alçapão blindado e desceu"
+    },
+    {
+      "start": 42.245,
+      "end": 43.245,
+      "text": "rindo do fim do mundo."
+    },
+    {
+      "start": 43.905,
+      "end": 45.525,
+      "text": "Lá embaixo era um paraíso, concreto"
+    },
+    {
+      "start": 45.525,
+      "end": 47.785,
+      "text": "reforçado, comida para dez anos e"
+    },
+    {
+      "start": 47.785,
+      "end": 48.525,
+      "text": "paz absoluta."
+    },
+    {
+      "start": 48.925,
+      "end": 50.365,
+      "text": "Até ele ouvia alguém mexendo no"
+    },
+    {
+      "start": 50.365,
+      "end": 51.665,
+      "text": "açúcar atrás da poltrona."
+    },
+    {
+      "start": 51.864,
+      "end": 52.958,
+      "text": "O Pedrinho não queria invadir a"
+    },
+    {
+      "start": 52.958,
+      "end": 53.158,
+      "text": "casa."
+    },
+    {
+      "start": 53.478,
+      "end": 54.538,
+      "text": "Ele só tinha ido devolver a"
+    },
+    {
+      "start": 54.538,
+      "end": 55.758,
+      "text": "chave reserva do bunker que o"
+    },
+    {
+      "start": 55.758,
+      "end": 56.838,
+      "text": "próprio Tony deu para ele na"
+    },
+    {
+      "start": 56.838,
+      "end": 57.378,
+      "text": "segunda -feira."
+    },
+    {
+      "start": 57.898,
+      "end": 59.258,
+      "text": "E aí que muita gente acha"
+    },
+    {
+      "start": 59.258,
+      "end": 59.958,
+      "text": "que a história acaba."
+    },
+    {
+      "start": 60.438,
+      "end": 61.938,
+      "text": "Só que trinta segundos depois, o"
+    },
+    {
+      "start": 61.938,
+      "end": 63.158,
+      "text": "Pedrinho fez uma coisa que nenhum"
+    },
+    {
+      "start": 63.158,
+      "end": 64.638,
+      "text": "zumbi no mundo deveria conseguir"
+    },
+    {
+      "start": 64.638,
+      "end": 64.998,
+      "text": "fazer."
+    },
+    {
+      "start": 65.438,
+      "end": 66.892,
+      "text": "Tony recuou até encostar na escada"
+    },
+    {
+      "start": 66.892,
+      "end": 68.412,
+      "text": "de aço, segurando a cafeteira como"
+    },
+    {
+      "start": 68.412,
+      "end": 69.452,
+      "text": "se fosse uma espada medieval."
+    },
+    {
+      "start": 69.657,
+      "end": 70.777,
+      "text": "Fica longe, Pedrinho.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 70.997,
+      "end": 71.937,
+      "text": "Não dá mais um passo.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 72.357,
+      "end": 73.537,
+      "text": "Eu fiz três aulas de karate",
+      "speaker": "TONY"
+    },
+    {
+      "start": 73.537,
+      "end": 75.237,
+      "text": "pelo YouTube e não tenho medo",
+      "speaker": "TONY"
+    },
+    {
+      "start": 75.237,
+      "end": 76.157,
+      "text": "de usar -se a cafeteira.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 76.444,
+      "end": 78.519,
+      "text": "Em vez de avançar rosnando, Pedrinho"
+    },
+    {
+      "start": 78.519,
+      "end": 80.079,
+      "text": "parou, colocou a chave reserva"
+    },
+    {
+      "start": 80.079,
+      "end": 81.699,
+      "text": "direitinho em cima da mesa e"
+    },
+    {
+      "start": 81.699,
+      "end": 82.699,
+      "text": "olhou para a cafeteira com uma"
+    },
+    {
+      "start": 82.699,
+      "end": 83.879,
+      "text": "cara de quem não dormia há"
+    },
+    {
+      "start": 83.879,
+      "end": 84.439,
+      "text": "uma semana."
+    },
+    {
+      "start": 84.689,
+      "end": 85.989,
+      "text": "Calma, Tony,",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 86.629,
+      "end": 88.749,
+      "text": "eu só vim devolver sua chave",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 88.749,
+      "end": 91.109,
+      "text": "e…",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 91.109,
+      "end": 93.449,
+      "text": "esse café aí é sem açúcar?",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 93.759,
+      "end": 95.222,
+      "text": "Tony ficou cinco segundos congelado."
+    },
+    {
+      "start": 95.642,
+      "end": 97.362,
+      "text": "Aqueles zumbis não só sabiam abrir"
+    },
+    {
+      "start": 97.362,
+      "end": 99.142,
+      "text": "fechadura, como ainda tinha restrição"
+    },
+    {
+      "start": 99.142,
+      "end": 99.682,
+      "text": "a alimentar."
+    },
+    {
+      "start": 101.222,
+      "end": 102.802,
+      "text": "Mas antes que ele relaxasse demais,"
+    },
+    {
+      "start": 103.342,
+      "end": 104.642,
+      "text": "o micro -ondas do bunker terminou"
+    },
+    {
+      "start": 104.642,
+      "end": 105.762,
+      "text": "de esquentar a água e soltou"
+    },
+    {
+      "start": 105.762,
+      "end": 107.182,
+      "text": "um bipiagudo com a luz vermelha"
+    },
+    {
+      "start": 107.182,
+      "end": 107.582,
+      "text": "piscando."
+    },
+    {
+      "start": 107.789,
+      "end": 109.274,
+      "text": "Na mesma fração de segundo, o"
+    },
+    {
+      "start": 109.274,
+      "end": 110.754,
+      "text": "rosto educado do Pedrinho desapareceu."
+    },
+    {
+      "start": 111.354,
+      "end": 112.654,
+      "text": "Os olhos dele travaram no brilho"
+    },
+    {
+      "start": 112.654,
+      "end": 113.074,
+      "text": "vermelho."
+    },
+    {
+      "start": 113.074,
+      "end": 115.094,
+      "text": "As mãos levantaram e ele avançou"
+    },
+    {
+      "start": 115.094,
+      "end": 116.354,
+      "text": "na direção da mesa, derrubando a"
+    },
+    {
+      "start": 116.354,
+      "end": 116.694,
+      "text": "caneca."
+    },
+    {
+      "start": 116.856,
+      "end": 117.848,
+      "text": "Tony jogou um pano por cima"
+    },
+    {
+      "start": 117.848,
+      "end": 118.948,
+      "text": "da luz vermelha e contou até"
+    },
+    {
+      "start": 118.948,
+      "end": 119.248,
+      "text": "dez."
+    },
+    {
+      "start": 119.788,
+      "end": 121.488,
+      "text": "No décimo segundo, exacto, Pedrinho"
+    },
+    {
+      "start": 121.488,
+      "end": 123.968,
+      "text": "piscou devagar, pediu desculpas e foi"
+    },
+    {
+      "start": 123.968,
+      "end": 125.208,
+      "text": "sentar na poltrona como se nada"
+    },
+    {
+      "start": 125.208,
+      "end": 126.008,
+      "text": "tivesse acontecido."
+    },
+    {
+      "start": 126.508,
+      "end": 128.128,
+      "text": "Naquela primeira noite, Tony abriu um"
+    },
+    {
+      "start": 128.128,
+      "end": 129.728,
+      "text": "caderno e anotou as três regras"
+    },
+    {
+      "start": 129.728,
+      "end": 130.948,
+      "text": "de ouro para sobreviver ali dentro."
+    },
+    {
+      "start": 131.175,
+      "end": 132.798,
+      "text": "Regra número um, enquanto o bunker"
+    },
+    {
+      "start": 132.798,
+      "end": 134.078,
+      "text": "tiver cheiro de café e rotina"
+    },
+    {
+      "start": 134.078,
+      "end": 135.858,
+      "text": "normal, Pedrinho age como um vizinho"
+    },
+    {
+      "start": 135.858,
+      "end": 136.258,
+      "text": "tranquilo."
+    },
+    {
+      "start": 136.978,
+      "end": 138.598,
+      "text": "Regra número dois, nenhuma luz"
+    },
+    {
+      "start": 138.598,
+      "end": 139.938,
+      "text": "vermelha piscando e nenhum alarme"
+    },
+    {
+      "start": 139.938,
+      "end": 141.718,
+      "text": "agudo ou o instinto selvagem dele"
+    },
+    {
+      "start": 141.718,
+      "end": 143.098,
+      "text": "assume o controle por dez segundos."
+    },
+    {
+      "start": 143.738,
+      "end": 145.118,
+      "text": "E a regra número três veio"
+    },
+    {
+      "start": 145.118,
+      "end": 146.158,
+      "text": "quando Tony fez a pergunta que"
+    },
+    {
+      "start": 146.158,
+      "end": 147.118,
+      "text": "não saía da cabeça dele."
+    },
+    {
+      "start": 147.408,
+      "end": 148.348,
+      "text": "Espera aí, Pedrinho.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 148.848,
+      "end": 151.208,
+      "text": "Se você morreu na terça -feira...",
+      "speaker": "TONY"
+    },
+    {
+      "start": 151.208,
+      "end": 152.428,
+      "text": "Onde foi que te morderam?",
+      "speaker": "TONY"
+    },
+    {
+      "start": 153.228,
+      "end": 154.348,
+      "text": "Você não tem nem uma ranhão",
+      "speaker": "TONY"
+    },
+    {
+      "start": 154.348,
+      "end": 154.808,
+      "text": "no braço.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 155.118,
+      "end": 157.263,
+      "text": "Eu não fui mordido, Tony.",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 157.963,
+      "end": 160.523,
+      "text": "Na terça -noite, eu só bebi",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 160.523,
+      "end": 162.363,
+      "text": "um copo de água da torneira",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 162.363,
+      "end": 165.423,
+      "text": "e acordei com vontade de morder",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 165.423,
+      "end": 166.163,
+      "text": "madeira.",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 166.603,
+      "end": 167.603,
+      "text": "Água da torneira."
+    },
+    {
+      "start": 168.243,
+      "end": 170.043,
+      "text": "Aquela frase gelou o estômago do"
+    },
+    {
+      "start": 170.043,
+      "end": 170.223,
+      "text": "Tony."
+    },
+    {
+      "start": 170.783,
+      "end": 172.083,
+      "text": "Ele só não tinha virado zumbi"
+    },
+    {
+      "start": 172.083,
+      "end": 174.123,
+      "text": "porque, como bom viciado em cafeína,"
+    },
+    {
+      "start": 174.263,
+      "end": 175.683,
+      "text": "só tinha tomado café filtrado de"
+    },
+    {
+      "start": 175.683,
+      "end": 177.063,
+      "text": "galão a semana inteira."
+    },
+    {
+      "start": 177.843,
+      "end": 179.423,
+      "text": "Nos dois dias seguintes, a rotina"
+    },
+    {
+      "start": 179.423,
+      "end": 180.903,
+      "text": "no bunker até parecia controlada."
+    },
+    {
+      "start": 181.583,
+      "end": 183.003,
+      "text": "Até chegar à madrugada do dia"
+    },
+    {
+      "start": 183.003,
+      "end": 184.523,
+      "text": "3, quando o rádio velho em"
+    },
+    {
+      "start": 184.523,
+      "end": 186.223,
+      "text": "cima da bancada assim deu sozinho."
+    },
+    {
+      "start": 186.473,
+      "end": 186.926,
+      "text": "Atenção!",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 187.386,
+      "end": 188.806,
+      "text": "Sobreviventes do setor leste.",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 189.306,
+      "end": 189.786,
+      "text": "Repitindo,",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 190.466,
+      "end": 191.966,
+      "text": "o vírus não veio pelo ar.",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 192.646,
+      "end": 194.226,
+      "text": "Alguém contaminou o reservatório da",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 194.226,
+      "end": 195.886,
+      "text": "Rua das Palmeiras na terça -feira.",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 196.806,
+      "end": 198.186,
+      "text": "Quem estiver com energia ativa no",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 198.186,
+      "end": 198.706,
+      "text": "subsolo,",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 199.226,
+      "end": 201.166,
+      "text": "não acenda o lofotes e não",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 201.166,
+      "end": 202.766,
+      "text": "confina os abrigos prefabricados.",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 203.091,
+      "end": 203.671,
+      "text": "Espera aí.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 204.211,
+      "end": 205.671,
+      "text": "Abrigos pré -fabricados.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 206.571,
+      "end": 207.691,
+      "text": "Como assim não confia?",
+      "speaker": "TONY"
+    },
+    {
+      "start": 208.151,
+      "end": 209.271,
+      "text": "Esse bângaro foi a minha tia",
+      "speaker": "TONY"
+    },
+    {
+      "start": 209.271,
+      "end": 210.791,
+      "text": "Marlene que mandou construir antes de",
+      "speaker": "TONY"
+    },
+    {
+      "start": 210.791,
+      "end": 211.071,
+      "text": "sumir.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 211.381,
+      "end": 212.542,
+      "text": "Tony apertou o botão para responder,"
+    },
+    {
+      "start": 212.702,
+      "end": 213.642,
+      "text": "mas só voltou chiado."
+    },
+    {
+      "start": 214.182,
+      "end": 216.242,
+      "text": "Pior, no dia 5, bem quando"
+    },
+    {
+      "start": 216.242,
+      "end": 217.922,
+      "text": "ele tentava sintonizar a frequência de"
+    },
+    {
+      "start": 217.922,
+      "end": 219.642,
+      "text": "novo, todas as lâmpadas do bunker"
+    },
+    {
+      "start": 219.642,
+      "end": 221.602,
+      "text": "piscaram duas vezes e apagaram de"
+    },
+    {
+      "start": 221.602,
+      "end": 221.782,
+      "text": "vez."
+    },
+    {
+      "start": 222.242,
+      "end": 223.682,
+      "text": "Eles correram pelo corredor até a"
+    },
+    {
+      "start": 223.682,
+      "end": 224.882,
+      "text": "sala do gerador subterrâneo."
+    },
+    {
+      "start": 225.056,
+      "end": 226.855,
+      "text": "O painel digital gritava energia"
+    },
+    {
+      "start": 226.855,
+      "end": 229.075,
+      "text": "crítica em 18%."
+    },
+    {
+      "start": 229.075,
+      "end": 230.755,
+      "text": "E bem acima do painel, a"
+    },
+    {
+      "start": 230.755,
+      "end": 232.095,
+      "text": "serene vermelha de emergência começou"
+    },
+    {
+      "start": 232.095,
+      "end": 232.575,
+      "text": "a girar."
+    },
+    {
+      "start": 232.935,
+      "end": 234.105,
+      "text": "Tony nem precisou olhar para o"
+    },
+    {
+      "start": 234.095,
+      "end": 235.255,
+      "text": "lado para lembrar da regra número"
+    },
+    {
+      "start": 235.255,
+      "end": 235.595,
+      "text": "2."
+    },
+    {
+      "start": 236.055,
+      "end": 236.515,
+      "text": "Tony"
+    },
+    {
+      "start": 236.49,
+      "end": 237.603,
+      "text": "Não olha pra luz, Pedrinho.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 237.983,
+      "end": 238.503,
+      "text": "Olha pra mim.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 239.023,
+      "end": 240.283,
+      "text": "Pense em plão de queijo.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 240.523,
+      "end": 241.443,
+      "text": "Pense em café coado.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 241.745,
+      "end": 243.49,
+      "text": "Tony arrancou o boné, tapou a"
+    },
+    {
+      "start": 243.49,
+      "end": 244.75,
+      "text": "serene vermelha e respirou fundo."
+    },
+    {
+      "start": 245.43,
+      "end": 247.11,
+      "text": "O diagnóstico do gerador era péssimo."
+    },
+    {
+      "start": 247.33,
+      "end": 249.47,
+      "text": "O fusível principal tinha derretido e"
+    },
+    {
+      "start": 249.47,
+      "end": 250.7,
+      "text": "o choque de café também tinha"
+    },
+    {
+      "start": 250.7,
+      "end": 251.74,
+      "text": "chegado ao último pó."
+    },
+    {
+      "start": 252.32,
+      "end": 253.78,
+      "text": "Sem energia em menos de 12"
+    },
+    {
+      "start": 253.78,
+      "end": 254.96,
+      "text": "horas, o filtro de ar do"
+    },
+    {
+      "start": 254.96,
+      "end": 256.78,
+      "text": "bunker desligava e os dois morriam"
+    },
+    {
+      "start": 256.78,
+      "end": 257.66,
+      "text": "sufocados ali embaixo."
+    },
+    {
+      "start": 257.91,
+      "end": 259.647,
+      "text": "Só existia um lugar a 200"
+    },
+    {
+      "start": 259.647,
+      "end": 261.407,
+      "text": "metros dali que vendia fusível de"
+    },
+    {
+      "start": 261.407,
+      "end": 262.707,
+      "text": "alta carga e café em pacote."
+    },
+    {
+      "start": 263.307,
+      "end": 264.887,
+      "text": "O mercadinho 24 horas da esquina."
+    },
+    {
+      "start": 265.447,
+      "end": 267.007,
+      "text": "Sai sozinho, no meio da horda"
+    },
+    {
+      "start": 267.007,
+      "end": 267.907,
+      "text": "era suicídio."
+    },
+    {
+      "start": 268.547,
+      "end": 269.447,
+      "text": "Foi aí que Tony olhou para"
+    },
+    {
+      "start": 269.447,
+      "end": 270.267,
+      "text": "o pedrinho e teve a ideia"
+    },
+    {
+      "start": 270.267,
+      "end": 272.647,
+      "text": "mais brilhante e irresponsável da vida"
+    },
+    {
+      "start": 272.647,
+      "end": 272.887,
+      "text": "dele."
+    },
+    {
+      "start": 273.131,
+      "end": 274.884,
+      "text": "Pedrinho, os outros umbis não atar",
+      "speaker": "TONY"
+    },
+    {
+      "start": 274.884,
+      "end": 275.424,
+      "text": "com você, né?",
+      "speaker": "TONY"
+    },
+    {
+      "start": 275.704,
+      "end": 277.164,
+      "text": "Então, você vai na frente como",
+      "speaker": "TONY"
+    },
+    {
+      "start": 277.164,
+      "end": 278.104,
+      "text": "o meu cracha -vipe.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 278.404,
+      "end": 279.844,
+      "text": "E eu vou atrás, fingindo que",
+      "speaker": "TONY"
+    },
+    {
+      "start": 279.844,
+      "end": 280.764,
+      "text": "sou seu primo estranho.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 281.035,
+      "end": 283.394,
+      "text": "Se tiver café lá, eu vou",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 283.394,
+      "end": 285.054,
+      "text": "até de mãos dadas.",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 285.449,
+      "end": 287.449,
+      "text": "Tony girou ao sapão devagar, sem"
+    },
+    {
+      "start": 287.449,
+      "end": 288.749,
+      "text": "fazer um único rangido."
+    },
+    {
+      "start": 288.749,
+      "end": 290.409,
+      "text": "A rua do bairro, que antes"
+    },
+    {
+      "start": 290.409,
+      "end": 291.949,
+      "text": "era cheia de cachorro latindo e"
+    },
+    {
+      "start": 291.949,
+      "end": 293.469,
+      "text": "carro de som, agora estava num"
+    },
+    {
+      "start": 293.469,
+      "end": 294.749,
+      "text": "silêncio assustador."
+    },
+    {
+      "start": 295.509,
+      "end": 296.969,
+      "text": "Um carro vermelho atravessado no"
+    },
+    {
+      "start": 296.969,
+      "end": 298.289,
+      "text": "asfalto ainda mantinha os faróis"
+    },
+    {
+      "start": 298.289,
+      "end": 299.669,
+      "text": "acesos, cortando a neblina."
+    },
+    {
+      "start": 299.91,
+      "end": 301.415,
+      "text": "Três zumbis passaram bem debaixo do"
+    },
+    {
+      "start": 301.415,
+      "end": 302.055,
+      "text": "poste piscando."
+    },
+    {
+      "start": 302.595,
+      "end": 304.875,
+      "text": "Tony prendeu a respiração, entortou o"
+    },
+    {
+      "start": 304.875,
+      "end": 306.315,
+      "text": "ombro e começou a arrastar a"
+    },
+    {
+      "start": 306.315,
+      "end": 307.775,
+      "text": "perna esquerda para imitar a postura"
+    },
+    {
+      "start": 307.775,
+      "end": 308.055,
+      "text": "deles."
+    },
+    {
+      "start": 308.995,
+      "end": 310.655,
+      "text": "Incrivelmente, os infectados olharam"
+    },
+    {
+      "start": 310.655,
+      "end": 312.615,
+      "text": "pro pedrinho, deram uma fungada no"
+    },
+    {
+      "start": 312.615,
+      "end": 314.315,
+      "text": "ar e continuaram andando reto."
+    },
+    {
+      "start": 314.487,
+      "end": 316.106,
+      "text": "Se algum sobrevivente estiver filmando",
+      "speaker": "TONY"
+    },
+    {
+      "start": 316.106,
+      "end": 316.626,
+      "text": "a gente agora,",
+      "speaker": "TONY"
+    },
+    {
+      "start": 317.126,
+      "end": 318.686,
+      "text": "acabou a minha dignidade pro resto",
+      "speaker": "TONY"
+    },
+    {
+      "start": 318.686,
+      "end": 319.286,
+      "text": "do apocalipse.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 319.596,
+      "end": 321.599,
+      "text": "Cinco minutos depois, eles empurraram"
+    },
+    {
+      "start": 321.599,
+      "end": 322.679,
+      "text": "a porta de vidro quebrada do"
+    },
+    {
+      "start": 322.679,
+      "end": 323.779,
+      "text": "mercadinho 24 horas."
+    },
+    {
+      "start": 324.459,
+      "end": 326.059,
+      "text": "As prateleiras estavam quase todas se"
+    },
+    {
+      "start": 326.059,
+      "end": 327.599,
+      "text": "viradas, mas lá no fundo, na"
+    },
+    {
+      "start": 327.599,
+      "end": 329.259,
+      "text": "caixa de força da parede, ainda"
+    },
+    {
+      "start": 329.259,
+      "end": 330.999,
+      "text": "tinha o fusível intacto."
+    },
+    {
+      "start": 331.539,
+      "end": 332.659,
+      "text": "E bem no alto da terceira"
+    },
+    {
+      "start": 332.659,
+      "end": 334.999,
+      "text": "gondola, brilhava o último pacote de"
+    },
+    {
+      "start": 334.999,
+      "end": 336.459,
+      "text": "café extra forte da cidade."
+    },
+    {
+      "start": 336.709,
+      "end": 338.417,
+      "text": "Tony arrancou fuzível sem barulho"
+    },
+    {
+      "start": 338.417,
+      "end": 339.557,
+      "text": "nenhum e guardou no bolso."
+    },
+    {
+      "start": 339.977,
+      "end": 340.897,
+      "text": "Só faltava o café."
+    },
+    {
+      "start": 341.437,
+      "end": 342.717,
+      "text": "Ele esticou o braço na ponta"
+    },
+    {
+      "start": 342.717,
+      "end": 343.137,
+      "text": "dos pés,"
+    },
+    {
+      "start": 343.617,
+      "end": 345.817,
+      "text": "encostando o pacote e esbarrou numa"
+    },
+    {
+      "start": 345.817,
+      "end": 347.797,
+      "text": "pirâmide inteira de latas de milho"
+    },
+    {
+      "start": 347.797,
+      "end": 348.037,
+      "text": "verde."
+    },
+    {
+      "start": 348.617,
+      "end": 349.917,
+      "text": "O estrondo equilibrou pelo quarteiro"
+    },
+    {
+      "start": 349.917,
+      "end": 350.217,
+      "text": "inteiro."
+    },
+    {
+      "start": 350.467,
+      "end": 351.9,
+      "text": "Do corredor escuro dos fundos, um"
+    },
+    {
+      "start": 351.9,
+      "end": 353.26,
+      "text": "zumbi corredor disparou em alta"
+    },
+    {
+      "start": 353.26,
+      "end": 354.82,
+      "text": "velocidade direto na direção do Tony."
+    },
+    {
+      "start": 355.24,
+      "end": 356.2,
+      "text": "Não dava tempo de chegar na"
+    },
+    {
+      "start": 356.2,
+      "end": 356.44,
+      "text": "porta."
+    },
+    {
+      "start": 356.84,
+      "end": 358.38,
+      "text": "Tony ficou encorralado atrás do balcão"
+    },
+    {
+      "start": 358.38,
+      "end": 358.76,
+      "text": "do caixa."
+    },
+    {
+      "start": 359.2,
+      "end": 360.7,
+      "text": "Mas antes que a criatura pulasse,"
+    },
+    {
+      "start": 361.04,
+      "end": 362.08,
+      "text": "Pedrinho entrou bem no meio do"
+    },
+    {
+      "start": 362.08,
+      "end": 363.2,
+      "text": "corredor, abrindo os braços."
+    },
+    {
+      "start": 363.45,
+      "end": 365.545,
+      "text": "Ei, amigão,",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 366.185,
+      "end": 368.345,
+      "text": "a fila do pão francês é",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 368.345,
+      "end": 369.465,
+      "text": "lá nos fundos.",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 369.772,
+      "end": 371.332,
+      "text": "O corredor freou o confuso por"
+    },
+    {
+      "start": 371.332,
+      "end": 372.952,
+      "text": "dois segundos, o tempo exato para"
+    },
+    {
+      "start": 372.952,
+      "end": 374.072,
+      "text": "o Pedrinho empurrar um carrinho de"
+    },
+    {
+      "start": 374.072,
+      "end": 374.892,
+      "text": "compras na frente dele."
+    },
+    {
+      "start": 375.412,
+      "end": 376.652,
+      "text": "Só que o carrinho bateu na"
+    },
+    {
+      "start": 376.652,
+      "end": 378.212,
+      "text": "vitrine e disparou o alarme da"
+    },
+    {
+      "start": 378.212,
+      "end": 378.812,
+      "text": "loja inteira."
+    },
+    {
+      "start": 379.292,
+      "end": 380.232,
+      "text": "A rua acordou na hora."
+    },
+    {
+      "start": 380.692,
+      "end": 382.032,
+      "text": "Tony agarrou o braço do Pedrinho"
+    },
+    {
+      "start": 382.032,
+      "end": 383.692,
+      "text": "e disparou pelo asfalto em direção"
+    },
+    {
+      "start": 383.692,
+      "end": 384.132,
+      "text": "ao Bunker."
+    },
+    {
+      "start": 384.397,
+      "end": 385.277,
+      "text": "Corre, Pedrinho.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 385.577,
+      "end": 386.577,
+      "text": "Eu nunca pensei que ia gritar",
+      "speaker": "TONY"
+    },
+    {
+      "start": 386.577,
+      "end": 387.357,
+      "text": "isso pro morto vivo.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 387.577,
+      "end": 388.757,
+      "text": "Mas acelera essa perna.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 389.172,
+      "end": 390.55,
+      "text": "Eles mergulharam o nosso apão e"
+    },
+    {
+      "start": 390.55,
+      "end": 392.21,
+      "text": "bateram a trava blindada por meio"
+    },
+    {
+      "start": 392.21,
+      "end": 392.97,
+      "text": "segundo de diferença."
+    },
+    {
+      "start": 393.51,
+      "end": 395.19,
+      "text": "Com as mãos tremendo, Tony encaixou"
+    },
+    {
+      "start": 395.19,
+      "end": 396.13,
+      "text": "fuzível novo no gerador."
+    },
+    {
+      "start": 396.63,
+      "end": 398.23,
+      "text": "O motor rugiu forte, a luz"
+    },
+    {
+      "start": 398.23,
+      "end": 399.83,
+      "text": "vermelha sumiu e o painel subiu"
+    },
+    {
+      "start": 399.83,
+      "end": 400.99,
+      "text": "direto para 100%."
+    },
+    {
+      "start": 400.99,
+      "end": 401.79,
+      "text": "O Bunker"
+    },
+    {
+      "start": 401.24,
+      "end": 402.231,
+      "text": "O Bunker estava salvo."
+    },
+    {
+      "start": 402.591,
+      "end": 404.471,
+      "text": "Café passando na cafeteira, ar gelado"
+    },
+    {
+      "start": 404.471,
+      "end": 406.291,
+      "text": "circulando e silêncio lá fora."
+    },
+    {
+      "start": 406.891,
+      "end": 408.331,
+      "text": "Só que no dia 10, quando"
+    },
+    {
+      "start": 408.331,
+      "end": 409.631,
+      "text": "Tony voltou para a sala principal"
+    },
+    {
+      "start": 409.631,
+      "end": 410.731,
+      "text": "com duas canecas na mão,"
+    },
+    {
+      "start": 411.271,
+      "end": 412.491,
+      "text": "ele notou uma coisa impossível."
+    },
+    {
+      "start": 412.971,
+      "end": 414.571,
+      "text": "Um feixe de luz verde vazando"
+    },
+    {
+      "start": 414.571,
+      "end": 415.811,
+      "text": "por trás da estante pesada de"
+    },
+    {
+      "start": 415.811,
+      "end": 416.211,
+      "text": "mantimentos."
+    },
+    {
+      "start": 416.691,
+      "end": 418.131,
+      "text": "Uma luz que nunca tinha acendido"
+    },
+    {
+      "start": 418.131,
+      "end": 419.611,
+      "text": "antes, porque o gerador velho só"
+    },
+    {
+      "start": 419.611,
+      "end": 420.551,
+      "text": "funcionava pela metade."
+    },
+    {
+      "start": 420.801,
+      "end": 422.631,
+      "text": "Os dois juntaram força e arrastaram"
+    },
+    {
+      "start": 422.631,
+      "end": 423.291,
+      "text": "a estante para o lado."
+    },
+    {
+      "start": 423.871,
+      "end": 425.651,
+      "text": "Atrás dela não existia parede de"
+    },
+    {
+      "start": 425.651,
+      "end": 426.551,
+      "text": "concreto nenhuma."
+    },
+    {
+      "start": 426.871,
+      "end": 429.131,
+      "text": "Tinha uma porta circular blindada de"
+    },
+    {
+      "start": 429.131,
+      "end": 431.291,
+      "text": "submarino brilhando em verde neon, com"
+    },
+    {
+      "start": 431.291,
+      "end": 433.591,
+      "text": "uma câmera vermelha gerando devagar e"
+    },
+    {
+      "start": 433.591,
+      "end": 435.031,
+      "text": "uma placa de metal parafusada no"
+    },
+    {
+      "start": 435.031,
+      "end": 435.271,
+      "text": "alto."
+    },
+    {
+      "start": 435.951,
+      "end": 438.051,
+      "text": "Acesso restrito, nível menos dois,"
+    },
+    {
+      "start": 438.471,
+      "end": 439.371,
+      "text": "projeto Lázaro."
+    },
+    {
+      "start": 439.621,
+      "end": 440.861,
+      "text": "No exato instante em que a"
+    },
+    {
+      "start": 440.861,
+      "end": 442.121,
+      "text": "lente da câmera focou no rosto"
+    },
+    {
+      "start": 442.121,
+      "end": 443.721,
+      "text": "do Tony, o rádio no bolso"
+    },
+    {
+      "start": 443.721,
+      "end": 444.901,
+      "text": "dele disparou sozinho."
+    },
+    {
+      "start": 445.151,
+      "end": 446.026,
+      "text": "Tony,",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 446.726,
+      "end": 447.806,
+      "text": "se a luz verde do nível",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 447.806,
+      "end": 449.846,
+      "text": "-2 ligou, ele já sabe que",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 449.846,
+      "end": 450.426,
+      "text": "você desceu.",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 451.046,
+      "end": 452.746,
+      "text": "Você não herdeu esse bunker por",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 452.746,
+      "end": 453.186,
+      "text": "acaso.",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 453.786,
+      "end": 454.846,
+      "text": "Olha o crachá no bolso do",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 454.846,
+      "end": 455.206,
+      "text": "pedrinho.",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 455.558,
+      "end": 457.258,
+      "text": "Tony virou a cabeça bem devagar."
+    },
+    {
+      "start": 457.838,
+      "end": 459.138,
+      "text": "Pedrinho enfiou a mão no bolso"
+    },
+    {
+      "start": 459.138,
+      "end": 460.458,
+      "text": "da camisa xadrez e puxou um"
+    },
+    {
+      "start": 460.458,
+      "end": 461.858,
+      "text": "carachá de laboratório com a própria"
+    },
+    {
+      "start": 461.858,
+      "end": 462.478,
+      "text": "foto dele."
+    },
+    {
+      "start": 462.998,
+      "end": 463.538,
+      "text": "E lá embaixo,"
+    },
+    {
+      "start": 464.198,
+      "end": 466.498,
+      "text": "a assinatura da Tia Marlene, como"
+    },
+    {
+      "start": 466.498,
+      "end": 468.018,
+      "text": "diretora do projeto Lázaro."
+    },
+    {
+      "start": 468.233,
+      "end": 469.666,
+      "text": "Pedrinho, você não era só meu",
+      "speaker": "TONY"
+    },
+    {
+      "start": 469.666,
+      "end": 470.046,
+      "text": "vizinho.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 470.706,
+      "end": 472.486,
+      "text": "Quem realmente matou você na terça",
+      "speaker": "TONY"
+    },
+    {
+      "start": 472.486,
+      "end": 472.786,
+      "text": "-feira?",
+      "speaker": "TONY"
+    },
+    {
+      "start": 472.786,
+      "end": 474.606,
+      "text": "E o que tem atrás dessa",
+      "speaker": "TONY"
+    },
+    {
+      "start": 474.606,
+      "end": 474.926,
+      "text": "porta?",
+      "speaker": "TONY"
+    },
+    {
+      "start": 475.236,
+      "end": 476.244,
+      "text": "Acura, Tony,",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 476.784,
+      "end": 478.584,
+      "text": "ou o que sobrou da sua",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 478.584,
+      "end": 479.104,
+      "text": "tia.",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 479.644,
+      "end": 481.431,
+      "text": "Ali, a 10 metros abaixo da"
+    },
+    {
+      "start": 481.431,
+      "end": 482.051,
+      "text": "própria casa,"
+    },
+    {
+      "start": 482.631,
+      "end": 483.731,
+      "text": "Tony tinha duas escolhas."
+    },
+    {
+      "start": 484.311,
+      "end": 486.031,
+      "text": "Girar aquele volante de ácido e"
+    },
+    {
+      "start": 486.031,
+      "end": 487.451,
+      "text": "descobrir o segredo do projeto Lázaro"
+    },
+    {
+      "start": 487.451,
+      "end": 489.171,
+      "text": "ou empurrar a estante de volta"
+    },
+    {
+      "start": 489.171,
+      "end": 490.431,
+      "text": "e fingir que nunca viu nada."
+    },
+    {
+      "start": 491.011,
+      "end": 492.031,
+      "text": "Se você estivesse no lugar do"
+    },
+    {
+      "start": 492.031,
+      "end": 492.231,
+      "text": "Tony,"
+    },
+    {
+      "start": 492.691,
+      "end": 494.111,
+      "text": "você abria o nível menos dois"
+    },
+    {
+      "start": 494.111,
+      "end": 495.251,
+      "text": "ou trancava tudo?"
+    },
+    {
+      "start": 495.951,
+      "end": 497.191,
+      "text": "Comenta aqui embaixo e já se"
+    },
+    {
+      "start": 497.191,
+      "end": 498.931,
+      "text": "inscreve porque no episódio 2 a"
+    },
+    {
+      "start": 498.931,
+      "end": 499.611,
+      "text": "porta vai abrir."
+    }
+  ]
+}

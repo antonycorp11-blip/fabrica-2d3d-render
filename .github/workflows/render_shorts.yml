@@ -1,0 +1,58 @@
+name: Render 9:16 Shorts Batch in Parallel
+
+on:
+  workflow_dispatch:
+    inputs:
+      shorts_root:
+        description: 'Pasta raiz dos Shorts no repo (ex: jobs/shorts_ep01)'
+        required: true
+        default: 'jobs/shorts_ep01'
+      workers:
+        description: 'Workers Chromium por máquina'
+        required: false
+        default: '4'
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.calc.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: calc
+        run: |
+          node -e '
+            const fs = require("fs");
+            const dirs = fs.readdirSync("${{ inputs.shorts_root }}", { withFileTypes: true })
+              .filter(d => d.isDirectory())
+              .map(d => d.name);
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, "matrix=" + JSON.stringify({ short: dirs }) + "\n");
+          '
+
+  render_short:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: |
+          npm install --no-audit --no-fund
+          npx playwright install chromium --with-deps
+      - name: Render Short ${{ matrix.short }} (1080x1920 Full HD)
+        run: |
+          mkdir -p out_shorts
+          DIR="${{ inputs.shorts_root }}/${{ matrix.short }}"
+          node engine/render.mjs "$DIR/projeto.json" "out_shorts/${{ matrix.short }}_1080p.mp4" \
+            --audio "$DIR/audio_mix.m4a" \
+            --workers "${{ inputs.workers }}"
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height -of default=noprint_wrappers=1 "out_shorts/${{ matrix.short }}_1080p.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ matrix.short }}
+          path: out_shorts/${{ matrix.short }}_1080p.mp4
+          retention-days: 7

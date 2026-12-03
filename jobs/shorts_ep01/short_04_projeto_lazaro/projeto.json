@@ -1,0 +1,758 @@
+{
+  "titulo": "A Porta Secreta Atrás da Estante do Bunker",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 55.93,
+  "scenes": [
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.05,
+            0,
+            0.4
+          ],
+          "expressao": "choque",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "radio",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.992,
+            0,
+            0.2
+          ],
+          "expressao": "triste_desolado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "chave_bunker",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          2.2,
+          2.4,
+          5.8
+        ],
+        "alvo": [
+          0.0,
+          2.1,
+          -2.5
+        ],
+        "fov": 47
+      },
+      "id": "b040_c01_bunker_porta_nivel2",
+      "start": 0.0,
+      "end": 10.362
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.806,
+            0,
+            0.5
+          ],
+          "expressao": "panico",
+          "pose": "maos_cabeca_panico",
+          "animacao": "susto_panico_impacto",
+          "overlay": "exclamacao",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.744,
+            0,
+            0.3
+          ],
+          "expressao": "triste_desolado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "frasco_cura",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.25,
+          4.9
+        ],
+        "alvo": [
+          0.0,
+          1.95,
+          0.3
+        ],
+        "fov": 45
+      },
+      "id": "b041_c01_bunker_porta_nivel2",
+      "start": 10.362,
+      "end": 23.082
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.186,
+            0,
+            0.4
+          ],
+          "expressao": "gritando",
+          "pose": "apontando_frente",
+          "animacao": "tremor_raiva",
+          "overlay": "suor_3gotas",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          1.0,
+          2.15,
+          4.0
+        ],
+        "alvo": [
+          -0.3,
+          1.95,
+          0.4
+        ],
+        "fov": 44
+      },
+      "id": "b042_c01_bunker_porta_nivel2",
+      "start": 23.082,
+      "end": 30.085
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.186,
+            0,
+            0.3
+          ],
+          "expressao": "triste_desolado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -1.0,
+          2.1,
+          4.0
+        ],
+        "alvo": [
+          0.3,
+          1.9,
+          0.3
+        ],
+        "fov": 44
+      },
+      "id": "b043_c01_bunker_porta_nivel2",
+      "start": 30.085,
+      "end": 34.493
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "pull_out_revelacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.992,
+            0,
+            0.4
+          ],
+          "expressao": "determinado",
+          "pose": "maos_cintura",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.992,
+            0,
+            0.3
+          ],
+          "expressao": "zumbi_olhar",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": true,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.0,
+          2.55,
+          6.8
+        ],
+        "alvo": [
+          0.0,
+          2.25,
+          -3.5
+        ],
+        "fov": 48
+      },
+      "badge": {
+        "icone": "🎬",
+        "texto": "EP COMPLETO NO CANAL!",
+        "x": 0.5,
+        "y": 0.12,
+        "tamanho": 38
+      },
+      "id": "b044_c01_bunker_porta_nivel2",
+      "start": 34.493,
+      "end": 55.93
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.0,
+      "end": 0.875,
+      "text": "Tony,",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 1.575,
+      "end": 1.935,
+      "text": "se a",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 1.935,
+      "end": 2.295,
+      "text": "luz verde",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 2.295,
+      "end": 2.655,
+      "text": "do nível",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 2.655,
+      "end": 3.335,
+      "text": "-2 ligou,",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 3.335,
+      "end": 4.015,
+      "text": "ele já",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 4.015,
+      "end": 4.695,
+      "text": "sabe que",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 4.695,
+      "end": 5.275,
+      "text": "você desceu.",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 5.895,
+      "end": 6.462,
+      "text": "Você não",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 6.462,
+      "end": 7.028,
+      "text": "herdeu esse",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 7.028,
+      "end": 7.595,
+      "text": "bunker por",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 7.595,
+      "end": 8.035,
+      "text": "acaso.",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 8.635,
+      "end": 8.988,
+      "text": "Olha o",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 8.988,
+      "end": 9.342,
+      "text": "crachá no",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 9.342,
+      "end": 9.695,
+      "text": "bolso do",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 9.695,
+      "end": 10.055,
+      "text": "pedrinho.",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 10.407,
+      "end": 10.974,
+      "text": "Tony virou"
+    },
+    {
+      "start": 10.974,
+      "end": 11.54,
+      "text": "a cabeça"
+    },
+    {
+      "start": 11.54,
+      "end": 12.107,
+      "text": "bem devagar."
+    },
+    {
+      "start": 12.687,
+      "end": 13.12,
+      "text": "Pedrinho enfiou"
+    },
+    {
+      "start": 13.12,
+      "end": 13.554,
+      "text": "a mão"
+    },
+    {
+      "start": 13.554,
+      "end": 13.987,
+      "text": "no bolso"
+    },
+    {
+      "start": 13.987,
+      "end": 14.427,
+      "text": "da camisa"
+    },
+    {
+      "start": 14.427,
+      "end": 14.867,
+      "text": "xadrez e"
+    },
+    {
+      "start": 14.867,
+      "end": 15.307,
+      "text": "puxou um"
+    },
+    {
+      "start": 15.307,
+      "end": 15.774,
+      "text": "carachá de"
+    },
+    {
+      "start": 15.774,
+      "end": 16.24,
+      "text": "laboratório com"
+    },
+    {
+      "start": 16.24,
+      "end": 16.707,
+      "text": "a própria"
+    },
+    {
+      "start": 16.707,
+      "end": 17.327,
+      "text": "foto dele."
+    },
+    {
+      "start": 17.847,
+      "end": 18.117,
+      "text": "E lá"
+    },
+    {
+      "start": 18.117,
+      "end": 18.387,
+      "text": "embaixo,"
+    },
+    {
+      "start": 19.047,
+      "end": 19.814,
+      "text": "a assinatura"
+    },
+    {
+      "start": 19.814,
+      "end": 20.58,
+      "text": "da Tia"
+    },
+    {
+      "start": 20.58,
+      "end": 21.347,
+      "text": "Marlene, como"
+    },
+    {
+      "start": 21.347,
+      "end": 22.107,
+      "text": "diretora do"
+    },
+    {
+      "start": 22.107,
+      "end": 22.867,
+      "text": "projeto Lázaro."
+    },
+    {
+      "start": 23.082,
+      "end": 23.56,
+      "text": "Pedrinho, você",
+      "speaker": "TONY"
+    },
+    {
+      "start": 23.56,
+      "end": 24.037,
+      "text": "não era",
+      "speaker": "TONY"
+    },
+    {
+      "start": 24.037,
+      "end": 24.515,
+      "text": "só meu",
+      "speaker": "TONY"
+    },
+    {
+      "start": 24.515,
+      "end": 24.895,
+      "text": "vizinho.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 25.555,
+      "end": 26.148,
+      "text": "Quem realmente",
+      "speaker": "TONY"
+    },
+    {
+      "start": 26.148,
+      "end": 26.742,
+      "text": "matou você",
+      "speaker": "TONY"
+    },
+    {
+      "start": 26.742,
+      "end": 27.335,
+      "text": "na terça",
+      "speaker": "TONY"
+    },
+    {
+      "start": 27.335,
+      "end": 27.635,
+      "text": "-feira?",
+      "speaker": "TONY"
+    },
+    {
+      "start": 27.635,
+      "end": 28.242,
+      "text": "E o",
+      "speaker": "TONY"
+    },
+    {
+      "start": 28.242,
+      "end": 28.848,
+      "text": "que tem",
+      "speaker": "TONY"
+    },
+    {
+      "start": 28.848,
+      "end": 29.455,
+      "text": "atrás dessa",
+      "speaker": "TONY"
+    },
+    {
+      "start": 29.455,
+      "end": 29.775,
+      "text": "porta?",
+      "speaker": "TONY"
+    },
+    {
+      "start": 30.085,
+      "end": 31.093,
+      "text": "Acura, Tony,",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 31.633,
+      "end": 32.233,
+      "text": "ou o",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 32.233,
+      "end": 32.833,
+      "text": "que sobrou",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 32.833,
+      "end": 33.433,
+      "text": "da sua",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 33.433,
+      "end": 33.953,
+      "text": "tia.",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 34.493,
+      "end": 35.089,
+      "text": "Ali, a"
+    },
+    {
+      "start": 35.089,
+      "end": 35.684,
+      "text": "10 metros"
+    },
+    {
+      "start": 35.684,
+      "end": 36.28,
+      "text": "abaixo da"
+    },
+    {
+      "start": 36.28,
+      "end": 36.9,
+      "text": "própria casa,"
+    },
+    {
+      "start": 37.48,
+      "end": 38.03,
+      "text": "Tony tinha"
+    },
+    {
+      "start": 38.03,
+      "end": 38.58,
+      "text": "duas escolhas."
+    },
+    {
+      "start": 39.16,
+      "end": 39.733,
+      "text": "Girar aquele"
+    },
+    {
+      "start": 39.733,
+      "end": 40.307,
+      "text": "volante de"
+    },
+    {
+      "start": 40.307,
+      "end": 40.88,
+      "text": "ácido e"
+    },
+    {
+      "start": 40.88,
+      "end": 41.353,
+      "text": "descobrir o"
+    },
+    {
+      "start": 41.353,
+      "end": 41.827,
+      "text": "segredo do"
+    },
+    {
+      "start": 41.827,
+      "end": 42.3,
+      "text": "projeto Lázaro"
+    },
+    {
+      "start": 42.3,
+      "end": 42.873,
+      "text": "ou empurrar"
+    },
+    {
+      "start": 42.873,
+      "end": 43.447,
+      "text": "a estante"
+    },
+    {
+      "start": 43.447,
+      "end": 44.02,
+      "text": "de volta"
+    },
+    {
+      "start": 44.02,
+      "end": 44.44,
+      "text": "e fingir"
+    },
+    {
+      "start": 44.44,
+      "end": 44.86,
+      "text": "que nunca"
+    },
+    {
+      "start": 44.86,
+      "end": 45.28,
+      "text": "viu nada."
+    },
+    {
+      "start": 45.86,
+      "end": 46.2,
+      "text": "Se você"
+    },
+    {
+      "start": 46.2,
+      "end": 46.54,
+      "text": "estivesse no"
+    },
+    {
+      "start": 46.54,
+      "end": 46.88,
+      "text": "lugar do"
+    },
+    {
+      "start": 46.88,
+      "end": 47.08,
+      "text": "Tony,"
+    },
+    {
+      "start": 47.54,
+      "end": 48.013,
+      "text": "você abria"
+    },
+    {
+      "start": 48.013,
+      "end": 48.487,
+      "text": "o nível"
+    },
+    {
+      "start": 48.487,
+      "end": 48.96,
+      "text": "menos dois"
+    },
+    {
+      "start": 48.96,
+      "end": 49.53,
+      "text": "ou trancava"
+    },
+    {
+      "start": 49.53,
+      "end": 50.1,
+      "text": "tudo?"
+    },
+    {
+      "start": 50.8,
+      "end": 51.213,
+      "text": "Comenta aqui"
+    },
+    {
+      "start": 51.213,
+      "end": 51.627,
+      "text": "embaixo e"
+    },
+    {
+      "start": 51.627,
+      "end": 52.04,
+      "text": "já se"
+    },
+    {
+      "start": 52.04,
+      "end": 52.62,
+      "text": "inscreve porque"
+    },
+    {
+      "start": 52.62,
+      "end": 53.2,
+      "text": "no episódio"
+    },
+    {
+      "start": 53.2,
+      "end": 53.78,
+      "text": "2 a"
+    },
+    {
+      "start": 53.78,
+      "end": 54.12,
+      "text": "porta vai"
+    },
+    {
+      "start": 54.12,
+      "end": 54.46,
+      "text": "abrir."
+    }
+  ]
+}
