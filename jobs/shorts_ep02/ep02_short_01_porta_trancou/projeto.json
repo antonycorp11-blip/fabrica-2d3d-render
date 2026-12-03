@@ -1,0 +1,1318 @@
+{
+  "titulo": "A porta do Nível -2 trancou atrás da gente! 😱 #shorts",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 56.83,
+  "scenes": [
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.51,
+            0,
+            -2.35
+          ],
+          "expressao": "determinado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.96,
+            0,
+            -0.1
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -3.4,
+          2.6,
+          5.9
+        ],
+        "alvo": [
+          0.0,
+          2.0,
+          -2.6
+        ],
+        "fov": 47
+      },
+      "id": "b001_c01_bunker_porta_nivel2",
+      "start": 0.0,
+      "end": 4.77
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cameraOpts": {
+        "pos": [
+          0.3,
+          2.6,
+          2.3
+        ],
+        "alvo": [
+          0.0,
+          2.35,
+          -3.9
+        ],
+        "fov": 39
+      },
+      "id": "b001_c02_bunker_porta_nivel2",
+      "start": 4.77,
+      "end": 9.54
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "pull_out_revelacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.51,
+            0,
+            -2.35
+          ],
+          "expressao": "determinado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.42,
+            0,
+            -0.35
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.2,
+          3.5,
+          6.5
+        ],
+        "alvo": [
+          0.0,
+          1.65,
+          -2.4
+        ],
+        "fov": 48
+      },
+      "grafico": {
+        "tipo": "mapa_bunker",
+        "titulo": "DESCIDA AO PROJETO",
+        "x": 0.5,
+        "y": 0.22,
+        "largura": 0.34,
+        "nivelAtual": -2,
+        "rotulos": [
+          "QUINTAL",
+          "NÍVEL -1 · BUNKER",
+          "NÍVEL -2 · CONTENÇÃO",
+          "NÍVEL -3 · SELADO"
+        ]
+      },
+      "id": "b001_c03_bunker_porta_nivel2",
+      "start": 9.54,
+      "end": 14.31
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.51,
+            0,
+            -2.35
+          ],
+          "expressao": "determinado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.96,
+            0,
+            -0.1
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          -3.4,
+          2.6,
+          5.9
+        ],
+        "alvo": [
+          0.0,
+          2.0,
+          -2.6
+        ],
+        "fov": 47
+      },
+      "id": "b002_c01_bunker_porta_nivel2",
+      "start": 14.31,
+      "end": 17.7
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.51,
+            0,
+            -2.35
+          ],
+          "expressao": "determinado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.96,
+            0,
+            -0.1
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          3.1,
+          2.55,
+          5.2
+        ],
+        "alvo": [
+          0.2,
+          1.9,
+          -1.6
+        ],
+        "fov": 43
+      },
+      "id": "b002_c02_bunker_porta_nivel2",
+      "start": 17.7,
+      "end": 21.09
+    },
+    {
+      "cenario": "bunker_porta_nivel2",
+      "camera": "handheld_tensao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.51,
+            0,
+            -2.35
+          ],
+          "expressao": "determinado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.42,
+            0,
+            -0.35
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        }
+      ],
+      "cameraOpts": {
+        "pos": [
+          0.2,
+          3.5,
+          6.5
+        ],
+        "alvo": [
+          0.0,
+          1.65,
+          -2.4
+        ],
+        "fov": 48
+      },
+      "grafico": {
+        "tipo": "mapa_bunker",
+        "titulo": "DESCIDA AO PROJETO",
+        "x": 0.5,
+        "y": 0.22,
+        "largura": 0.34,
+        "nivelAtual": -2,
+        "rotulos": [
+          "QUINTAL",
+          "NÍVEL -1 · BUNKER",
+          "NÍVEL -2 · CONTENÇÃO",
+          "NÍVEL -3 · SELADO"
+        ]
+      },
+      "id": "b002_c03_bunker_porta_nivel2",
+      "start": 21.09,
+      "end": 24.48
+    },
+    {
+      "cenario": "nivel2_corredor_contencao",
+      "camera": "multi_plano_profundidade",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.02,
+            0,
+            0.65
+          ],
+          "expressao": "choque",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.96,
+            0,
+            -0.1
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "cenarioOpts": {
+        "alertaVermelho": true
+      },
+      "cameraOpts": {
+        "pos": [
+          -3.4,
+          2.6,
+          5.9
+        ],
+        "alvo": [
+          0.0,
+          2.0,
+          -2.6
+        ],
+        "fov": 47
+      },
+      "id": "b003_c01_nivel2_corredor_contencao",
+      "start": 24.48,
+      "end": 28.901
+    },
+    {
+      "cenario": "nivel2_corredor_contencao",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cenarioOpts": {
+        "alertaVermelho": true
+      },
+      "cameraOpts": {
+        "pos": [
+          0.3,
+          2.6,
+          2.3
+        ],
+        "alvo": [
+          4.55,
+          0.25,
+          1.95
+        ],
+        "fov": 39
+      },
+      "id": "b003_c02_nivel2_corredor_contencao",
+      "start": 28.901,
+      "end": 33.322
+    },
+    {
+      "cenario": "nivel2_corredor_contencao",
+      "camera": "impacto_shake",
+      "transicao": "zoom_punch",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.42,
+            0,
+            0.8
+          ],
+          "expressao": "choque",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.42,
+            0,
+            -0.35
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "cenarioOpts": {
+        "alertaVermelho": true
+      },
+      "cameraOpts": {
+        "pos": [
+          0.2,
+          3.5,
+          6.5
+        ],
+        "alvo": [
+          0.0,
+          1.65,
+          -2.4
+        ],
+        "fov": 48
+      },
+      "grafico": {
+        "tipo": "card_regras",
+        "titulo": "REGRA 2 DO PEDRINHO",
+        "x": 0.5,
+        "y": 0.22,
+        "largura": 0.34,
+        "cor": "#EF4444",
+        "itens": [
+          {
+            "icone": "●",
+            "texto": "LUZ VERMELHA + ALARME",
+            "destaque": true
+          },
+          {
+            "icone": "10",
+            "texto": "SEGUNDOS SELVAGENS"
+          },
+          {
+            "icone": "✓",
+            "texto": "VERDE RESTAURA A CALMA"
+          }
+        ]
+      },
+      "id": "b003_c03_nivel2_corredor_contencao",
+      "start": 33.322,
+      "end": 37.743
+    },
+    {
+      "cenario": "nivel2_corredor_contencao",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cenarioOpts": {
+        "alertaVermelho": true
+      },
+      "cameraOpts": {
+        "pos": [
+          0.3,
+          2.6,
+          2.3
+        ],
+        "alvo": [
+          4.55,
+          0.25,
+          1.95
+        ],
+        "fov": 39
+      },
+      "id": "b004_c01_nivel2_corredor_contencao",
+      "start": 37.743,
+      "end": 40.593
+    },
+    {
+      "cenario": "nivel2_corredor_contencao",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.02,
+            0,
+            0.65
+          ],
+          "expressao": "suspeita",
+          "pose": "apontando_frente",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.96,
+            0,
+            -0.1
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "cenarioOpts": {
+        "alertaVermelho": true
+      },
+      "cameraOpts": {
+        "pos": [
+          3.1,
+          2.55,
+          5.2
+        ],
+        "alvo": [
+          0.2,
+          1.9,
+          -1.6
+        ],
+        "fov": 43
+      },
+      "id": "b004_c02_nivel2_corredor_contencao",
+      "start": 40.593,
+      "end": 43.443
+    },
+    {
+      "cenario": "nivel2_corredor_contencao",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.42,
+            0,
+            0.8
+          ],
+          "expressao": "suspeita",
+          "pose": "apontando_frente",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_dir"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.42,
+            0,
+            -0.35
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "cenarioOpts": {
+        "alertaVermelho": true
+      },
+      "cameraOpts": {
+        "pos": [
+          0.2,
+          3.5,
+          6.5
+        ],
+        "alvo": [
+          0.0,
+          1.65,
+          -2.4
+        ],
+        "fov": 48
+      },
+      "grafico": {
+        "tipo": "card_regras",
+        "titulo": "REGRA 2 DO PEDRINHO",
+        "x": 0.5,
+        "y": 0.22,
+        "largura": 0.34,
+        "cor": "#EF4444",
+        "itens": [
+          {
+            "icone": "●",
+            "texto": "LUZ VERMELHA + ALARME",
+            "destaque": true
+          },
+          {
+            "icone": "10",
+            "texto": "SEGUNDOS SELVAGENS"
+          },
+          {
+            "icone": "✓",
+            "texto": "VERDE RESTAURA A CALMA"
+          }
+        ]
+      },
+      "id": "b004_c03_nivel2_corredor_contencao",
+      "start": 43.443,
+      "end": 46.293
+    },
+    {
+      "cenario": "nivel2_corredor_contencao",
+      "camera": "aereo_plongee",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.02,
+            0,
+            0.65
+          ],
+          "expressao": "panico",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.96,
+            0,
+            -0.1
+          ],
+          "expressao": "sorriso_feliz",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "cenarioOpts": {
+        "alertaVermelho": true
+      },
+      "cameraOpts": {
+        "pos": [
+          -3.4,
+          2.6,
+          5.9
+        ],
+        "alvo": [
+          0.0,
+          2.0,
+          -2.6
+        ],
+        "fov": 47
+      },
+      "id": "b005_c01_nivel2_corredor_contencao",
+      "start": 46.293,
+      "end": 51.563
+    },
+    {
+      "cenario": "nivel2_corredor_contencao",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "cenarioOpts": {
+        "alertaVermelho": true
+      },
+      "cameraOpts": {
+        "pos": [
+          0.3,
+          2.6,
+          2.3
+        ],
+        "alvo": [
+          4.55,
+          0.25,
+          1.95
+        ],
+        "fov": 39
+      },
+      "id": "b005_c02_nivel2_corredor_contencao",
+      "start": 51.563,
+      "end": 56.83,
+      "badge": {
+        "icone": "🎬",
+        "texto": "EP 02 COMPLETO NO CANAL!",
+        "x": 0.5,
+        "y": 0.11,
+        "tamanho": 36
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.0,
+      "end": 0.427,
+      "text": "Tony girou"
+    },
+    {
+      "start": 0.427,
+      "end": 0.853,
+      "text": "o volante"
+    },
+    {
+      "start": 0.853,
+      "end": 1.28,
+      "text": "da porta"
+    },
+    {
+      "start": 1.28,
+      "end": 2.12,
+      "text": "circular verde."
+    },
+    {
+      "start": 2.54,
+      "end": 3.067,
+      "text": "Do outro"
+    },
+    {
+      "start": 3.067,
+      "end": 3.593,
+      "text": "lado, o"
+    },
+    {
+      "start": 3.593,
+      "end": 4.12,
+      "text": "nível \"-2\","
+    },
+    {
+      "start": 4.12,
+      "end": 4.587,
+      "text": "respondeu com"
+    },
+    {
+      "start": 4.587,
+      "end": 5.053,
+      "text": "o supo"
+    },
+    {
+      "start": 5.053,
+      "end": 5.52,
+      "text": "gelado em"
+    },
+    {
+      "start": 5.52,
+      "end": 5.86,
+      "text": "um corredor"
+    },
+    {
+      "start": 5.86,
+      "end": 6.2,
+      "text": "que não"
+    },
+    {
+      "start": 6.2,
+      "end": 6.54,
+      "text": "aparecia em"
+    },
+    {
+      "start": 6.54,
+      "end": 6.99,
+      "text": "nenhuma planta"
+    },
+    {
+      "start": 6.99,
+      "end": 7.44,
+      "text": "do bunker."
+    },
+    {
+      "start": 7.9,
+      "end": 8.347,
+      "text": "Pedrinho ainda"
+    },
+    {
+      "start": 8.347,
+      "end": 8.793,
+      "text": "segurava o"
+    },
+    {
+      "start": 8.793,
+      "end": 9.24,
+      "text": "crachá"
+    },
+    {
+      "start": 9.24,
+      "end": 9.77,
+      "text": "assinado pela"
+    },
+    {
+      "start": 9.77,
+      "end": 10.3,
+      "text": "Tia Marlene."
+    },
+    {
+      "start": 10.88,
+      "end": 11.433,
+      "text": "Dessa vez,"
+    },
+    {
+      "start": 11.433,
+      "end": 11.987,
+      "text": "Tony não"
+    },
+    {
+      "start": 11.987,
+      "end": 12.54,
+      "text": "podia fingir"
+    },
+    {
+      "start": 12.54,
+      "end": 12.927,
+      "text": "que era"
+    },
+    {
+      "start": 12.927,
+      "end": 13.313,
+      "text": "só uma"
+    },
+    {
+      "start": 13.313,
+      "end": 13.7,
+      "text": "estante fora"
+    },
+    {
+      "start": 13.7,
+      "end": 14.06,
+      "text": "do lugar."
+    },
+    {
+      "start": 14.31,
+      "end": 15.45,
+      "text": "a cura,",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 16.15,
+      "end": 16.2,
+      "text": "Tony,",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 17.05,
+      "end": 17.763,
+      "text": "ou o",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 17.763,
+      "end": 18.477,
+      "text": "que sobrou",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 18.477,
+      "end": 19.19,
+      "text": "da sua",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 19.19,
+      "end": 19.81,
+      "text": "tia,",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 21.05,
+      "end": 22.09,
+      "text": "não me",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 22.09,
+      "end": 23.13,
+      "text": "deixe sozinho",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 23.13,
+      "end": 24.17,
+      "text": "aqui,",
+      "speaker": "PEDRINHO"
+    },
+    {
+      "start": 24.503,
+      "end": 24.863,
+      "text": "Os dois"
+    },
+    {
+      "start": 24.863,
+      "end": 25.223,
+      "text": "entraram."
+    },
+    {
+      "start": 25.483,
+      "end": 25.836,
+      "text": "A porta"
+    },
+    {
+      "start": 25.836,
+      "end": 26.19,
+      "text": "de aço"
+    },
+    {
+      "start": 26.19,
+      "end": 26.543,
+      "text": "bateu atrás"
+    },
+    {
+      "start": 26.543,
+      "end": 27.003,
+      "text": "deles e"
+    },
+    {
+      "start": 27.003,
+      "end": 27.463,
+      "text": "as travas"
+    },
+    {
+      "start": 27.463,
+      "end": 27.923,
+      "text": "correram, uma"
+    },
+    {
+      "start": 27.923,
+      "end": 28.363,
+      "text": "por uma,"
+    },
+    {
+      "start": 28.363,
+      "end": 28.803,
+      "text": "como dentes"
+    },
+    {
+      "start": 28.803,
+      "end": 29.243,
+      "text": "fechando."
+    },
+    {
+      "start": 29.763,
+      "end": 30.163,
+      "text": "Tony tentou"
+    },
+    {
+      "start": 30.163,
+      "end": 30.563,
+      "text": "o volante"
+    },
+    {
+      "start": 30.563,
+      "end": 30.963,
+      "text": "por dentro,"
+    },
+    {
+      "start": 31.203,
+      "end": 31.523,
+      "text": "ele não"
+    },
+    {
+      "start": 31.523,
+      "end": 31.843,
+      "text": "se mexeu."
+    },
+    {
+      "start": 32.463,
+      "end": 33.043,
+      "text": "No teto,"
+    },
+    {
+      "start": 33.043,
+      "end": 33.623,
+      "text": "um círculo"
+    },
+    {
+      "start": 33.623,
+      "end": 34.203,
+      "text": "vermelho acendeu."
+    },
+    {
+      "start": 34.803,
+      "end": 35.223,
+      "text": "O maior"
+    },
+    {
+      "start": 35.223,
+      "end": 35.643,
+      "text": "erro do"
+    },
+    {
+      "start": 35.643,
+      "end": 36.063,
+      "text": "Tony foi"
+    },
+    {
+      "start": 36.063,
+      "end": 36.41,
+      "text": "não ler"
+    },
+    {
+      "start": 36.41,
+      "end": 36.756,
+      "text": "a plaga"
+    },
+    {
+      "start": 36.756,
+      "end": 37.103,
+      "text": "do lado"
+    },
+    {
+      "start": 37.103,
+      "end": 37.503,
+      "text": "de dentro."
+    },
+    {
+      "start": 37.803,
+      "end": 38.923,
+      "text": "Discontaminação automática,",
+      "speaker": "TONY"
+    },
+    {
+      "start": 39.703,
+      "end": 40.376,
+      "text": "não entrar",
+      "speaker": "TONY"
+    },
+    {
+      "start": 40.376,
+      "end": 41.05,
+      "text": "com um",
+      "speaker": "TONY"
+    },
+    {
+      "start": 41.05,
+      "end": 41.723,
+      "text": "paciente reativo",
+      "speaker": "TONY"
+    },
+    {
+      "start": 41.723,
+      "end": 42.383,
+      "text": "a luz",
+      "speaker": "TONY"
+    },
+    {
+      "start": 42.383,
+      "end": 43.043,
+      "text": "vermelha,",
+      "speaker": "TONY"
+    },
+    {
+      "start": 44.363,
+      "end": 44.796,
+      "text": "porque eu",
+      "speaker": "TONY"
+    },
+    {
+      "start": 44.796,
+      "end": 45.23,
+      "text": "li isso",
+      "speaker": "TONY"
+    },
+    {
+      "start": 45.23,
+      "end": 45.663,
+      "text": "depois que",
+      "speaker": "TONY"
+    },
+    {
+      "start": 45.663,
+      "end": 46.283,
+      "text": "trancou.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 46.293,
+      "end": 46.69,
+      "text": "No mapa"
+    },
+    {
+      "start": 46.69,
+      "end": 47.088,
+      "text": "preso a"
+    },
+    {
+      "start": 47.088,
+      "end": 47.485,
+      "text": "parede, o"
+    },
+    {
+      "start": 47.475,
+      "end": 47.908,
+      "text": "caminho descia"
+    },
+    {
+      "start": 47.908,
+      "end": 48.342,
+      "text": "do bunker"
+    },
+    {
+      "start": 48.342,
+      "end": 48.775,
+      "text": "da casa"
+    },
+    {
+      "start": 48.775,
+      "end": 49.515,
+      "text": "para quatro"
+    },
+    {
+      "start": 49.515,
+      "end": 50.255,
+      "text": "setores escondidos."
+    },
+    {
+      "start": 50.655,
+      "end": 51.155,
+      "text": "A primeira"
+    },
+    {
+      "start": 51.155,
+      "end": 51.655,
+      "text": "faixa dizia"
+    },
+    {
+      "start": 51.655,
+      "end": 52.155,
+      "text": "contenção"
+    },
+    {
+      "start": 52.155,
+      "end": 52.715,
+      "text": "biológica."
+    },
+    {
+      "start": 53.155,
+      "end": 53.602,
+      "text": "A segunda,"
+    },
+    {
+      "start": 53.602,
+      "end": 54.048,
+      "text": "que Tony"
+    },
+    {
+      "start": 54.048,
+      "end": 54.495,
+      "text": "não teve"
+    },
+    {
+      "start": 54.495,
+      "end": 55.035,
+      "text": "tempo de"
+    },
+    {
+      "start": 55.035,
+      "end": 55.575,
+      "text": "terminar, dizia"
+    },
+    {
+      "start": 55.575,
+      "end": 56.115,
+      "text": "que um"
+    },
+    {
+      "start": 56.115,
+      "end": 56.355,
+      "text": "alarme agudo"
+    },
+    {
+      "start": 56.355,
+      "end": 56.594,
+      "text": "ativaria a"
+    },
+    {
+      "start": 56.594,
+      "end": 56.834,
+      "text": "Regra 2"
+    }
+  ]
+}

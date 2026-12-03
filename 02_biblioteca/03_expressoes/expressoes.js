@@ -241,6 +241,7 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     overlay = 'nenhum',
     overlayPop = 1.0,
     olhosEscala = 1.0,
+    perfil = 0,
   } = opts;
 
   // Natural automatic blink every ~3.4s (unless eyes are squeezed or arched)
@@ -255,7 +256,25 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
   const talkOpen = falando ? Math.max(0, Math.sin(t * 21.0) * 0.55 + Math.sin(t * 33.0) * 0.35 + 0.2) : 0;
 
   ctx.save();
-  ctx.translate(cx, cy);
+  ctx.translate(cx + (perfil ? 36 : 0), cy);
+  const desenharOlhoPerfil = (desenhar, eyeCtx, x, ...args) => {
+    if (perfil) {
+      eyeCtx.save();
+      eyeCtx.translate(-2, 0);
+      if (x > 0) {
+        eyeCtx.translate(x, 0);
+        eyeCtx.scale(0.84, 1);
+        eyeCtx.translate(-x, 0);
+      }
+      desenhar(eyeCtx, x, ...args);
+      eyeCtx.restore();
+    } else {
+      desenhar(eyeCtx, x, ...args);
+    }
+  };
+  const drawProfileEye = (...args) => desenharOlhoPerfil(drawStandardEye, ...args);
+  const drawProfileHappyEye = (...args) => desenharOlhoPerfil(drawHappyArcEye, ...args);
+  const drawProfileSqueezeEye = (...args) => desenharOlhoPerfil(drawSqueezeEye, ...args);
 
   // Soft cheek blush (signature warmth from Ref 02 frame_1670)
   const blushAlpha = ['alegria_plena', 'sorriso_feliz', 'alivio', 'orgulhoso'].includes(expressaoId) ? 0.34 : 0.16;
@@ -287,8 +306,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
 
   switch (expressaoId) {
     case 'entediado': {
-      drawStandardEye(ctx, -eyeX, eyeY, 29, 31, { pupilX: px, pupilY: py + 4, lidTop: Math.max(0.46, blinkAmt), skinColor });
-      drawStandardEye(ctx, eyeX, eyeY, 29, 31, { pupilX: px, pupilY: py + 4, lidTop: Math.max(0.46, blinkAmt), skinColor });
+      drawProfileEye(ctx, -eyeX, eyeY, 29, 31, { pupilX: px, pupilY: py + 4, lidTop: Math.max(0.46, blinkAmt), skinColor });
+      drawProfileEye(ctx, eyeX, eyeY, 29, 31, { pupilX: px, pupilY: py + 4, lidTop: Math.max(0.46, blinkAmt), skinColor });
       drawEyebrow(ctx, -eyeX, eyeY - 46, 48, 0.05, -8);
       drawEyebrow(ctx, eyeX, eyeY - 46, 48, -0.05, -8);
       // Smug flat/slight smirk
@@ -301,8 +320,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'sorriso_feliz': {
-      drawStandardEye(ctx, -eyeX, eyeY, 31 * olhosEscala, 34 * olhosEscala, { pupilX: px, pupilY: py, lidTop: blinkAmt, skinColor });
-      drawStandardEye(ctx, eyeX, eyeY, 31 * olhosEscala, 34 * olhosEscala, { pupilX: px, pupilY: py, lidTop: blinkAmt, skinColor });
+      drawProfileEye(ctx, -eyeX, eyeY, 31 * olhosEscala, 34 * olhosEscala, { pupilX: px, pupilY: py, lidTop: blinkAmt, skinColor });
+      drawProfileEye(ctx, eyeX, eyeY, 31 * olhosEscala, 34 * olhosEscala, { pupilX: px, pupilY: py, lidTop: blinkAmt, skinColor });
       drawEyebrow(ctx, -eyeX, eyeY - 52, 46, -0.08, -10);
       drawEyebrow(ctx, eyeX, eyeY - 52, 46, 0.08, -10);
       drawOpenMouth(ctx, 0, 56, 78, 36 + talkOpen * 16, true);
@@ -310,8 +329,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'alegria_plena': {
-      drawHappyArcEye(ctx, -eyeX, eyeY + 4, 26);
-      drawHappyArcEye(ctx, eyeX, eyeY + 4, 26);
+      drawProfileHappyEye(ctx, -eyeX, eyeY + 4, 26);
+      drawProfileHappyEye(ctx, eyeX, eyeY + 4, 26);
       drawEyebrow(ctx, -eyeX, eyeY - 42, 42, -0.1, -8);
       drawEyebrow(ctx, eyeX, eyeY - 42, 42, 0.1, -8);
       if (talkOpen > 0.25) {
@@ -324,8 +343,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'choque': {
-      drawStandardEye(ctx, -eyeX, eyeY, 37, 42, { pupilX: px * 0.4, pupilY: py * 0.4, pupilR: 11, skinColor });
-      drawStandardEye(ctx, eyeX, eyeY, 37, 42, { pupilX: px * 0.4, pupilY: py * 0.4, pupilR: 11, skinColor });
+      drawProfileEye(ctx, -eyeX, eyeY, 37, 42, { pupilX: px * 0.4, pupilY: py * 0.4, pupilR: 11, skinColor });
+      drawProfileEye(ctx, eyeX, eyeY, 37, 42, { pupilX: px * 0.4, pupilY: py * 0.4, pupilR: 11, skinColor });
       drawEyebrow(ctx, -eyeX, eyeY - 62, 48, -0.22, -12);
       drawEyebrow(ctx, eyeX, eyeY - 62, 48, 0.22, -12);
       drawOpenMouth(ctx, 0, 62, 64, 52 + talkOpen * 14, false);
@@ -334,8 +353,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
 
     case 'panico': {
       const vib = Math.sin(t * 50) * 2.5;
-      drawStandardEye(ctx, -eyeX, eyeY, 38, 44, { pupilX: vib, pupilY: 0, pupilR: 9, skinColor });
-      drawStandardEye(ctx, eyeX, eyeY, 38, 44, { pupilX: -vib, pupilY: 0, pupilR: 9, skinColor });
+      drawProfileEye(ctx, -eyeX, eyeY, 38, 44, { pupilX: vib, pupilY: 0, pupilR: 9, skinColor });
+      drawProfileEye(ctx, eyeX, eyeY, 38, 44, { pupilX: -vib, pupilY: 0, pupilR: 9, skinColor });
       drawEyebrow(ctx, -eyeX, eyeY - 64, 48, -0.35, -14);
       drawEyebrow(ctx, eyeX, eyeY - 64, 48, 0.35, -14);
       // Inverted D panic scream mouth (Ref 01 F1124)
@@ -355,8 +374,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'raiva_esforco': {
-      drawSqueezeEye(ctx, -eyeX, eyeY, 1, 24);
-      drawSqueezeEye(ctx, eyeX, eyeY, -1, 24);
+      drawProfileSqueezeEye(ctx, -eyeX, eyeY, 1, 24);
+      drawProfileSqueezeEye(ctx, eyeX, eyeY, -1, 24);
       drawEyebrow(ctx, -eyeX, eyeY - 40, 50, 0.36, 4, 9);
       drawEyebrow(ctx, eyeX, eyeY - 40, 50, -0.36, 4, 9);
       drawGrittedTeethMouth(ctx, 0, 56, 86, 34 + talkOpen * 6);
@@ -365,8 +384,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
 
     case 'estresse_assimetrico': {
       // Exact Ref 02 F0019 comedic snap! One eye squeezed ">", one giant stressed "O"
-      drawSqueezeEye(ctx, -eyeX, eyeY, 1, 24);
-      drawStandardEye(ctx, eyeX, eyeY, 37, 39, { pupilX: 0, pupilY: 0, pupilR: 11, skinColor });
+      drawProfileSqueezeEye(ctx, -eyeX, eyeY, 1, 24);
+      drawProfileEye(ctx, eyeX, eyeY, 37, 39, { pupilX: 0, pupilY: 0, pupilR: 11, skinColor });
       drawEyebrow(ctx, -eyeX, eyeY - 44, 46, 0.25, 0);
       drawEyebrow(ctx, eyeX, eyeY - 56, 48, 0.18, -12);
       drawGrittedTeethMouth(ctx, 0, 58, 76, 30);
@@ -374,8 +393,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'triste_desolado': {
-      drawStandardEye(ctx, -eyeX, eyeY + 6, 26, 28, { pupilX: 0, pupilY: 8, pupilR: 12, lidTop: 0.25, skinColor, underBag: true });
-      drawStandardEye(ctx, eyeX, eyeY + 6, 26, 28, { pupilX: 0, pupilY: 8, pupilR: 12, lidTop: 0.25, skinColor, underBag: true });
+      drawProfileEye(ctx, -eyeX, eyeY + 6, 26, 28, { pupilX: 0, pupilY: 8, pupilR: 12, lidTop: 0.25, skinColor, underBag: true });
+      drawProfileEye(ctx, eyeX, eyeY + 6, 26, 28, { pupilX: 0, pupilY: 8, pupilR: 12, lidTop: 0.25, skinColor, underBag: true });
       drawEyebrow(ctx, -eyeX, eyeY - 34, 48, -0.34, 6);
       drawEyebrow(ctx, eyeX, eyeY - 34, 48, 0.34, 6);
       // Sad quivering frown
@@ -387,8 +406,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'malicia': {
-      drawStandardEye(ctx, -eyeX, eyeY, 30, 26, { pupilX: px + 4, pupilY: py, lidTop: 0.34, lidBottom: 0.18, skinColor });
-      drawStandardEye(ctx, eyeX, eyeY, 30, 26, { pupilX: px + 4, pupilY: py, lidTop: 0.34, lidBottom: 0.18, skinColor });
+      drawProfileEye(ctx, -eyeX, eyeY, 30, 26, { pupilX: px + 4, pupilY: py, lidTop: 0.34, lidBottom: 0.18, skinColor });
+      drawProfileEye(ctx, eyeX, eyeY, 30, 26, { pupilX: px + 4, pupilY: py, lidTop: 0.34, lidBottom: 0.18, skinColor });
       drawEyebrow(ctx, -eyeX, eyeY - 42, 52, 0.32, 6, 9);
       drawEyebrow(ctx, eyeX, eyeY - 42, 52, -0.32, 6, 9);
       drawOpenMouth(ctx, 0, 56, 86, 34 + talkOpen * 12, true);
@@ -396,8 +415,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'suspeita': {
-      drawStandardEye(ctx, -eyeX, eyeY, 29, 26, { pupilX: 11, pupilY: 0, lidTop: 0.38, lidBottom: 0.22, skinColor });
-      drawStandardEye(ctx, eyeX, eyeY, 29, 26, { pupilX: 11, pupilY: 0, lidTop: 0.38, lidBottom: 0.22, skinColor });
+      drawProfileEye(ctx, -eyeX, eyeY, 29, 26, { pupilX: 11, pupilY: 0, lidTop: 0.38, lidBottom: 0.22, skinColor });
+      drawProfileEye(ctx, eyeX, eyeY, 29, 26, { pupilX: 11, pupilY: 0, lidTop: 0.38, lidBottom: 0.22, skinColor });
       drawEyebrow(ctx, -eyeX, eyeY - 40, 48, 0.16, 0);
       drawEyebrow(ctx, eyeX, eyeY - 44, 48, -0.06, -8);
       ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.lineCap = 'round';
@@ -409,8 +428,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'curioso': {
-      drawStandardEye(ctx, -eyeX, eyeY, 31, 34, { pupilX: px, pupilY: py - 3, lidTop: blinkAmt, skinColor });
-      drawStandardEye(ctx, eyeX, eyeY, 35, 38, { pupilX: px, pupilY: py - 3, lidTop: blinkAmt, skinColor });
+      drawProfileEye(ctx, -eyeX, eyeY, 31, 34, { pupilX: px, pupilY: py - 3, lidTop: blinkAmt, skinColor });
+      drawProfileEye(ctx, eyeX, eyeY, 35, 38, { pupilX: px, pupilY: py - 3, lidTop: blinkAmt, skinColor });
       drawEyebrow(ctx, -eyeX, eyeY - 46, 46, 0.08, -4);
       drawEyebrow(ctx, eyeX, eyeY - 58, 46, 0.16, -14);
       ctx.fillStyle = '#4A1826'; ctx.strokeStyle = INK; ctx.lineWidth = 6;
@@ -420,8 +439,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'orgulhoso': {
-      drawStandardEye(ctx, -eyeX, eyeY, 29, 28, { pupilX: px, pupilY: 2, lidTop: 0.3, skinColor });
-      drawStandardEye(ctx, eyeX, eyeY, 29, 28, { pupilX: px, pupilY: 2, lidTop: 0.3, skinColor });
+      drawProfileEye(ctx, -eyeX, eyeY, 29, 28, { pupilX: px, pupilY: 2, lidTop: 0.3, skinColor });
+      drawProfileEye(ctx, eyeX, eyeY, 29, 28, { pupilX: px, pupilY: 2, lidTop: 0.3, skinColor });
       drawEyebrow(ctx, -eyeX, eyeY - 48, 48, -0.14, -10);
       drawEyebrow(ctx, eyeX, eyeY - 48, 48, 0.14, -10);
       ctx.strokeStyle = INK; ctx.lineWidth = 8; ctx.lineCap = 'round';
@@ -433,8 +452,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'cansado': {
-      drawStandardEye(ctx, -eyeX, eyeY + 4, 29, 28, { pupilX: px, pupilY: 4, lidTop: Math.max(0.54, blinkAmt), skinColor, underBag: true });
-      drawStandardEye(ctx, eyeX, eyeY + 4, 29, 28, { pupilX: px, pupilY: 4, lidTop: Math.max(0.54, blinkAmt), skinColor, underBag: true });
+      drawProfileEye(ctx, -eyeX, eyeY + 4, 29, 28, { pupilX: px, pupilY: 4, lidTop: Math.max(0.54, blinkAmt), skinColor, underBag: true });
+      drawProfileEye(ctx, eyeX, eyeY + 4, 29, 28, { pupilX: px, pupilY: 4, lidTop: Math.max(0.54, blinkAmt), skinColor, underBag: true });
       drawEyebrow(ctx, -eyeX, eyeY - 38, 46, -0.22, 4);
       drawEyebrow(ctx, eyeX, eyeY - 38, 46, 0.22, 4);
       ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.lineCap = 'round';
@@ -446,8 +465,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'gritando': {
-      drawStandardEye(ctx, -eyeX, eyeY, 34, 38, { pupilX: px, pupilY: py, pupilR: 13, skinColor });
-      drawStandardEye(ctx, eyeX, eyeY, 34, 38, { pupilX: px, pupilY: py, pupilR: 13, skinColor });
+      drawProfileEye(ctx, -eyeX, eyeY, 34, 38, { pupilX: px, pupilY: py, pupilR: 13, skinColor });
+      drawProfileEye(ctx, eyeX, eyeY, 34, 38, { pupilX: px, pupilY: py, pupilR: 13, skinColor });
       drawEyebrow(ctx, -eyeX, eyeY - 56, 52, 0.34, 6, 9);
       drawEyebrow(ctx, eyeX, eyeY - 56, 52, -0.34, 6, 9);
       drawOpenMouth(ctx, 0, 60, 82, 56 + talkOpen * 14, false);
@@ -455,8 +474,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
     }
 
     case 'alivio': {
-      drawHappyArcEye(ctx, -eyeX, eyeY + 2, 24, true);
-      drawHappyArcEye(ctx, eyeX, eyeY + 2, 24, true);
+      drawProfileHappyEye(ctx, -eyeX, eyeY + 2, 24, true);
+      drawProfileHappyEye(ctx, eyeX, eyeY + 2, 24, true);
       drawEyebrow(ctx, -eyeX, eyeY - 40, 44, -0.2, -6);
       drawEyebrow(ctx, eyeX, eyeY - 40, 44, 0.2, -6);
       ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.lineCap = 'round';
@@ -466,8 +485,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
 
     case 'zumbi_olhar': {
       // Eerie asymmetric zombie eyes with dark sunken bags & open eerie jaw
-      drawStandardEye(ctx, -eyeX, eyeY + 2, 33, 35, { pupilX: 3, pupilY: -4, pupilR: 7, lidTop: 0.22, skinColor, underBag: true, sparkle: false });
-      drawStandardEye(ctx, eyeX, eyeY - 4, 25, 27, { pupilX: -2, pupilY: 5, pupilR: 6, lidTop: 0.35, skinColor, underBag: true, sparkle: false });
+      drawProfileEye(ctx, -eyeX, eyeY + 2, 33, 35, { pupilX: 3, pupilY: -4, pupilR: 7, lidTop: 0.22, skinColor, underBag: true, sparkle: false });
+      drawProfileEye(ctx, eyeX, eyeY - 4, 25, 27, { pupilX: -2, pupilY: 5, pupilR: 6, lidTop: 0.35, skinColor, underBag: true, sparkle: false });
       drawEyebrow(ctx, -eyeX, eyeY - 40, 46, -0.22, 6);
       drawEyebrow(ctx, eyeX, eyeY - 36, 46, 0.28, -4);
       // Hollow eerie mouth with uneven teeth
@@ -485,8 +504,8 @@ export function desenharExpressao2D(ctx, cx, cy, expressaoId = 'neutro', opts = 
 
     case 'neutro':
     default: {
-      drawStandardEye(ctx, -eyeX, eyeY, 30, 33, { pupilX: px, pupilY: py, lidTop: blinkAmt, skinColor });
-      drawStandardEye(ctx, eyeX, eyeY, 30, 33, { pupilX: px, pupilY: py, lidTop: blinkAmt, skinColor });
+      drawProfileEye(ctx, -eyeX, eyeY, 30, 33, { pupilX: px, pupilY: py, lidTop: blinkAmt, skinColor });
+      drawProfileEye(ctx, eyeX, eyeY, 30, 33, { pupilX: px, pupilY: py, lidTop: blinkAmt, skinColor });
       drawEyebrow(ctx, -eyeX, eyeY - 48, 46, -0.04, -7);
       drawEyebrow(ctx, eyeX, eyeY - 48, 46, 0.04, -7);
       if (talkOpen > 0.2) {

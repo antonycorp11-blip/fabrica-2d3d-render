@@ -151,13 +151,15 @@ export function desenharMembroIK(ctx, ax, ay, tx, ty, L1, L2, bendDir, opts = {}
   return { jx, jy, ex, ey };
 }
 
-export function desenharTorso2D(ctx, cx, cy, w, h, cfg) {
+export function desenharTorso2D(ctx, cx, cy, w, h, cfg, opts = {}) {
   const {
     corRoupa = '#26A69A',
     corDetalhe = '#D94E4E',
     estiloRoupa = 'camiseta_lisa',
     numero = '10',
   } = cfg;
+  const perfil = opts.perfil || 0;
+  if (perfil) w *= 0.78;
 
   ctx.save();
   ctx.translate(cx, cy);
@@ -182,6 +184,7 @@ export function desenharTorso2D(ctx, cx, cy, w, h, cfg) {
   ctx.save();
   drawPillPath();
   ctx.clip();
+  if (perfil) ctx.translate(26, 0);
 
   if (estiloRoupa === 'terno_gravata') {
     // White shirt V-neck + bold tie (Ref 01 Boss)
@@ -285,6 +288,7 @@ export function desenharTorso2D(ctx, cx, cy, w, h, cfg) {
   }
 
   // Rim highlight on left side of torso
+  if (perfil) ctx.translate(-26, 0);
   ctx.fillStyle = 'rgba(255,255,255,0.16)';
   ctx.beginPath();
   ctx.ellipse(-w * 0.33, -h * 0.1, w * 0.12, h * 0.35, 0, 0, Math.PI * 2);
@@ -301,7 +305,7 @@ export function desenharTorso2D(ctx, cx, cy, w, h, cfg) {
   ctx.restore();
 }
 
-export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts) {
+export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts = {}) {
   const {
     corPele = '#F3C7A4',
     corCabelo = '#4A2C1D',
@@ -309,9 +313,24 @@ export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts) {
     acessorio = 'nenhum',
     corDetalhe = '#D94E4E',
   } = cfg;
+  const perfil = exprOpts.perfil || 0;
 
   ctx.save();
   ctx.translate(cx, cy);
+  const headPath = () => {
+    ctx.beginPath();
+    if (!perfil) {
+      ctx.ellipse(0, 0, raio * 1.04, raio * 0.96, 0, 0, Math.PI * 2);
+    } else {
+      ctx.moveTo(0, -raio * 0.96);
+      ctx.bezierCurveTo(-raio * 0.78, -raio * 1.02, -raio * 1.04, -raio * 0.55, -raio * 1.04, 0);
+      ctx.bezierCurveTo(-raio * 1.02, raio * 0.6, -raio * 0.55, raio * 0.98, 0, raio * 0.96);
+      ctx.bezierCurveTo(raio * 0.72, raio * 0.96, raio * 1.02, raio * 0.55, raio * 1.02, raio * 0.19);
+      ctx.bezierCurveTo(raio * 1.22, raio * 0.18, raio * 1.27, raio * 0.10, raio * 1.08, raio * 0.04);
+      ctx.bezierCurveTo(raio * 1.06, -raio * 0.55, raio * 0.7, -raio * 0.98, 0, -raio * 0.96);
+      ctx.closePath();
+    }
+  };
 
   // Back hair layer for curly afro or bun
   if (cabelo === 'afro_cachos') {
@@ -336,15 +355,13 @@ export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts) {
   hGrad.addColorStop(0.62, corPele);
   hGrad.addColorStop(1, shadeColor(corPele, -42));
 
-  ctx.beginPath();
-  ctx.ellipse(0, 0, raio * 1.04, raio * 0.96, 0, 0, Math.PI * 2);
+  headPath();
   ctx.fillStyle = hGrad;
   ctx.fill();
 
   // Clip front hair cap to head shape
   ctx.save();
-  ctx.beginPath();
-  ctx.ellipse(0, 0, raio * 1.04, raio * 0.96, 0, 0, Math.PI * 2);
+  headPath();
   ctx.clip();
 
   if (cabelo === 'curto_classico') {
@@ -431,13 +448,21 @@ export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts) {
   ctx.restore();
 
   // Crisp outer head outline
-  ctx.beginPath();
-  ctx.ellipse(0, 0, raio * 1.04, raio * 0.96, 0, 0, Math.PI * 2);
+  headPath();
   ctx.strokeStyle = INK;
   ctx.lineWidth = 9;
   ctx.stroke();
 
   // Hats on top of head
+  if (perfil) {
+    ctx.strokeStyle = 'rgba(31,24,41,0.75)';
+    ctx.lineWidth = 4;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(raio * 0.88, raio * 0.08);
+    ctx.quadraticCurveTo(raio * 1.03, raio * 0.15, raio * 1.11, raio * 0.11);
+    ctx.stroke();
+  }
   if (cabelo === 'chapeu_explorador') {
     ctx.fillStyle = '#D8BA7E'; ctx.strokeStyle = INK; ctx.lineWidth = 8;
     // Crown
@@ -480,6 +505,10 @@ export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts) {
   });
 
   // Glasses / Mustache / Beard overlays
+  if (perfil) {
+    ctx.save();
+    ctx.translate(34, 0);
+  }
   if (acessorio === 'oculos_redondos') {
     ctx.strokeStyle = INK;
     ctx.lineWidth = 7;
@@ -504,6 +533,7 @@ export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts) {
     ctx.quadraticCurveTo(28, 34, 0, 44);
     ctx.fill(); ctx.stroke();
   }
+  if (perfil) ctx.restore();
 
   ctx.restore();
 }

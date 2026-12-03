@@ -25,10 +25,83 @@ import { calcularEstadoAnimacao } from '../06_animacoes/animacoes.js';
 import { construirCenario3D } from '../07_cenarios/cenarios.js';
 import { criarObjeto3D } from '../09_objetos/objetos.js';
 import { configurarSombrasRenderer, criarSombraContato, atualizarSombraPorAltura } from '../12_sombras/sombras.js';
-import { criarPoeira3D, desenharVFX2D, desenharBadge2D } from '../13_efeitos_visuais/efeitos_visuais.js';
+import { criarPoeira3D, desenharVFX2D, desenharBadge2D, desenharGraficoExplicativo2D } from '../13_efeitos_visuais/efeitos_visuais.js';
 import { aplicarTransicaoEntrada } from '../14_transicoes/transicoes.js';
 import { atualizarCamera3D } from '../15_camera/camera.js';
 import { ease, lerp } from '../05_movimentos/movimentos.js';
+
+function direcaoPerfil(actor) {
+  if (actor.orientacaoCorpo === 'perfil_dir') return 1;
+  if (actor.orientacaoCorpo === 'perfil_esq') return -1;
+  if (actor.orientacaoCorpo === 'auto' && actor.moverPara &&
+      Math.abs(actor.moverPara[0] - actor.basePos[0]) > 0.25) {
+    return actor.moverPara[0] > actor.basePos[0] ? 1 : -1;
+  }
+  return 0;
+}
+
+function corSombreada(cor) {
+  const hex = /^#([\da-f]{6})$/i.exec(cor);
+  if (!hex) return cor;
+  const n = parseInt(hex[1], 16);
+  const canal = (v) => Math.round(v * 0.82);
+  return `rgb(${canal((n >> 16) & 255)},${canal((n >> 8) & 255)},${canal(n & 255)})`;
+}
+
+function desenharPersonagemPerfil(ctx, cfg, anim, opts) {
+  const { t, fase = 0, pose = 'idle_respirando', expressao, overlay, itemMao, falando } = opts;
+  const correndo = pose === 'correndo';
+  const fasePasso = t * (correndo ? 11.5 : 7.2) + fase;
+  const passo = Math.sin(fasePasso);
+  const avanco = Math.cos(fasePasso);
+  const hipY = 720;
+  const torsoCX = 512;
+  const inclinar = (correndo ? 0.17 : 0.09) + anim.torsoLean * 0.25;
+  const corPerna = cfg.corCalca || '#2F3E4E';
+  const corBraco = ['terno_gravata', 'jaleco_cientista', 'casaco_historico'].includes(cfg.estiloRoupa)
+    ? (cfg.corRoupa || cfg.corPele || '#F3C7A4') : (cfg.corPele || '#F3C7A4');
+  const pernaOpts = { espessura: 24, ehPerna: true };
+  const bracoOpts = { espessura: 20, corPonta: cfg.corPele, raioPonta: 18, lado: 'dir' };
+
+  // Separate depth lanes prevent the feet from crossing in X.
+  const peTrasX = 435 - passo * 45;
+  const peFrenteX = 590 + passo * 50;
+  const peTrasY = 905 - Math.max(0, -avanco) * (correndo ? 63 : 43);
+  const peFrenteY = 905 - Math.max(0, avanco) * (correndo ? 70 : 48);
+  desenharMembroIK(ctx, 500, hipY, peTrasX, peTrasY, 112, 112, -1, {
+    ...pernaOpts, cor: corSombreada(corPerna), corSapato: '#191722',
+  });
+  desenharMembroIK(ctx, 490, 552, 454 + passo * 55, 661 + avanco * 20, 105, 105, -1, {
+    ...bracoOpts, cor: corSombreada(corBraco), corPonta: corSombreada(cfg.corPele || '#F3C7A4'),
+  });
+
+  ctx.save();
+  ctx.translate(torsoCX, hipY);
+  ctx.rotate(inclinar);
+  ctx.translate(-torsoCX, -hipY);
+  desenharTorso2D(ctx, torsoCX, 615, 216, 246, cfg, { perfil: 1 });
+  ctx.restore();
+
+  desenharMembroIK(ctx, 530, hipY, peFrenteX, peFrenteY, 112, 112, 1, {
+    ...pernaOpts, cor: corPerna,
+  });
+  const maoFrente = desenharMembroIK(ctx, 550 + inclinar * 25, 550,
+    596 - passo * 60, 657 - avanco * 18, 105, 105, 1, {
+      ...bracoOpts, cor: corBraco,
+    });
+  if (itemMao && itemMao !== 'nenhum') {
+    desenharItemMao2D(ctx, maoFrente.ex + 10, maoFrente.ey - 10, itemMao);
+  }
+
+  ctx.save();
+  ctx.translate(531 + inclinar * 62, 378 + anim.headOffsetY);
+  ctx.rotate(anim.headTilt + inclinar * 0.18);
+  desenharCabeca2D(ctx, 0, 0, 154, cfg, {
+    expressao, t, falando, overlay, overlayPop: anim.overlayPop,
+    lookX: anim.lookX, lookY: anim.lookY, perfil: 1,
+  });
+  ctx.restore();
+}
 
 /**
  * Desenha um personagem 2D completo em um contexto Canvas 2D arbitrário
@@ -44,12 +117,15 @@ export function desenharPersonagem2DNoCanvas(ctx, cfg, anim, opts = {}) {
     virarX = false,
     nuvemPessoal = false,
     tintOverlay = null,
+    perfil = 0,
+    pose = 'idle_respirando',
+    fase = 0,
   } = opts;
 
   ctx.save();
   // Anchor at feet center (512, 910)
   ctx.translate(anim.offsetX, anim.offsetY);
-  if (virarX) ctx.scale(-1, 1);
+  if (perfil === -1 || (perfil === 0 && virarX)) ctx.scale(-1, 1);
   ctx.scale(anim.scaleX, anim.scaleY);
   ctx.translate(-512, -910);
 
@@ -61,6 +137,9 @@ export function desenharPersonagem2DNoCanvas(ctx, cfg, anim, opts = {}) {
   const headCX = 512 + anim.torsoLean * 85;
   const headCY = 378 + anim.headOffsetY;
 
+  if (perfil !== 0) {
+    desenharPersonagemPerfil(ctx, cfg, anim, { t, fase, pose, expressao, overlay, itemMao, falando });
+  } else {
   // 1. Legs (thin articulated 2-bone IK limbs with natural outward knee bend — zero X-crossing!)
   desenharMembroIK(ctx, torsoCX - 48, hipY, anim.leftFoot[0], anim.leftFoot[1], 95, 95, 1, {
     cor: cfg.corCalca || '#2F3E4E',
@@ -124,6 +203,7 @@ export function desenharPersonagem2DNoCanvas(ctx, cfg, anim, opts = {}) {
     lookY: anim.lookY,
   });
   ctx.restore();
+  }
 
   // Optional stylized 2D personal stormcloud with CLEAN UNIFIED silhouette outline (Ref 01 frame_1980!)
   if (nuvemPessoal) {
@@ -170,6 +250,7 @@ export class Character2DActor {
     this.expressao = config.expressao || 'neutro';
     this.pose = config.pose || 'idle_respirando';
     this.animacao = config.animacao || 'respiracao_viva';
+    this.orientacaoCorpo = config.orientacaoCorpo || 'auto';
     this.overlay = config.overlay || 'nenhum';
     this.itemMao = config.itemMao || 'nenhum';
     this.falando = Boolean(config.falando);
@@ -255,6 +336,9 @@ export class Character2DActor {
       falando: this.falando,
       virarX: this.virarX,
       nuvemPessoal: this.nuvemPessoal,
+      perfil: direcaoPerfil(this),
+      pose: this.pose,
+      fase: this.fase,
     });
     this.ctx.restore();
     this.texture.needsUpdate = true;
@@ -748,6 +832,9 @@ export class AnimationStage {
             falando: actor.falando,
             virarX: actor.virarX,
             nuvemPessoal: actor.nuvemPessoal,
+            perfil: direcaoPerfil(actor),
+            pose: actor.pose,
+            fase: actor.fase,
           });
           ctx.restore();
         }
@@ -805,6 +892,9 @@ export class AnimationStage {
     }
     if (sceneDef.capitulo) {
       desenharCapituloHUD(ctx, W, H, sceneDef.capitulo, localT);
+    }
+    if (sceneDef.grafico) {
+      desenharGraficoExplicativo2D(ctx, W, H, sceneDef.grafico, localT);
     }
 
     // LAYER 7: Crisp Word-by-Word / Cinema Dialogue Subtitles

@@ -226,3 +226,177 @@ export function desenharBadge2D(ctx, W, H, badge, localT = 0) {
 
   ctx.restore();
 }
+
+/** Gráficos de cena em coordenadas de tela, sempre contidos na área acima da legenda. */
+export function desenharGraficoExplicativo2D(ctx, W, H, grafico, localT = 0) {
+  if (!grafico || !['card_regras', 'mapa_bunker', 'medidor_status', 'dossie_pista'].includes(grafico.tipo)) return;
+  const s = Math.min(W, H) / 1080;
+  const gs = s * (W > H ? 0.68 : 0.78);
+  // Portrait subtitles sit at 74%; reserve extra space around their outline.
+  const limiteY = W > H ? H * 0.76 : H * 0.66;
+  const margem = 26 * s;
+  const posicao = (v, tamanho, padrao) => v == null ? tamanho * padrao : (Math.abs(v) <= 1 ? tamanho * v : v * s);
+  const itens = Array.isArray(grafico.itens) ? grafico.itens : [];
+  const barras = Array.isArray(grafico.barras) ? grafico.barras : [];
+  const linhas = Array.isArray(grafico.linhas) ? grafico.linhas : [];
+  const alturaIdeal = grafico.tipo === 'card_regras' ? Math.max(220, 122 + itens.length * 76)
+    : grafico.tipo === 'medidor_status' ? Math.max(230, 123 + barras.length * 96)
+    : grafico.tipo === 'dossie_pista' ? Math.max(275, 205 + linhas.length * 45) : 450;
+  const larguraDesejada = grafico.largura == null ? 680 * gs
+    : (Math.abs(grafico.largura) <= 1 ? W * grafico.largura : grafico.largura * gs);
+  const largura = Math.min(larguraDesejada, W - 2 * margem);
+  const altura = Math.min(alturaIdeal * gs, limiteY - 2 * margem);
+  // Treat normalized x,y (0..1) as clean card center so 0.19 hugs left and 0.81 hugs right!
+  const rawCx = posicao(grafico.x, W, 0.81);
+  const rawCy = posicao(grafico.y, H, 0.30);
+  const x = Math.max(margem, Math.min(W - margem - largura, rawCx - largura / 2));
+  const y = Math.max(margem + (W > H ? 64 * s : 0), Math.min(limiteY - margem - altura, rawCy - altura / 2));
+  if (largura <= 0 || altura <= 0) return;
+  const w = largura / gs;
+  const h = altura / gs;
+  const entrada = ease('overshootPop', Math.max(0, Math.min(1, localT / 0.42)));
+  if (entrada <= 0.01) return;
+  const alphaEntrada = ease('easeOut', Math.max(0, Math.min(1, localT / 0.28)));
+  const cor = grafico.cor || '#65DDF2';
+
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(margem, margem, W - margem * 2, limiteY - margem * 2);
+  ctx.clip();
+  ctx.globalAlpha = alphaEntrada;
+  ctx.translate(x + largura / 2, y + altura / 2);
+  ctx.scale(gs * entrada, gs * entrada);
+  ctx.translate(-w / 2, -h / 2);
+  ctx.beginPath();
+  ctx.roundRect(0, 0, w, h, 26);
+  ctx.fillStyle = 'rgba(13,17,26,0.9)';
+  ctx.shadowColor = cor;
+  ctx.shadowBlur = 22;
+  ctx.fill();
+  ctx.shadowBlur = 0;
+  ctx.lineWidth = 5;
+  ctx.strokeStyle = cor;
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.roundRect(10, 10, w - 20, h - 20, 20);
+  ctx.strokeStyle = 'rgba(255,255,255,0.15)';
+  ctx.lineWidth = 2;
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.rect(18, 18, w - 36, h - 36);
+  ctx.clip();
+  ctx.textBaseline = 'middle';
+  ctx.fillStyle = '#F8FAFC';
+  ctx.font = '900 42px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+  ctx.fillText(String(grafico.titulo || ''), 38, 57, w - 76);
+  ctx.fillStyle = cor;
+  ctx.fillRect(38, 88, Math.min(185, w - 76), 5);
+
+  // Fit long lists without letting rows enter the subtitle area.
+  const conteudoEscala = Math.min(1, Math.max(0.1, (h - 112) / Math.max(1, alturaIdeal - 112)));
+  ctx.save();
+  ctx.translate(0, 112);
+  ctx.scale(1, conteudoEscala);
+  ctx.translate(0, -112);
+
+  if (grafico.tipo === 'card_regras') {
+    itens.forEach((item, i) => {
+      const k = ease('easeOut', Math.max(0, Math.min(1, (localT - 0.2 - i * 0.35) / 0.35)));
+      if (k <= 0) return;
+      const iy = 114 + i * 76;
+      ctx.save();
+      ctx.globalAlpha *= k;
+      ctx.translate((1 - k) * 38, 0);
+      ctx.fillStyle = 'rgba(255,255,255,0.075)';
+      ctx.beginPath(); ctx.roundRect(38, iy, w - 76, 64, 12); ctx.fill();
+      ctx.fillStyle = item.destaque ? cor : 'rgba(255,255,255,0.5)';
+      ctx.fillRect(38, iy, 7, 64);
+      ctx.font = '800 30px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ctx.fillStyle = '#F8FAFC';
+      ctx.fillText(`${item.icone || '•'}  ${item.texto || ''}`, 60, iy + 33, w - 116);
+      ctx.restore();
+    });
+  } else if (grafico.tipo === 'mapa_bunker') {
+    const nomes = ['QUINTAL (0)', 'NÍVEL -1 · BUNKER', 'NÍVEL -2 · PROJETO LÁZARO', 'NÍVEL -3 · ???'];
+    const rotulos = grafico.rotulos;
+    const atual = Math.max(0, Math.min(3, Math.abs(Number(grafico.nivelAtual) || 0)));
+    const alerta = Math.max(0, Math.min(3, Math.abs(Number(grafico.alertaNivel) || 0)));
+    const topo = 115;
+    const passo = Math.min(83, (h - topo - 24) / 4);
+    ctx.strokeStyle = 'rgba(125,211,252,0.55)';
+    ctx.lineWidth = 8;
+    ctx.beginPath(); ctx.moveTo(88, topo + 30); ctx.lineTo(88, topo + 3 * passo + 30); ctx.stroke();
+    nomes.forEach((nome, i) => {
+      const iy = topo + i * passo;
+      const rotulo = Array.isArray(rotulos) ? rotulos[i] : (rotulos && (rotulos[i] || rotulos[-i]));
+      const perigo = i === alerta;
+      ctx.fillStyle = perigo ? (Math.sin(localT * 9) > 0 ? 'rgba(239,68,68,0.34)' : 'rgba(34,197,94,0.22)') : 'rgba(255,255,255,0.07)';
+      ctx.beginPath(); ctx.roundRect(125, iy, w - 166, passo - 9, 9); ctx.fill();
+      ctx.strokeStyle = perigo ? '#EF4444' : 'rgba(255,255,255,0.35)';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.fillStyle = '#F8FAFC';
+      ctx.font = '800 27px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ctx.fillText(String(rotulo || nome), 145, iy + (passo - 9) / 2, w - 202);
+      ctx.beginPath(); ctx.arc(88, iy + (passo - 9) / 2, i === atual ? 13 + Math.sin(localT * 7) * 3 : 6, 0, Math.PI * 2);
+      ctx.fillStyle = i === atual ? '#65DDF2' : '#64748B'; ctx.fill();
+    });
+    const scan = topo + ((localT * 82) % (passo * 4));
+    ctx.fillStyle = 'rgba(101,221,242,0.38)';
+    ctx.fillRect(125, scan, w - 166, 3);
+  } else if (grafico.tipo === 'medidor_status') {
+    barras.forEach((barra, i) => {
+      const iy = 117 + i * 96;
+      const k = ease('easeOut', Math.max(0, Math.min(1, (localT - 0.15) / 1.8)));
+      const de = Number(barra.de) || 0;
+      const para = Number(barra.para) || 0;
+      const valor = de + (para - de) * k;
+      const bw = w - 205;
+      const bc = barra.cor || cor;
+      ctx.fillStyle = '#E2E8F0';
+      ctx.font = '800 27px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ctx.fillText(String(barra.label || ''), 40, iy + 8, bw);
+      ctx.fillStyle = 'rgba(255,255,255,0.13)';
+      ctx.beginPath(); ctx.roundRect(40, iy + 36, bw, 25, 12); ctx.fill();
+      const fill = Math.max(0, Math.min(1, valor / 100)) * bw;
+      if (fill > 0) {
+        ctx.fillStyle = bc;
+        ctx.beginPath(); ctx.roundRect(40, iy + 36, fill, 25, Math.min(12, fill / 2)); ctx.fill();
+      }
+      ctx.fillStyle = bc;
+      ctx.font = '900 43px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ctx.textAlign = 'right';
+      ctx.fillText(`${Math.round(valor)}${barra.sufixo ?? '%'}`, w - 40, iy + 38, 135);
+      ctx.textAlign = 'left';
+    });
+  } else if (grafico.tipo === 'dossie_pista') {
+    ctx.fillStyle = 'rgba(255,255,255,0.08)';
+    ctx.beginPath(); ctx.roundRect(38, 112, w - 76, h - 142, 12); ctx.fill();
+    ctx.fillStyle = '#94A3B8';
+    ctx.font = '800 25px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+    ctx.fillText(String(grafico.subtitulo || ''), 57, 137, w - 114);
+    linhas.forEach((linha, i) => {
+      ctx.fillStyle = '#F8FAFC';
+      ctx.font = '700 25px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ctx.fillText(String(linha), 57, 183 + i * 45, w - 114);
+    });
+    if (grafico.selo && localT >= 0.4) {
+      const batida = ease('overshootPop', Math.min(1, (localT - 0.4) / 0.34));
+      ctx.save();
+      ctx.translate(w - 155, h - 95);
+      ctx.rotate(-0.16);
+      ctx.scale(batida, batida);
+      ctx.strokeStyle = grafico.corSelo || '#EF4444';
+      ctx.fillStyle = 'rgba(239,68,68,0.12)';
+      ctx.lineWidth = 6;
+      ctx.beginPath(); ctx.roundRect(-112, -34, 224, 68, 8); ctx.fill(); ctx.stroke();
+      ctx.font = '900 27px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillStyle = grafico.corSelo || '#EF4444';
+      ctx.fillText(String(grafico.selo), 0, 0, 204);
+      ctx.restore();
+    }
+  }
+  ctx.restore();
+  ctx.restore();
+}
