@@ -1,0 +1,114 @@
+[
+  {
+    "id": "pop_badge",
+    "arquivo": "wavs/pop_badge.wav",
+    "duracao_s": 0.16,
+    "descricao": "Pop elástico nítido",
+    "uso": "Entrada de badge 2D, gotas de suor, legenda de impacto"
+  },
+  {
+    "id": "whip_pan",
+    "arquivo": "wavs/whip_pan.wav",
+    "duracao_s": 0.34,
+    "descricao": "Whoosh direcional rápido",
+    "uso": "Transições whip-pan de 8–10 frames e cortes rápidos"
+  },
+  {
+    "id": "whoosh_suave",
+    "arquivo": "wavs/whoosh_suave.wav",
+    "duracao_s": 0.45,
+    "descricao": "Whoosh suave de câmera",
+    "uso": "Push-in, virada de página, movimento amplo"
+  },
+  {
+    "id": "impacto_boom",
+    "arquivo": "wavs/impacto_boom.wav",
+    "duracao_s": 0.95,
+    "descricao": "Impacto cinematográfico grave",
+    "uso": "Clímax, reviravolta, número chocante, susto"
+  },
+  {
+    "id": "ding_ideia",
+    "arquivo": "wavs/ding_ideia.wav",
+    "duracao_s": 0.75,
+    "descricao": "Sino cristalino de ideia/vitória",
+    "uso": "Descoberta, lucro, badge positivo, solução inteligente"
+  },
+  {
+    "id": "relogio_tictac",
+    "arquivo": "wavs/relogio_tictac.wav",
+    "duracao_s": 1.0,
+    "descricao": "Tic-tac de relógio de parede",
+    "uso": "Espera, passagem de tempo, tédio, contagem"
+  },
+  {
+    "id": "trovao_raio",
+    "arquivo": "wavs/trovao_raio.wav",
+    "duracao_s": 1.6,
+    "descricao": "Trovão + estalo de relâmpago",
+    "uso": "Tempestades, crises, drama extremo"
+  },
+  {
+    "id": "apito_juiz",
+    "arquivo": "wavs/apito_juiz.wav",
+    "duracao_s": 0.62,
+    "descricao": "Apito esportivo / alerta",
+    "uso": "Futebol, partida, regra quebrada, início de ação"
+  },
+  {
+    "id": "gol_torcida",
+    "arquivo": "wavs/gol_torcida.wav",
+    "duracao_s": 1.5,
+    "descricao": "Explosão de torcida / aplausos",
+    "uso": "Gols, vitórias, comemorações em massa"
+  },
+  {
+    "id": "suspense_riser",
+    "arquivo": "wavs/suspense_riser.wav",
+    "duracao_s": 1.2,
+    "descricao": "Riser crescente de suspense",
+    "uso": "Antes do clímax ou plot twist"
+  },
+  {
+    "id": "boing_comico",
+    "arquivo": "wavs/boing_comico.wav",
+    "duracao_s": 0.42,
+    "descricao": "Mola cômica suave",
+    "uso": "Reações absurdas, entradas elásticas, comédia"
+  },
+  {
+    "id": "splash_agua",
+    "arquivo": "wavs/splash_agua.wav",
+    "duracao_s": 0.7,
+    "descricao": "Respingo / mergulho na água",
+    "uso": "Ilha, navio, pesca, chuva forte"
+  },
+  {
+    "id": "papel_virando",
+    "arquivo": "wavs/papel_virando.wav",
+    "duracao_s": 0.25,
+    "descricao": "Folha de calendário / documento virando",
+    "uso": "Saltos temporais, leis, arquivos"
+  },
+  {
+    "id": "erro_queda",
+    "arquivo": "wavs/erro_queda.wav",
+    "duracao_s": 0.55,
+    "descricao": "Descida melancólica / derrota",
+    "uso": "Frustração, plano que falha, solidão"
+  },
+  {
+    "id": "moeda_caixa",
+    "arquivo": "wavs/moeda_caixa.wav",
+    "duracao_s": 0.55,
+    "descricao": "Som de moeda / lucro",
+    "uso": "Dinheiro, economia, salário, recompensa"
+  },
+  {
+    "id": "camera_click",
+    "arquivo": "wavs/camera_click.wav",
+    "duracao_s": 0.14,
+    "descricao": "Clique fotográfico / carimbo",
+    "uso": "Evidências, fatos históricos, manchetes"
+  }
+]

@@ -1,0 +1,117 @@
+name: Render 2D-in-3D Matrix Parallel (10x Faster!)
+
+on:
+  workflow_dispatch:
+    inputs:
+      project_dir:
+        description: 'Pasta do projeto dentro do repo (ex: jobs/ep01_longo_16x9)'
+        required: true
+        default: 'jobs/ep01_longo_16x9'
+      chunks:
+        description: 'Número de máquinas paralelas (1 a 15)'
+        required: false
+        default: '10'
+      workers:
+        description: 'Workers Chromium por máquina'
+        required: false
+        default: '4'
+      output_name:
+        description: 'Nome do MP4 final'
+        required: false
+        default: 'video_final_1080p.mp4'
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.calc.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: calc
+        run: |
+          node -e '
+            const fs = require("fs");
+            const proj = JSON.parse(fs.readFileSync("${{ inputs.project_dir }}/projeto.json", "utf8"));
+            const fps = proj.fps || 30;
+            const total = Math.ceil(proj.duration * fps);
+            const chunks = Math.max(1, Math.min(15, parseInt("${{ inputs.chunks }}", 10) || 10));
+            const per = Math.ceil(total / chunks);
+            const include = [];
+            for (let i = 0; i < chunks; i++) {
+              const start = i * per;
+              const end = Math.min(total, (i + 1) * per);
+              if (start < end) {
+                include.push({ idx: String(i).padStart(2, "0"), start, end });
+              }
+            }
+            console.log("Total frames:", total, "Chunks:", include.length);
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, "matrix=" + JSON.stringify({ include }) + "\n");
+          '
+
+  render_chunk:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install dependencies + Playwright Chromium
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install chromium --with-deps
+      - name: Render chunk ${{ matrix.idx }} (frames ${{ matrix.start }}..${{ matrix.end }})
+        run: |
+          mkdir -p out_chunks
+          node engine/render.mjs "${{ inputs.project_dir }}/projeto.json" "out_chunks/chunk_${{ matrix.idx }}.mp4" \
+            --workers "${{ inputs.workers }}" \
+            --start-frame "${{ matrix.start }}" \
+            --end-frame "${{ matrix.end }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.idx }}
+          path: out_chunks/chunk_${{ matrix.idx }}.mp4
+          retention-days: 3
+
+  assemble:
+    needs: render_chunk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: downloaded_chunks
+          merge-multiple: true
+      - name: Concat chunks + Mux audio
+        run: |
+          ls -lh downloaded_chunks/
+          for f in $(ls downloaded_chunks/chunk_*.mp4 | sort); do
+            echo "file '$PWD/$f'" >> concat_list.txt
+          done
+          cat concat_list.txt
+          mkdir -p final_out
+          AUDIO=""
+          if [ -f "${{ inputs.project_dir }}/audio_mix.m4a" ]; then
+            AUDIO="${{ inputs.project_dir }}/audio_mix.m4a"
+          elif [ -f "${{ inputs.project_dir }}/audio_mix.wav" ]; then
+            AUDIO="${{ inputs.project_dir }}/audio_mix.wav"
+          fi
+          if [ -n "$AUDIO" ]; then
+            ffmpeg -y -f concat -safe 0 -i concat_list.txt -i "$AUDIO" \
+              -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart \
+              "final_out/${{ inputs.output_name }}"
+          else
+            ffmpeg -y -f concat -safe 0 -i concat_list.txt \
+              -c:v copy -movflags +faststart \
+              "final_out/${{ inputs.output_name }}"
+          fi
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 "final_out/${{ inputs.output_name }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-video
+          path: final_out/${{ inputs.output_name }}
+          retention-days: 7

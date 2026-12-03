@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fábrica 2D-em-3D — Stage Determinístico</title>
+  <style>
+    html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+    #stage { display: block; width: 100vw; height: 100vh; object-fit: contain; }
+  </style>
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <script type="module">
+    import { AnimationStage } from '../02_biblioteca/17_componentes_codigo/engine_core.js';
+
+    let stage = null;
+    let project = null;
+    let loadedSceneIdx = -1;
+
+    window.initStage = (width = 1080, height = 1920) => {
+      const canvas = document.getElementById('stage');
+      stage = new AnimationStage(canvas, width, height);
+      return true;
+    };
+
+    window.loadProject = (proj) => {
+      project = proj;
+      loadedSceneIdx = -1;
+      if (!stage) {
+        window.initStage(proj.width || 1080, proj.height || 1920);
+      }
+      return {
+        fps: proj.fps || 30,
+        duration: proj.duration,
+        totalFrames: Math.ceil(proj.duration * (proj.fps || 30)),
+      };
+    };
+
+    function findSubtitleAt(t) {
+      if (!project || !project.subtitles) return null;
+      for (const s of project.subtitles) {
+        if (t >= s.start && t < s.end) {
+          return { text: s.text, localT: t - s.start, speaker: s.speaker || null };
+        }
+      }
+      return null;
+    }
+
+    window.renderFrameDataUrl = (frameIndex) => {
+      const fps = project.fps || 30;
+      const t = frameIndex / fps;
+      // Locate active scene
+      let idx = project.scenes.length - 1;
+      for (let i = 0; i < project.scenes.length; i++) {
+        const sc = project.scenes[i];
+        if (t >= sc.start && t < sc.end) {
+          idx = i;
+          break;
+        }
+      }
+      const sc = project.scenes[idx];
+      if (idx !== loadedSceneIdx) {
+        stage.loadScene(sc);
+        loadedSceneIdx = idx;
+      }
+      const localT = Math.max(0, t - sc.start);
+      const dur = Math.max(0.05, sc.end - sc.start);
+      const sub = findSubtitleAt(t);
+      stage.renderSceneFrame(sc, localT, dur, sub);
+      return stage.outCanvas.toDataURL('image/jpeg', 0.85);
+    };
+
+    window.__STAGE_READY__ = true;
+  </script>
+</body>
+</html>
