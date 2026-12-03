@@ -150,9 +150,13 @@ async function main() {
     args.output
   );
 
-  const ffmpegBin = fs.existsSync('/Users/aquillesantony/.local/bin/ffmpeg')
+  let ffmpegBin = fs.existsSync('/Users/aquillesantony/.local/bin/ffmpeg')
     ? '/Users/aquillesantony/.local/bin/ffmpeg'
     : 'ffmpeg';
+  try {
+    const staticPath = require('ffmpeg-static');
+    if (staticPath && fs.existsSync(staticPath)) ffmpegBin = staticPath;
+  } catch {}
   const ff = spawn(ffmpegBin, ffArgs, { stdio: ['pipe', 'ignore', 'pipe'] });
   let ffErr = '';
   ff.stderr.on('data', (d) => { ffErr += d.toString(); });

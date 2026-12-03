@@ -60,11 +60,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Install dependencies + Playwright Chromium + FFmpeg
+      - name: Install dependencies + Playwright Chromium (ZERO apt-get hang!)
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           npm install --no-audit --no-fund
-          npx playwright install chromium --with-deps
+          npx playwright install chromium
       - name: Render chunk ${{ matrix.idx }} (frames ${{ matrix.start }}..${{ matrix.end }})
         run: |
           mkdir -p out_chunks
@@ -88,9 +87,10 @@ jobs:
           pattern: chunk-*
           path: downloaded_chunks
           merge-multiple: true
-      - name: Concat chunks + Mux audio
+      - name: Concat chunks + Mux audio (using ffmpeg-static, ZERO apt-get!)
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          npm install --no-audit --no-fund ffmpeg-static
+          FF=$(node -e "console.log(require('ffmpeg-static'))")
           ls -lh downloaded_chunks/
           for f in $(ls downloaded_chunks/chunk_*.mp4 | sort); do
             echo "file '$PWD/$f'" >> concat_list.txt
@@ -104,15 +104,15 @@ jobs:
             AUDIO="${{ inputs.project_dir }}/audio_mix.wav"
           fi
           if [ -n "$AUDIO" ]; then
-            ffmpeg -y -f concat -safe 0 -i concat_list.txt -i "$AUDIO" \
+            "$FF" -y -f concat -safe 0 -i concat_list.txt -i "$AUDIO" \
               -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart \
               "final_out/${{ inputs.output_name }}"
           else
-            ffmpeg -y -f concat -safe 0 -i concat_list.txt \
+            "$FF" -y -f concat -safe 0 -i concat_list.txt \
               -c:v copy -movflags +faststart \
               "final_out/${{ inputs.output_name }}"
           fi
-          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 "final_out/${{ inputs.output_name }}"
+          ls -lh "final_out/${{ inputs.output_name }}"
       - uses: actions/upload-artifact@v4
         with:
           name: final-video

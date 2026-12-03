@@ -41,9 +41,8 @@ jobs:
         with:
           node-version: '20'
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           npm install --no-audit --no-fund
-          npx playwright install chromium --with-deps
+          npx playwright install chromium
       - name: Render Short ${{ matrix.short }} (1080x1920 Full HD)
         run: |
           mkdir -p out_shorts
