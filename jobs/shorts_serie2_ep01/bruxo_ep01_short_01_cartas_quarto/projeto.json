@@ -1,0 +1,1149 @@
+{
+  "titulo": "20 cartas de Hogwarts invadiram o quarto do Tony! ✉️⚡ #shorts",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 52.04,
+  "scenes": [
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "multi_plano_profundidade",
+      "cameraOpts": {
+        "pos": [
+          -2.24,
+          2.2,
+          5.6
+        ],
+        "alvo": [
+          0.0,
+          1.4,
+          -1.1
+        ],
+        "fov": 46
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.822,
+            0,
+            0.45
+          ],
+          "expressao": "panico",
+          "pose": "maos_cabeca_panico",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "ilustracao": {
+        "tipo": "chuva_cartas",
+        "modo": "destaque",
+        "legenda": "CARTAS"
+      },
+      "id": "b001_c01_bruxo_quarto_cartas",
+      "start": 0.0,
+      "end": 4.385
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "insert_objeto_macro",
+      "cameraOpts": {
+        "pos": [
+          0.4,
+          2.3,
+          3.3
+        ],
+        "alvo": [
+          -2.6,
+          3.5,
+          -5.8
+        ],
+        "fov": 38
+      },
+      "transicao": "corte_seco",
+      "personagens": [],
+      "ilustracao": {
+        "tipo": "chuva_cartas",
+        "modo": "destaque",
+        "legenda": "CANECA E TRAVESSEIRO"
+      },
+      "id": "b001_c02_bruxo_quarto_cartas",
+      "start": 4.385,
+      "end": 8.769
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "close_up_reacao",
+      "cameraOpts": {
+        "pos": [
+          0.94,
+          1.8,
+          3.6
+        ],
+        "alvo": [
+          -0.35,
+          1.55,
+          0
+        ],
+        "fov": 34
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.678,
+            0,
+            0.45
+          ],
+          "expressao": "choque",
+          "pose": "caindo_susto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b001_c03_bruxo_quarto_cartas",
+      "start": 8.769,
+      "end": 13.154
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "close_up_reacao",
+      "cameraOpts": {
+        "pos": [
+          0.66,
+          1.8,
+          3.6
+        ],
+        "alvo": [
+          -0.23,
+          1.55,
+          0
+        ],
+        "fov": 34
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.822,
+            0,
+            0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "carta_selo",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "ilustracao": {
+        "tipo": "chuva_cartas",
+        "modo": "lateral",
+        "legenda": "CORRESPONDÊNCIAS"
+      },
+      "id": "b002_c01_bruxo_quarto_cartas",
+      "start": 13.154,
+      "end": 15.684
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "diagonal_3_4_dir",
+      "cameraOpts": {
+        "pos": [
+          2.1,
+          2.0,
+          5.2
+        ],
+        "alvo": [
+          -0.08,
+          1.4,
+          0
+        ],
+        "fov": 43
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.75,
+            0,
+            0.45
+          ],
+          "expressao": "determinado",
+          "pose": "apontando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b002_c02_bruxo_quarto_cartas",
+      "start": 15.684,
+      "end": 18.214
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "pull_out_revelacao",
+      "cameraOpts": {
+        "pos": [
+          0.14,
+          2.7,
+          6.5
+        ],
+        "alvo": [
+          0.12,
+          1.4,
+          -1
+        ],
+        "fov": 52
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.678,
+            0,
+            0.45
+          ],
+          "expressao": "ironia",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b002_c03_bruxo_quarto_cartas",
+      "start": 18.214,
+      "end": 20.744
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "insert_objeto_macro",
+      "cameraOpts": {
+        "pos": [
+          0.26,
+          2.3,
+          3.3
+        ],
+        "alvo": [
+          -0.12,
+          1.5,
+          -2.0
+        ],
+        "fov": 38
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.822,
+            0,
+            0.45
+          ],
+          "expressao": "curioso",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "carta_selo",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b003_c01_bruxo_quarto_cartas",
+      "start": 20.744,
+      "end": 25.03
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "diagonal_3_4_esq",
+      "cameraOpts": {
+        "pos": [
+          -2.1,
+          2.0,
+          5.2
+        ],
+        "alvo": [
+          -0.02,
+          1.4,
+          0
+        ],
+        "fov": 43
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.75,
+            0,
+            0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "carta_selo",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b003_c02_bruxo_quarto_cartas",
+      "start": 25.03,
+      "end": 29.317
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "close_up_reacao",
+      "cameraOpts": {
+        "pos": [
+          0.94,
+          1.8,
+          3.6
+        ],
+        "alvo": [
+          -0.47,
+          1.55,
+          0
+        ],
+        "fov": 34
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.678,
+            0,
+            0.45
+          ],
+          "expressao": "panico",
+          "pose": "maos_cabeca_panico",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "ilustracao": {
+        "tipo": "carta_rasurada",
+        "modo": "lateral",
+        "legenda": "NOME NA CARTA"
+      },
+      "id": "b003_c03_bruxo_quarto_cartas",
+      "start": 29.317,
+      "end": 33.603
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "close_up_reacao",
+      "cameraOpts": {
+        "pos": [
+          0.66,
+          1.8,
+          3.6
+        ],
+        "alvo": [
+          -0.35,
+          1.55,
+          0
+        ],
+        "fov": 34
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.822,
+            0,
+            0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "carta_selo",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "ilustracao": {
+        "tipo": "carta_rasurada",
+        "modo": "lateral",
+        "legenda": "NOME NA CARTA"
+      },
+      "id": "b004_c01_bruxo_quarto_cartas",
+      "start": 33.603,
+      "end": 36.576
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "insert_objeto_macro",
+      "cameraOpts": {
+        "pos": [
+          0.4,
+          2.3,
+          3.3
+        ],
+        "alvo": [
+          0.0,
+          1.5,
+          -2.0
+        ],
+        "fov": 38
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.75,
+            0,
+            0.45
+          ],
+          "expressao": "determinado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "carta_selo",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "ilustracao": {
+        "tipo": "carta_rasurada",
+        "modo": "destaque",
+        "legenda": "NOME NA CARTA"
+      },
+      "id": "b004_c02_bruxo_quarto_cartas",
+      "start": 36.576,
+      "end": 39.549
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "handheld_tensao",
+      "cameraOpts": {
+        "pos": [
+          -0.56,
+          1.9,
+          4.2
+        ],
+        "alvo": [
+          0.0,
+          1.4,
+          -0.4
+        ],
+        "fov": 40
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.678,
+            0,
+            0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "carta_selo",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b004_c03_bruxo_quarto_cartas",
+      "start": 39.549,
+      "end": 42.522
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "aereo_plongee",
+      "cameraOpts": {
+        "pos": [
+          -0.14,
+          5.2,
+          3.8
+        ],
+        "alvo": [
+          0.12,
+          0.7,
+          0
+        ],
+        "fov": 48
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.822,
+            0,
+            0.45
+          ],
+          "expressao": "curioso",
+          "pose": "apontando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "carta_selo",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "ilustracao": {
+        "tipo": "chuva_cartas",
+        "modo": "lateral",
+        "legenda": "CARTAS"
+      },
+      "id": "b005_c01_bruxo_quarto_cartas",
+      "start": 42.522,
+      "end": 45.696
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "insert_objeto_macro",
+      "cameraOpts": {
+        "pos": [
+          0.4,
+          2.3,
+          3.3
+        ],
+        "alvo": [
+          0.12,
+          1.5,
+          -2.0
+        ],
+        "fov": 38
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.75,
+            0,
+            0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "carta_selo",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "grafico": {
+        "tipo": "card_regras",
+        "titulo": "HORA DE PARTIDA",
+        "x": 0.5,
+        "y": 0.22,
+        "largura": 0.31,
+        "itens": [
+          {
+            "icone": "✦",
+            "texto": "HORA DE PARTIDA",
+            "destaque": true
+          }
+        ]
+      },
+      "id": "b005_c02_bruxo_quarto_cartas",
+      "start": 45.696,
+      "end": 48.871
+    },
+    {
+      "cenario": "bruxo_quarto_cartas",
+      "camera": "pull_out_revelacao",
+      "cameraOpts": {
+        "pos": [
+          0.14,
+          2.7,
+          6.5
+        ],
+        "alvo": [
+          0.12,
+          1.4,
+          -1
+        ],
+        "fov": 52
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_pijama",
+          "pos": [
+            -0.678,
+            0,
+            0.45
+          ],
+          "expressao": "determinado",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_dir",
+          "moverPara": [
+            -0.018,
+            0,
+            0.45
+          ]
+        }
+      ],
+      "id": "b005_c03_bruxo_quarto_cartas",
+      "start": 48.871,
+      "end": 52.04,
+      "badge": {
+        "icone": "⚡",
+        "texto": "EP 01 COMPLETO NO CANAL!",
+        "x": 0.5,
+        "y": 0.11,
+        "tamanho": 36
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.0,
+      "end": 0.552,
+      "text": "Vinte cartas"
+    },
+    {
+      "start": 0.552,
+      "end": 1.103,
+      "text": "com selos"
+    },
+    {
+      "start": 1.103,
+      "end": 1.655,
+      "text": "vermelhos"
+    },
+    {
+      "start": 1.655,
+      "end": 2.189,
+      "text": "atravessaram a"
+    },
+    {
+      "start": 2.189,
+      "end": 2.724,
+      "text": "janela às"
+    },
+    {
+      "start": 2.724,
+      "end": 3.258,
+      "text": "seis e"
+    },
+    {
+      "start": 3.258,
+      "end": 3.788,
+      "text": "quarenta e"
+    },
+    {
+      "start": 3.788,
+      "end": 4.318,
+      "text": "dois."
+    },
+    {
+      "start": 4.318,
+      "end": 4.887,
+      "text": "Uma bateu"
+    },
+    {
+      "start": 4.887,
+      "end": 5.456,
+      "text": "na caneca;"
+    },
+    {
+      "start": 5.456,
+      "end": 6.296,
+      "text": "outra pousou"
+    },
+    {
+      "start": 6.296,
+      "end": 7.136,
+      "text": "no travesseiro."
+    },
+    {
+      "start": 7.136,
+      "end": 7.765,
+      "text": "As restantes"
+    },
+    {
+      "start": 7.765,
+      "end": 8.395,
+      "text": "giraram sobre"
+    },
+    {
+      "start": 8.395,
+      "end": 9.024,
+      "text": "Tony."
+    },
+    {
+      "start": 9.024,
+      "end": 9.558,
+      "text": "Ele mal"
+    },
+    {
+      "start": 9.558,
+      "end": 10.093,
+      "text": "tinha acordado"
+    },
+    {
+      "start": 10.093,
+      "end": 10.627,
+      "text": "quando o"
+    },
+    {
+      "start": 10.627,
+      "end": 11.23,
+      "text": "último envelope"
+    },
+    {
+      "start": 11.23,
+      "end": 11.834,
+      "text": "parou diante"
+    },
+    {
+      "start": 11.834,
+      "end": 12.437,
+      "text": "do seu"
+    },
+    {
+      "start": 12.437,
+      "end": 12.98,
+      "text": "nariz."
+    },
+    {
+      "start": 13.154,
+      "end": 13.926,
+      "text": "Vinte correspondências",
+      "speaker": "TONY"
+    },
+    {
+      "start": 13.926,
+      "end": 14.697,
+      "text": "antes do",
+      "speaker": "TONY"
+    },
+    {
+      "start": 14.697,
+      "end": 15.469,
+      "text": "café?",
+      "speaker": "TONY"
+    },
+    {
+      "start": 15.469,
+      "end": 16.064,
+      "text": "Se for",
+      "speaker": "TONY"
+    },
+    {
+      "start": 16.064,
+      "end": 16.659,
+      "text": "boleto, o",
+      "speaker": "TONY"
+    },
+    {
+      "start": 16.659,
+      "end": 17.254,
+      "text": "credor aprendeu",
+      "speaker": "TONY"
+    },
+    {
+      "start": 17.254,
+      "end": 17.896,
+      "text": "a voar.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 17.896,
+      "end": 18.305,
+      "text": "Cadê o",
+      "speaker": "TONY"
+    },
+    {
+      "start": 18.305,
+      "end": 18.714,
+      "text": "aviso de",
+      "speaker": "TONY"
+    },
+    {
+      "start": 18.714,
+      "end": 19.123,
+      "text": "que eu",
+      "speaker": "TONY"
+    },
+    {
+      "start": 19.123,
+      "end": 19.779,
+      "text": "herdei uma",
+      "speaker": "TONY"
+    },
+    {
+      "start": 19.779,
+      "end": 20.434,
+      "text": "fortuna?",
+      "speaker": "TONY"
+    },
+    {
+      "start": 20.804,
+      "end": 21.543,
+      "text": "Tony rompeu"
+    },
+    {
+      "start": 21.543,
+      "end": 22.282,
+      "text": "o lacre."
+    },
+    {
+      "start": 22.282,
+      "end": 22.926,
+      "text": "O texto"
+    },
+    {
+      "start": 22.926,
+      "end": 23.569,
+      "text": "o convidava"
+    },
+    {
+      "start": 23.569,
+      "end": 24.213,
+      "text": "para estudar"
+    },
+    {
+      "start": 24.213,
+      "end": 24.897,
+      "text": "magia em"
+    },
+    {
+      "start": 24.897,
+      "end": 25.58,
+      "text": "Hogwarts naquele"
+    },
+    {
+      "start": 25.58,
+      "end": 26.264,
+      "text": "dia, com"
+    },
+    {
+      "start": 26.264,
+      "end": 27.38,
+      "text": "passagem paga."
+    },
+    {
+      "start": 27.38,
+      "end": 28.144,
+      "text": "No rodapé,"
+    },
+    {
+      "start": 28.144,
+      "end": 28.909,
+      "text": "uma mancha"
+    },
+    {
+      "start": 28.909,
+      "end": 29.673,
+      "text": "denunciava tinta"
+    },
+    {
+      "start": 29.673,
+      "end": 30.276,
+      "text": "raspada:"
+    },
+    {
+      "start": 30.276,
+      "end": 30.859,
+      "text": "Tony fora"
+    },
+    {
+      "start": 30.859,
+      "end": 31.443,
+      "text": "escrito por"
+    },
+    {
+      "start": 31.443,
+      "end": 32.026,
+      "text": "cima de"
+    },
+    {
+      "start": 32.026,
+      "end": 32.734,
+      "text": "outro nome"
+    },
+    {
+      "start": 32.734,
+      "end": 33.443,
+      "text": "apagado."
+    },
+    {
+      "start": 33.638,
+      "end": 34.132,
+      "text": "O nome",
+      "speaker": "TONY"
+    },
+    {
+      "start": 34.132,
+      "end": 34.625,
+      "text": "de baixo",
+      "speaker": "TONY"
+    },
+    {
+      "start": 34.625,
+      "end": 35.119,
+      "text": "sumiu, mas",
+      "speaker": "TONY"
+    },
+    {
+      "start": 35.119,
+      "end": 35.613,
+      "text": "a letra",
+      "speaker": "TONY"
+    },
+    {
+      "start": 35.613,
+      "end": 36.106,
+      "text": "de cima",
+      "speaker": "TONY"
+    },
+    {
+      "start": 36.106,
+      "end": 36.6,
+      "text": "ainda está",
+      "speaker": "TONY"
+    },
+    {
+      "start": 36.6,
+      "end": 37.256,
+      "text": "fresca.",
+      "speaker": "TONY"
+    },
+    {
+      "start": 37.256,
+      "end": 37.883,
+      "text": "Convite mágico",
+      "speaker": "TONY"
+    },
+    {
+      "start": 37.883,
+      "end": 38.509,
+      "text": "com rasura",
+      "speaker": "TONY"
+    },
+    {
+      "start": 38.509,
+      "end": 39.136,
+      "text": "é golpe",
+      "speaker": "TONY"
+    },
+    {
+      "start": 39.136,
+      "end": 39.649,
+      "text": "ou alguém",
+      "speaker": "TONY"
+    },
+    {
+      "start": 39.649,
+      "end": 40.161,
+      "text": "quer que",
+      "speaker": "TONY"
+    },
+    {
+      "start": 40.161,
+      "end": 40.674,
+      "text": "eu ocupe",
+      "speaker": "TONY"
+    },
+    {
+      "start": 40.674,
+      "end": 41.215,
+      "text": "o lugar",
+      "speaker": "TONY"
+    },
+    {
+      "start": 41.215,
+      "end": 41.757,
+      "text": "de outra",
+      "speaker": "TONY"
+    },
+    {
+      "start": 41.757,
+      "end": 42.298,
+      "text": "pessoa?",
+      "speaker": "TONY"
+    },
+    {
+      "start": 42.582,
+      "end": 43.106,
+      "text": "O papel"
+    },
+    {
+      "start": 43.106,
+      "end": 43.63,
+      "text": "aqueceu."
+    },
+    {
+      "start": 43.63,
+      "end": 44.192,
+      "text": "As outras"
+    },
+    {
+      "start": 44.192,
+      "end": 44.755,
+      "text": "cartas apontaram"
+    },
+    {
+      "start": 44.755,
+      "end": 45.317,
+      "text": "para a"
+    },
+    {
+      "start": 45.317,
+      "end": 45.794,
+      "text": "estação, e"
+    },
+    {
+      "start": 45.794,
+      "end": 46.271,
+      "text": "no verso"
+    },
+    {
+      "start": 46.271,
+      "end": 46.748,
+      "text": "surgiu a"
+    },
+    {
+      "start": 46.748,
+      "end": 47.272,
+      "text": "hora de"
+    },
+    {
+      "start": 47.272,
+      "end": 47.796,
+      "text": "partida."
+    },
+    {
+      "start": 47.796,
+      "end": 48.384,
+      "text": "Tony vestiu"
+    },
+    {
+      "start": 48.384,
+      "end": 48.972,
+      "text": "o primeiro"
+    },
+    {
+      "start": 48.972,
+      "end": 49.56,
+      "text": "casaco."
+    },
+    {
+      "start": 49.56,
+      "end": 50.122,
+      "text": "Se era"
+    },
+    {
+      "start": 50.122,
+      "end": 50.684,
+      "text": "armadilha, a"
+    },
+    {
+      "start": 50.684,
+      "end": 51.246,
+      "text": "pista estaria"
+    },
+    {
+      "start": 51.246,
+      "end": 51.885,
+      "text": "no trem."
+    }
+  ]
+}

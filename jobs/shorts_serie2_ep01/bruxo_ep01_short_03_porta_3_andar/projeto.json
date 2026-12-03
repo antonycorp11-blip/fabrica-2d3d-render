@@ -1,0 +1,1369 @@
+{
+  "titulo": "Quem está trancado atrás da Porta Proibida do 3º Andar?! 🚪✨ #shorts",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 57.13,
+  "scenes": [
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "diagonal_3_4_dir",
+      "cameraOpts": {
+        "pos": [
+          1.96,
+          2.0,
+          5.2
+        ],
+        "alvo": [
+          -0.32,
+          1.4,
+          0
+        ],
+        "fov": 43
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_bruxo",
+          "pos": [
+            -0.822,
+            0,
+            0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "colega_bruxa",
+          "pos": [
+            0.498,
+            0,
+            -0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "diretor_bruxo",
+          "pos": [
+            0.918,
+            0,
+            -1.0
+          ],
+          "expressao": "suspeita",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        }
+      ],
+      "ilustracao": {
+        "tipo": "correntes_soltando",
+        "modo": "lateral",
+        "legenda": "CORRENTES DA PORTA"
+      },
+      "id": "b039_c01_bruxo_corredor_proibido",
+      "start": 0.0,
+      "end": 5.44
+    },
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "close_up_reacao",
+      "cameraOpts": {
+        "pos": [
+          0.8,
+          1.8,
+          3.6
+        ],
+        "alvo": [
+          -0.47,
+          1.55,
+          0
+        ],
+        "fov": 34
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_bruxo",
+          "pos": [
+            -0.75,
+            0,
+            0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "bracos_cruzados",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "diretor_bruxo",
+          "pos": [
+            0.57,
+            0,
+            -0.45
+          ],
+          "expressao": "determinado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        }
+      ],
+      "id": "b039_c02_bruxo_corredor_proibido",
+      "start": 5.44,
+      "end": 10.881
+    },
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "insert_objeto_macro",
+      "cameraOpts": {
+        "pos": [
+          0.54,
+          2.3,
+          3.3
+        ],
+        "alvo": [
+          -0.12,
+          1.5,
+          -2.0
+        ],
+        "fov": 38
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_bruxo",
+          "pos": [
+            -0.678,
+            0,
+            0.45
+          ],
+          "expressao": "panico",
+          "pose": "maos_cabeca_panico",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "colega_bruxa",
+          "pos": [
+            0.642,
+            0,
+            -0.45
+          ],
+          "expressao": "choque",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "diretor_bruxo",
+          "pos": [
+            1.05,
+            0,
+            -1.0
+          ],
+          "expressao": "choque",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        }
+      ],
+      "id": "b039_c03_bruxo_corredor_proibido",
+      "start": 10.881,
+      "end": 16.322
+    },
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "close_up_reacao",
+      "cameraOpts": {
+        "pos": [
+          0.66,
+          1.8,
+          3.6
+        ],
+        "alvo": [
+          -0.35,
+          1.55,
+          0
+        ],
+        "fov": 34
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "diretor_bruxo",
+          "pos": [
+            -0.822,
+            0,
+            0.45
+          ],
+          "expressao": "determinado",
+          "pose": "apontando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "grafico": {
+        "tipo": "card_regras",
+        "titulo": "TRINTA ANOS",
+        "x": 0.5,
+        "y": 0.22,
+        "largura": 0.31,
+        "itens": [
+          {
+            "icone": "✦",
+            "texto": "TRINTA ANOS",
+            "destaque": true
+          }
+        ]
+      },
+      "id": "b040_c01_bruxo_corredor_proibido",
+      "start": 16.322,
+      "end": 19.162
+    },
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "diagonal_3_4_esq",
+      "cameraOpts": {
+        "pos": [
+          -2.1,
+          2.0,
+          5.2
+        ],
+        "alvo": [
+          0.1,
+          1.4,
+          0
+        ],
+        "fov": 43
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_bruxo",
+          "pos": [
+            -0.75,
+            0,
+            0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "diretor_bruxo",
+          "pos": [
+            0.57,
+            0,
+            -0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        }
+      ],
+      "id": "b040_c02_bruxo_corredor_proibido",
+      "start": 19.162,
+      "end": 22.002
+    },
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "contra_plongee_epico",
+      "cameraOpts": {
+        "pos": [
+          0.14,
+          0.8,
+          4.2
+        ],
+        "alvo": [
+          0.0,
+          1.8,
+          -0.5
+        ],
+        "fov": 42
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "diretor_bruxo",
+          "pos": [
+            -0.678,
+            0,
+            0.45
+          ],
+          "expressao": "determinado",
+          "pose": "apontando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b040_c03_bruxo_corredor_proibido",
+      "start": 22.002,
+      "end": 24.842
+    },
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "impacto_shake",
+      "cameraOpts": {
+        "pos": [
+          -0.14,
+          1.8,
+          4.3
+        ],
+        "alvo": [
+          0.12,
+          1.4,
+          -0.5
+        ],
+        "fov": 39
+      },
+      "transicao": "zoom_punch",
+      "personagens": [
+        {
+          "personagem": "tony_bruxo",
+          "pos": [
+            -0.822,
+            0,
+            0.45
+          ],
+          "expressao": "choque",
+          "pose": "caindo_susto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "colega_bruxa",
+          "pos": [
+            0.498,
+            0,
+            -0.45
+          ],
+          "expressao": "choque",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "diretor_bruxo",
+          "pos": [
+            0.918,
+            0,
+            -1.0
+          ],
+          "expressao": "choque",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        }
+      ],
+      "id": "b041_c01_bruxo_corredor_proibido",
+      "start": 24.842,
+      "end": 29.986
+    },
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "insert_objeto_macro",
+      "cameraOpts": {
+        "pos": [
+          0.4,
+          2.3,
+          3.3
+        ],
+        "alvo": [
+          0,
+          2.6,
+          -6.5
+        ],
+        "fov": 38
+      },
+      "transicao": "corte_seco",
+      "personagens": [],
+      "ilustracao": {
+        "tipo": "duas_sombras_porta",
+        "modo": "destaque",
+        "legenda": "DUAS SOMBRAS"
+      },
+      "id": "b041_c02_bruxo_corredor_proibido",
+      "start": 29.986,
+      "end": 35.13
+    },
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "pull_out_revelacao",
+      "cameraOpts": {
+        "pos": [
+          0.14,
+          2.7,
+          6.5
+        ],
+        "alvo": [
+          0.12,
+          1.4,
+          -1
+        ],
+        "fov": 52
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_bruxo",
+          "pos": [
+            -0.678,
+            0,
+            0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "bracos_cruzados",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "carta_selo",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "colega_bruxa",
+          "pos": [
+            0.642,
+            0,
+            -0.45
+          ],
+          "expressao": "determinado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "rival_bruxo",
+          "pos": [
+            1.05,
+            0,
+            -1.0
+          ],
+          "expressao": "determinado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "diretor_bruxo",
+          "pos": [
+            1.05,
+            0,
+            -1.0
+          ],
+          "expressao": "determinado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        }
+      ],
+      "id": "b041_c03_bruxo_corredor_proibido",
+      "start": 35.13,
+      "end": 40.275
+    },
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "close_up_reacao",
+      "cameraOpts": {
+        "pos": [
+          0.66,
+          1.8,
+          3.6
+        ],
+        "alvo": [
+          -0.47,
+          1.55,
+          0
+        ],
+        "fov": 34
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_bruxo",
+          "pos": [
+            -0.822,
+            0,
+            0.45
+          ],
+          "expressao": "suspeita",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "colega_bruxa",
+          "pos": [
+            0.498,
+            0,
+            -0.45
+          ],
+          "expressao": "determinado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "diretor_bruxo",
+          "pos": [
+            0.918,
+            0,
+            -1.0
+          ],
+          "expressao": "determinado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        }
+      ],
+      "ilustracao": {
+        "tipo": "duas_sombras_porta",
+        "modo": "lateral",
+        "legenda": "DUAS SOMBRAS"
+      },
+      "id": "b042_c01_bruxo_corredor_proibido",
+      "start": 40.275,
+      "end": 45.624
+    },
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "diagonal_3_4_dir",
+      "cameraOpts": {
+        "pos": [
+          2.1,
+          2.0,
+          5.2
+        ],
+        "alvo": [
+          -0.32,
+          1.4,
+          0
+        ],
+        "fov": 43
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_bruxo",
+          "pos": [
+            -0.75,
+            0,
+            0.45
+          ],
+          "expressao": "curioso",
+          "pose": "apontando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "carta_selo",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "colega_bruxa",
+          "pos": [
+            0.57,
+            0,
+            -0.45
+          ],
+          "expressao": "determinado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "diretor_bruxo",
+          "pos": [
+            0.99,
+            0,
+            -1.0
+          ],
+          "expressao": "determinado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        }
+      ],
+      "ilustracao": {
+        "tipo": "carta_rasurada",
+        "modo": "lateral",
+        "legenda": "NOME NA CARTA"
+      },
+      "id": "b042_c02_bruxo_corredor_proibido",
+      "start": 45.624,
+      "end": 50.973
+    },
+    {
+      "cenario": "bruxo_corredor_proibido",
+      "camera": "pull_out_revelacao",
+      "cameraOpts": {
+        "pos": [
+          0.14,
+          2.7,
+          6.5
+        ],
+        "alvo": [
+          -0.12,
+          1.4,
+          -1
+        ],
+        "fov": 52
+      },
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_bruxo",
+          "pos": [
+            -0.678,
+            0,
+            0.45
+          ],
+          "expressao": "determinado",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "carta_selo",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "colega_bruxa",
+          "pos": [
+            0.642,
+            0,
+            -0.45
+          ],
+          "expressao": "determinado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "rival_bruxo",
+          "pos": [
+            1.05,
+            0,
+            -1.0
+          ],
+          "expressao": "determinado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "diretor_bruxo",
+          "pos": [
+            1.05,
+            0,
+            -1.0
+          ],
+          "expressao": "determinado",
+          "pose": "idle_respirando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "varinha_magica",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.86,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        }
+      ],
+      "badge": {
+        "icone": "⚡",
+        "texto": "EP 01 COMPLETO NO CANAL!",
+        "x": 0.5,
+        "y": 0.11,
+        "tamanho": 36
+      },
+      "id": "b042_c03_bruxo_corredor_proibido",
+      "start": 50.973,
+      "end": 57.13
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.06,
+      "end": 0.646,
+      "text": "O Diretor"
+    },
+    {
+      "start": 0.646,
+      "end": 1.231,
+      "text": "parou a"
+    },
+    {
+      "start": 1.231,
+      "end": 1.817,
+      "text": "poucos passos"
+    },
+    {
+      "start": 1.817,
+      "end": 2.413,
+      "text": "deles."
+    },
+    {
+      "start": 2.413,
+      "end": 3.112,
+      "text": "Não parecia"
+    },
+    {
+      "start": 3.112,
+      "end": 3.811,
+      "text": "surpreso com"
+    },
+    {
+      "start": 3.811,
+      "end": 4.51,
+      "text": "as correntes"
+    },
+    {
+      "start": 4.51,
+      "end": 5.077,
+      "text": "abertas;"
+    },
+    {
+      "start": 5.077,
+      "end": 5.682,
+      "text": "parecia assustado"
+    },
+    {
+      "start": 5.682,
+      "end": 6.287,
+      "text": "porque Tony"
+    },
+    {
+      "start": 6.287,
+      "end": 6.892,
+      "text": "as"
+    },
+    {
+      "start": 6.892,
+      "end": 7.558,
+      "text": "abrira sem"
+    },
+    {
+      "start": 7.558,
+      "end": 8.224,
+      "text": "esforço."
+    },
+    {
+      "start": 8.224,
+      "end": 8.867,
+      "text": "Apontou a"
+    },
+    {
+      "start": 8.867,
+      "end": 9.509,
+      "text": "varinha para"
+    },
+    {
+      "start": 9.509,
+      "end": 10.152,
+      "text": "a fresta,"
+    },
+    {
+      "start": 10.152,
+      "end": 10.846,
+      "text": "mas não"
+    },
+    {
+      "start": 10.846,
+      "end": 11.541,
+      "text": "lançou nada."
+    },
+    {
+      "start": 11.541,
+      "end": 12.221,
+      "text": "A luz"
+    },
+    {
+      "start": 12.221,
+      "end": 12.902,
+      "text": "de dentro"
+    },
+    {
+      "start": 12.902,
+      "end": 13.582,
+      "text": "respondeu iluminando"
+    },
+    {
+      "start": 13.582,
+      "end": 14.055,
+      "text": "o selo"
+    },
+    {
+      "start": 14.055,
+      "end": 14.527,
+      "text": "e apagando"
+    },
+    {
+      "start": 14.527,
+      "end": 15.0,
+      "text": "a chama"
+    },
+    {
+      "start": 15.0,
+      "end": 15.581,
+      "text": "da varinha"
+    },
+    {
+      "start": 15.581,
+      "end": 16.162,
+      "text": "dele."
+    },
+    {
+      "start": 16.382,
+      "end": 17.169,
+      "text": "Escondi esta",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 17.169,
+      "end": 17.957,
+      "text": "porta há",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 17.957,
+      "end": 18.744,
+      "text": "trinta anos.",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 18.744,
+      "end": 19.368,
+      "text": "Não sei",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 19.368,
+      "end": 19.991,
+      "text": "como a",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 19.991,
+      "end": 20.615,
+      "text": "carta saiu.",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 20.615,
+      "end": 21.208,
+      "text": "Se entrar,",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 21.208,
+      "end": 21.8,
+      "text": "a Quinta",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 21.8,
+      "end": 22.393,
+      "text": "Sala pode",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 22.393,
+      "end": 23.16,
+      "text": "acordar.",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 23.16,
+      "end": 23.881,
+      "text": "Venha comigo",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 23.881,
+      "end": 24.602,
+      "text": "agora.",
+      "speaker": "DIRETOR"
+    },
+    {
+      "start": 24.902,
+      "end": 25.496,
+      "text": "A fresta"
+    },
+    {
+      "start": 25.496,
+      "end": 26.091,
+      "text": "explodiu em"
+    },
+    {
+      "start": 26.091,
+      "end": 26.685,
+      "text": "luz dourada"
+    },
+    {
+      "start": 26.685,
+      "end": 27.168,
+      "text": "e uma"
+    },
+    {
+      "start": 27.168,
+      "end": 27.651,
+      "text": "voz sem"
+    },
+    {
+      "start": 27.651,
+      "end": 28.134,
+      "text": "rosto chamou"
+    },
+    {
+      "start": 28.134,
+      "end": 28.677,
+      "text": "Tony pelo"
+    },
+    {
+      "start": 28.677,
+      "end": 29.22,
+      "text": "nome."
+    },
+    {
+      "start": 29.22,
+      "end": 29.833,
+      "text": "Clara viu"
+    },
+    {
+      "start": 29.833,
+      "end": 30.446,
+      "text": "duas sombras"
+    },
+    {
+      "start": 30.446,
+      "end": 31.059,
+      "text": "se mexerem"
+    },
+    {
+      "start": 31.059,
+      "end": 31.654,
+      "text": "atrás da"
+    },
+    {
+      "start": 31.654,
+      "end": 32.248,
+      "text": "porta, embora"
+    },
+    {
+      "start": 32.248,
+      "end": 32.843,
+      "text": "o Diretor"
+    },
+    {
+      "start": 32.843,
+      "end": 33.456,
+      "text": "tivesse dito"
+    },
+    {
+      "start": 33.456,
+      "end": 34.069,
+      "text": "que havia"
+    },
+    {
+      "start": 34.069,
+      "end": 34.682,
+      "text": "uma pessoa"
+    },
+    {
+      "start": 34.682,
+      "end": 35.267,
+      "text": "presa."
+    },
+    {
+      "start": 35.267,
+      "end": 35.908,
+      "text": "Vitor vinha"
+    },
+    {
+      "start": 35.908,
+      "end": 36.548,
+      "text": "correndo ao"
+    },
+    {
+      "start": 36.548,
+      "end": 37.189,
+      "text": "longe."
+    },
+    {
+      "start": 37.189,
+      "end": 37.691,
+      "text": "Tony tinha"
+    },
+    {
+      "start": 37.691,
+      "end": 38.192,
+      "text": "a carta"
+    },
+    {
+      "start": 38.192,
+      "end": 38.694,
+      "text": "numa mão"
+    },
+    {
+      "start": 38.694,
+      "end": 39.168,
+      "text": "e a"
+    },
+    {
+      "start": 39.168,
+      "end": 39.641,
+      "text": "varinha na"
+    },
+    {
+      "start": 39.641,
+      "end": 40.115,
+      "text": "outra."
+    },
+    {
+      "start": 40.335,
+      "end": 40.925,
+      "text": "A voz"
+    },
+    {
+      "start": 40.925,
+      "end": 41.515,
+      "text": "repetiu Tony,"
+    },
+    {
+      "start": 41.515,
+      "end": 42.105,
+      "text": "agora mais"
+    },
+    {
+      "start": 42.105,
+      "end": 42.724,
+      "text": "perto."
+    },
+    {
+      "start": 42.724,
+      "end": 43.255,
+      "text": "O Diretor"
+    },
+    {
+      "start": 43.255,
+      "end": 43.786,
+      "text": "ofereceu a"
+    },
+    {
+      "start": 43.786,
+      "end": 44.317,
+      "text": "mão;"
+    },
+    {
+      "start": 44.317,
+      "end": 44.848,
+      "text": "a porta"
+    },
+    {
+      "start": 44.848,
+      "end": 45.379,
+      "text": "abriu mais"
+    },
+    {
+      "start": 45.379,
+      "end": 45.91,
+      "text": "um palmo"
+    },
+    {
+      "start": 45.91,
+      "end": 46.648,
+      "text": "sozinha."
+    },
+    {
+      "start": 46.648,
+      "end": 47.297,
+      "text": "Você entraria"
+    },
+    {
+      "start": 47.297,
+      "end": 47.946,
+      "text": "para descobrir"
+    },
+    {
+      "start": 47.946,
+      "end": 48.595,
+      "text": "quem"
+    },
+    {
+      "start": 48.595,
+      "end": 49.106,
+      "text": "trocou o"
+    },
+    {
+      "start": 49.106,
+      "end": 49.618,
+      "text": "nome na"
+    },
+    {
+      "start": 49.618,
+      "end": 50.129,
+      "text": "carta, ou"
+    },
+    {
+      "start": 50.129,
+      "end": 50.91,
+      "text": "obedeceria ao"
+    },
+    {
+      "start": 50.91,
+      "end": 51.692,
+      "text": "Diretor?"
+    },
+    {
+      "start": 51.692,
+      "end": 52.341,
+      "text": "Comenta sua"
+    },
+    {
+      "start": 52.341,
+      "end": 52.99,
+      "text": "escolha:"
+    },
+    {
+      "start": 52.99,
+      "end": 53.521,
+      "text": "no episódio"
+    },
+    {
+      "start": 53.521,
+      "end": 54.052,
+      "text": "dois, Tony"
+    },
+    {
+      "start": 54.052,
+      "end": 54.583,
+      "text": "dá o"
+    },
+    {
+      "start": 54.583,
+      "end": 55.675,
+      "text": "próximo passo."
+    }
+  ]
+}

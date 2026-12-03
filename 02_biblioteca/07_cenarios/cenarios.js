@@ -12,6 +12,7 @@ import { aplicarIluminacao } from '../11_iluminacao/iluminacao.js';
 import { CENARIOS_CASA_BUNKER_META, construirCenarioCasaBunker } from './cenarios_casa_bunker.js';
 import { CENARIOS_SAGA_TONY_META, construirCenarioSagaTony } from './cenarios_saga_tony.js';
 import { CENARIOS_NIVEL2_LAZARO_META, construirCenarioNivel2Lazaro } from './cenarios_nivel2_lazaro.js';
+import { CENARIOS_MUNDO_BRUXO_META, construirCenarioMundoBruxo } from './cenarios_mundo_bruxo.js';
 
 export const CENARIOS_CATALOGO = [
   { id: 'escritorio_moderno', nome: 'Escritório Japonês/Corporativo (DNA Ref 01)', ambiente: 'escritorio_quente', uso: 'Trabalho, negócios, burocracia, comédia cotidiana' },
@@ -33,6 +34,7 @@ export const CENARIOS_CATALOGO = [
   ...CENARIOS_CASA_BUNKER_META,
   ...CENARIOS_SAGA_TONY_META,
   ...CENARIOS_NIVEL2_LAZARO_META,
+  ...CENARIOS_MUNDO_BRUXO_META,
 ];
 
 export function construirCenario3D(scene, cenarioId = 'escritorio_moderno', opts = {}, renderer = null) {
@@ -532,7 +534,8 @@ export function construirCenario3D(scene, cenarioId = 'escritorio_moderno', opts
     fire.position.set(0, 0, 1.6); fire.userData.isForeground = true;
   } else {
     const handled = construirCenarioSagaTony(scene, root, cenarioId, opts)
-      || construirCenarioNivel2Lazaro(scene, root, cenarioId, opts);
+      || construirCenarioNivel2Lazaro(scene, root, cenarioId, opts)
+      || construirCenarioMundoBruxo(scene, root, cenarioId, opts);
     if (root.userData.update) updaters.push(root.userData.update);
     if (!handled) {
       construirCenarioCasaBunker(scene, root, cenarioId, opts);

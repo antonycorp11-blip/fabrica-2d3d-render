@@ -13,15 +13,15 @@
         {
           "personagem": "tony_sobrevivente",
           "pos": [
-            -1.02,
+            -0.54,
             0,
-            0.65
+            0.2
           ],
-          "expressao": "suspeita",
-          "pose": "segurando_objeto",
+          "expressao": "choque",
+          "pose": "maos_cabeca_panico",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
-          "itemMao": "radio",
+          "itemMao": "nenhum",
           "falando": false,
           "virarX": false,
           "nuvemPessoal": false,
@@ -33,12 +33,12 @@
         {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.96,
+            0.78,
             0,
-            -0.1
+            0.6
           ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
+          "expressao": "triste_desolado",
+          "pose": "pensativo_queixo",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -51,19 +51,6 @@
           "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          3.1,
-          2.55,
-          5.2
-        ],
-        "alvo": [
-          0.2,
-          1.9,
-          -1.6
-        ],
-        "fov": 43
-      },
       "id": "b015_c02_nivel2_lab_tia_marlene",
       "start": 0.0,
       "end": 2.88
@@ -78,7 +65,7 @@
           "pos": [
             -0.42,
             0,
-            0.8
+            0.4
           ],
           "expressao": "suspeita",
           "pose": "segurando_objeto",
@@ -96,12 +83,12 @@
         {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.42,
+            0.78,
             0,
-            -0.35
+            0.6
           ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
+          "expressao": "triste_desolado",
+          "pose": "pensativo_queixo",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -114,34 +101,6 @@
           "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          0.2,
-          3.5,
-          6.5
-        ],
-        "alvo": [
-          0.0,
-          1.65,
-          -2.4
-        ],
-        "fov": 48
-      },
-      "grafico": {
-        "tipo": "dossie_pista",
-        "titulo": "COMPOSTO BLOQUEADOR",
-        "x": 0.5,
-        "y": 0.22,
-        "largura": 0.34,
-        "cor": "#FBBF24",
-        "subtitulo": "ROTINA: CAFÉ ESPECIAL DIÁRIO",
-        "linhas": [
-          "VETOR: ÁGUA DA RUA DAS PALMEIRAS",
-          "AÇÃO: BLOQUEIA PERDA DE CONSCIÊNCIA",
-          "PACIENTE 00: PEDRINHO"
-        ],
-        "selo": "SEGREDO"
-      },
       "id": "b015_c03_nivel2_lab_tia_marlene",
       "start": 2.88,
       "end": 5.76
@@ -154,12 +113,12 @@
         {
           "personagem": "tony_sobrevivente",
           "pos": [
-            -1.02,
+            -0.54,
             0,
-            0.65
+            0.2
           ],
           "expressao": "choque",
-          "pose": "apontando_frente",
+          "pose": "maos_cabeca_panico",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -174,12 +133,12 @@
         {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.96,
+            0.78,
             0,
-            -0.1
+            0.6
           ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
+          "expressao": "triste_desolado",
+          "pose": "pensativo_queixo",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -192,19 +151,6 @@
           "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          -3.4,
-          2.6,
-          5.9
-        ],
-        "alvo": [
-          0.0,
-          2.0,
-          -2.6
-        ],
-        "fov": 47
-      },
       "id": "b016_c01_nivel2_lab_tia_marlene",
       "start": 5.76,
       "end": 11.135
@@ -213,20 +159,28 @@
       "cenario": "nivel2_lab_tia_marlene",
       "camera": "insert_objeto_macro",
       "transicao": "corte_seco",
-      "personagens": [],
-      "cameraOpts": {
-        "pos": [
-          0.3,
-          2.6,
-          2.3
-        ],
-        "alvo": [
-          0.0,
-          2.55,
-          -0.05
-        ],
-        "fov": 39
-      },
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.3,
+            0,
+            0.6
+          ],
+          "expressao": "suspeita",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
       "id": "b016_c02_nivel2_lab_tia_marlene",
       "start": 11.135,
       "end": 16.509
@@ -239,15 +193,15 @@
         {
           "personagem": "tony_sobrevivente",
           "pos": [
-            -0.42,
+            -0.9,
             0,
             0.8
           ],
-          "expressao": "choque",
-          "pose": "apontando_frente",
+          "expressao": "suspeita",
+          "pose": "apontando",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
-          "itemMao": "nenhum",
+          "itemMao": "lanterna",
           "falando": false,
           "virarX": false,
           "nuvemPessoal": false,
@@ -259,12 +213,12 @@
         {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.42,
+            0.78,
             0,
-            -0.35
+            0.6
           ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
+          "expressao": "triste_desolado",
+          "pose": "pensativo_queixo",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -277,34 +231,6 @@
           "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          0.2,
-          3.5,
-          6.5
-        ],
-        "alvo": [
-          0.0,
-          1.65,
-          -2.4
-        ],
-        "fov": 48
-      },
-      "grafico": {
-        "tipo": "dossie_pista",
-        "titulo": "AMOSTRA 00 · PEDRINHO",
-        "x": 0.5,
-        "y": 0.22,
-        "largura": 0.34,
-        "cor": "#22D3EE",
-        "subtitulo": "PROJETO LÁZARO / DIRETORA MARLENE",
-        "linhas": [
-          "INFECÇÃO: CONFIRMADA",
-          "CONSCIÊNCIA: PRESERVADA",
-          "ANTÍDOTO: 87%"
-        ],
-        "selo": "RESTRITO"
-      },
       "id": "b016_c03_nivel2_lab_tia_marlene",
       "start": 16.509,
       "end": 21.883
@@ -314,18 +240,13 @@
       "camera": "insert_objeto_macro",
       "transicao": "corte_seco",
       "personagens": [],
-      "cameraOpts": {
-        "pos": [
-          0.3,
-          2.6,
-          2.3
-        ],
-        "alvo": [
-          0.0,
-          2.55,
-          -0.05
-        ],
-        "fov": 39
+      "ilustracao": {
+        "tipo": "cafe_antidoto",
+        "legenda": "café diário",
+        "modo": "destaque",
+        "x": 0.78,
+        "y": 0.33,
+        "largura": 0.32
       },
       "id": "b017_c01_nivel2_lab_tia_marlene",
       "start": 21.883,
@@ -337,14 +258,14 @@
       "transicao": "corte_seco",
       "personagens": [
         {
-          "personagem": "tony_sobrevivente",
+          "personagem": "vizinho_zumbi",
           "pos": [
-            -1.02,
+            0.78,
             0,
-            0.65
+            0.6
           ],
-          "expressao": "choque",
-          "pose": "idle_respirando",
+          "expressao": "triste_desolado",
+          "pose": "pensativo_queixo",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -357,17 +278,17 @@
           "orientacaoCorpo": "auto"
         },
         {
-          "personagem": "vizinho_zumbi",
+          "personagem": "tony_sobrevivente",
           "pos": [
-            0.96,
+            -0.42,
             0,
-            -0.1
+            0.4
           ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
+          "expressao": "suspeita",
+          "pose": "segurando_objeto",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
-          "itemMao": "nenhum",
+          "itemMao": "radio",
           "falando": false,
           "virarX": false,
           "nuvemPessoal": false,
@@ -377,19 +298,6 @@
           "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          3.1,
-          2.55,
-          5.2
-        ],
-        "alvo": [
-          0.2,
-          1.9,
-          -1.6
-        ],
-        "fov": 43
-      },
       "id": "b017_c02_nivel2_lab_tia_marlene",
       "start": 25.03,
       "end": 28.176
@@ -400,34 +308,14 @@
       "transicao": "corte_seco",
       "personagens": [
         {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -0.42,
-            0,
-            0.8
-          ],
-          "expressao": "choque",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.42,
+            0.78,
             0,
-            -0.35
+            0.6
           ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
+          "expressao": "triste_desolado",
+          "pose": "pensativo_queixo",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -440,33 +328,13 @@
           "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          0.2,
-          3.5,
-          6.5
-        ],
-        "alvo": [
-          0.0,
-          1.65,
-          -2.4
-        ],
-        "fov": 48
-      },
-      "grafico": {
-        "tipo": "dossie_pista",
-        "titulo": "COMPOSTO BLOQUEADOR",
-        "x": 0.5,
-        "y": 0.22,
-        "largura": 0.34,
-        "cor": "#FBBF24",
-        "subtitulo": "ROTINA: CAFÉ ESPECIAL DIÁRIO",
-        "linhas": [
-          "VETOR: ÁGUA DA RUA DAS PALMEIRAS",
-          "AÇÃO: BLOQUEIA PERDA DE CONSCIÊNCIA",
-          "PACIENTE 00: PEDRINHO"
-        ],
-        "selo": "SEGREDO"
+      "ilustracao": {
+        "tipo": "cafe_antidoto",
+        "legenda": "zumbi lúcido",
+        "modo": "lateral",
+        "x": 0.22,
+        "y": 0.33,
+        "largura": 0.32
       },
       "id": "b017_c03_nivel2_lab_tia_marlene",
       "start": 28.176,
@@ -478,37 +346,17 @@
       "transicao": "corte_seco",
       "personagens": [
         {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -1.02,
-            0,
-            0.65
-          ],
-          "expressao": "choque",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.96,
+            0.54,
             0,
-            -0.1
+            0.7
           ],
           "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
+          "pose": "segurando_objeto",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
-          "itemMao": "nenhum",
+          "itemMao": "caneca",
           "falando": false,
           "virarX": false,
           "nuvemPessoal": false,
@@ -518,18 +366,13 @@
           "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          -3.4,
-          2.6,
-          5.9
-        ],
-        "alvo": [
-          0.0,
-          2.0,
-          -2.6
-        ],
-        "fov": 47
+      "ilustracao": {
+        "tipo": "cafe_antidoto",
+        "legenda": "café sem açúcar",
+        "modo": "lateral",
+        "x": 0.22,
+        "y": 0.33,
+        "largura": 0.32
       },
       "id": "b018_c01_nivel2_lab_tia_marlene",
       "start": 31.323,
@@ -539,19 +382,45 @@
       "cenario": "nivel2_lab_tia_marlene",
       "camera": "insert_objeto_macro",
       "transicao": "corte_seco",
-      "personagens": [],
-      "cameraOpts": {
-        "pos": [
-          0.3,
-          2.6,
-          2.3
-        ],
-        "alvo": [
-          0.0,
-          2.55,
-          -0.05
-        ],
-        "fov": 39
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.54,
+            0,
+            0.7
+          ],
+          "expressao": "choque",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "caneca",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "grafico": {
+        "tipo": "card_regras",
+        "titulo": "REGRA UM",
+        "x": 0.5,
+        "y": 0.22,
+        "largura": 0.34,
+        "itens": [
+          {
+            "icone": "☕",
+            "texto": "CAFÉ QUENTE SEM AÇÚCAR",
+            "destaque": true
+          },
+          {
+            "icone": "✓",
+            "texto": "MANTÉM PEDRINHO LÚCIDO"
+          }
+        ]
       },
       "id": "b018_c02_nivel2_lab_tia_marlene",
       "start": 37.075,
@@ -565,15 +434,15 @@
         {
           "personagem": "tony_sobrevivente",
           "pos": [
-            -0.42,
+            -0.54,
             0,
-            0.8
+            0.7
           ],
           "expressao": "choque",
-          "pose": "idle_respirando",
+          "pose": "segurando_objeto",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
-          "itemMao": "nenhum",
+          "itemMao": "caneca",
           "falando": false,
           "virarX": false,
           "nuvemPessoal": false,
@@ -585,12 +454,12 @@
         {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.42,
+            0.78,
             0,
-            -0.35
+            0.6
           ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
+          "expressao": "triste_desolado",
+          "pose": "pensativo_queixo",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -603,34 +472,6 @@
           "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          0.2,
-          3.5,
-          6.5
-        ],
-        "alvo": [
-          0.0,
-          1.65,
-          -2.4
-        ],
-        "fov": 48
-      },
-      "grafico": {
-        "tipo": "dossie_pista",
-        "titulo": "COMPOSTO BLOQUEADOR",
-        "x": 0.5,
-        "y": 0.22,
-        "largura": 0.34,
-        "cor": "#FBBF24",
-        "subtitulo": "ROTINA: CAFÉ ESPECIAL DIÁRIO",
-        "linhas": [
-          "VETOR: ÁGUA DA RUA DAS PALMEIRAS",
-          "AÇÃO: BLOQUEIA PERDA DE CONSCIÊNCIA",
-          "PACIENTE 00: PEDRINHO"
-        ],
-        "selo": "SEGREDO"
-      },
       "id": "b018_c03_nivel2_lab_tia_marlene",
       "start": 42.827,
       "end": 48.58
@@ -641,34 +482,34 @@
       "transicao": "corte_seco",
       "personagens": [
         {
-          "personagem": "tony_sobrevivente",
+          "personagem": "vizinho_zumbi",
           "pos": [
-            -1.02,
+            0.78,
             0,
-            0.65
+            0.6
           ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
+          "expressao": "triste_desolado",
+          "pose": "pensativo_queixo",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
-          "falando": false,
+          "falando": true,
           "virarX": false,
           "nuvemPessoal": false,
           "escala": 0.92,
           "fase": 0,
           "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
+          "orientacaoCorpo": "perfil_esq"
         },
         {
-          "personagem": "vizinho_zumbi",
+          "personagem": "tony_sobrevivente",
           "pos": [
-            0.96,
+            -0.54,
             0,
-            -0.1
+            0.2
           ],
-          "expressao": "triste_desolado",
-          "pose": "idle_respirando",
+          "expressao": "choque",
+          "pose": "maos_cabeca_panico",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -681,19 +522,6 @@
           "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          -3.4,
-          2.6,
-          5.9
-        ],
-        "alvo": [
-          0.0,
-          2.0,
-          -2.6
-        ],
-        "fov": 47
-      },
       "id": "b019_c01_nivel2_lab_tia_marlene",
       "start": 48.58,
       "end": 51.201
@@ -704,58 +532,33 @@
       "transicao": "corte_seco",
       "personagens": [
         {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -1.02,
-            0,
-            0.65
-          ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.96,
+            0.54,
             0,
-            -0.1
+            0.7
           ],
-          "expressao": "triste_desolado",
-          "pose": "idle_respirando",
+          "expressao": "sorriso_feliz",
+          "pose": "segurando_objeto",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
+          "itemMao": "caneca",
+          "falando": true,
           "virarX": false,
           "nuvemPessoal": false,
           "escala": 0.92,
           "fase": 0,
           "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
+          "orientacaoCorpo": "perfil_esq"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          3.1,
-          2.55,
-          5.2
-        ],
-        "alvo": [
-          0.2,
-          1.9,
-          -1.6
-        ],
-        "fov": 43
+      "ilustracao": {
+        "tipo": "cafe_antidoto",
+        "legenda": "café toda tarde",
+        "modo": "lateral",
+        "x": 0.22,
+        "y": 0.33,
+        "largura": 0.32
       },
       "id": "b019_c02_nivel2_lab_tia_marlene",
       "start": 51.201,
@@ -767,34 +570,14 @@
       "transicao": "corte_seco",
       "personagens": [
         {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -0.42,
-            0,
-            0.8
-          ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.42,
+            0.78,
             0,
-            -0.35
+            0.6
           ],
           "expressao": "triste_desolado",
-          "pose": "idle_respirando",
+          "pose": "pensativo_queixo",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -805,36 +588,28 @@
           "fase": 0,
           "emFrenteFg": false,
           "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.3,
+            0,
+            0.6
+          ],
+          "expressao": "suspeita",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          0.2,
-          3.5,
-          6.5
-        ],
-        "alvo": [
-          0.0,
-          1.65,
-          -2.4
-        ],
-        "fov": 48
-      },
-      "grafico": {
-        "tipo": "dossie_pista",
-        "titulo": "AMOSTRA 00 · PEDRINHO",
-        "x": 0.5,
-        "y": 0.22,
-        "largura": 0.34,
-        "cor": "#22D3EE",
-        "subtitulo": "PROJETO LÁZARO / DIRETORA MARLENE",
-        "linhas": [
-          "INFECÇÃO: CONFIRMADA",
-          "CONSCIÊNCIA: PRESERVADA",
-          "ANTÍDOTO: 87%"
-        ],
-        "selo": "RESTRITO"
-      },
       "id": "b019_c03_nivel2_lab_tia_marlene",
       "start": 53.822,
       "end": 56.44,
@@ -850,498 +625,500 @@
   "subtitles": [
     {
       "start": 0.0,
-      "end": 0.066,
-      "text": "sabotaram a",
+      "end": 0.01,
+      "text": "Sabotaram a",
       "speaker": "RADIO"
     },
     {
-      "start": 0.066,
-      "end": 0.133,
+      "start": 0.01,
+      "end": 0.02,
       "text": "água da",
       "speaker": "RADIO"
     },
     {
-      "start": 0.133,
-      "end": 0.199,
-      "text": "rua das",
+      "start": 0.02,
+      "end": 0.03,
+      "text": "Rua das",
       "speaker": "RADIO"
     },
     {
-      "start": 0.199,
-      "end": 0.819,
-      "text": "Palmeiras e",
+      "start": 0.03,
+      "end": 0.728,
+      "text": "Palmeiras.",
       "speaker": "RADIO"
     },
     {
-      "start": 0.819,
-      "end": 1.439,
-      "text": "identificei o",
+      "start": 0.728,
+      "end": 1.486,
+      "text": "Identifiquei o",
       "speaker": "RADIO"
     },
     {
-      "start": 1.439,
-      "end": 2.059,
+      "start": 1.486,
+      "end": 2.243,
       "text": "responsável.",
       "speaker": "RADIO"
     },
     {
-      "start": 2.759,
-      "end": 3.306,
+      "start": 2.243,
+      "end": 2.788,
       "text": "Tony, não",
       "speaker": "RADIO"
     },
     {
-      "start": 3.306,
-      "end": 3.852,
-      "text": "confine quem",
+      "start": 2.788,
+      "end": 3.334,
+      "text": "confie em",
       "speaker": "RADIO"
     },
     {
-      "start": 3.852,
-      "end": 4.399,
-      "text": "controlo as",
+      "start": 3.334,
+      "end": 3.879,
+      "text": "quem controlou",
       "speaker": "RADIO"
     },
     {
-      "start": 4.399,
-      "end": 4.969,
-      "text": "transmissões após",
+      "start": 3.879,
+      "end": 4.432,
+      "text": "as transmissões",
       "speaker": "RADIO"
     },
     {
-      "start": 4.969,
+      "start": 4.432,
+      "end": 4.986,
+      "text": "após o",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 4.986,
       "end": 5.539,
-      "text": "o apagão.",
+      "text": "apagão.",
       "speaker": "RADIO"
     },
     {
       "start": 5.76,
-      "end": 6.258,
-      "text": "ponto mais"
+      "end": 6.358,
+      "text": "Tony congelou"
     },
     {
-      "start": 6.258,
-      "end": 6.757,
-      "text": "absurdo daquela"
+      "start": 6.358,
+      "end": 6.956,
+      "text": "no ponto"
     },
     {
-      "start": 6.757,
-      "end": 7.255,
-      "text": "frase."
+      "start": 6.956,
+      "end": 7.554,
+      "text": "mais absurdo"
     },
     {
-      "start": 7.955,
-      "end": 8.555,
-      "text": "A Tia"
+      "start": 7.554,
+      "end": 8.374,
+      "text": "daquela frase:"
     },
     {
-      "start": 8.555,
-      "end": 9.155,
+      "start": 8.374,
+      "end": 8.886,
+      "text": "a tia"
+    },
+    {
+      "start": 8.886,
+      "end": 9.399,
       "text": "sabia da"
     },
     {
-      "start": 9.155,
-      "end": 9.755,
+      "start": 9.399,
+      "end": 9.911,
       "text": "água envenenada"
     },
     {
-      "start": 9.755,
-      "end": 10.075,
+      "start": 9.911,
+      "end": 10.355,
       "text": "antes de"
     },
     {
-      "start": 10.075,
-      "end": 10.395,
+      "start": 10.355,
+      "end": 10.8,
       "text": "ele ver"
     },
     {
-      "start": 10.395,
-      "end": 10.715,
+      "start": 10.8,
+      "end": 11.244,
       "text": "a notícia"
     },
     {
-      "start": 10.715,
-      "end": 11.295,
+      "start": 11.244,
+      "end": 12.14,
       "text": "na televisão."
     },
     {
-      "start": 11.955,
-      "end": 12.322,
+      "start": 12.14,
+      "end": 12.738,
       "text": "Ela tinha"
     },
     {
-      "start": 12.322,
-      "end": 12.688,
-      "text": "a protege"
+      "start": 12.738,
+      "end": 13.336,
+      "text": "protegido alguém,"
     },
     {
-      "start": 12.688,
-      "end": 13.055,
-      "text": "do alguém,"
-    },
-    {
-      "start": 13.715,
-      "end": 14.065,
+      "start": 13.336,
+      "end": 13.934,
       "text": "mas não"
     },
     {
-      "start": 14.065,
-      "end": 14.415,
-      "text": "sobrinho."
+      "start": 13.934,
+      "end": 14.728,
+      "text": "o sobrinho."
     },
     {
-      "start": 15.055,
-      "end": 15.608,
-      "text": "No arquivo"
+      "start": 14.728,
+      "end": 15.258,
+      "text": "Num arquivo"
     },
     {
-      "start": 15.608,
-      "end": 16.162,
-      "text": "ao lado"
+      "start": 15.258,
+      "end": 15.787,
+      "text": "ao lado,"
     },
     {
-      "start": 16.162,
-      "end": 16.715,
+      "start": 15.787,
+      "end": 16.317,
       "text": "apareceu a"
     },
     {
-      "start": 16.715,
-      "end": 17.155,
+      "start": 16.317,
+      "end": 16.829,
       "text": "ficha de"
     },
     {
-      "start": 17.155,
-      "end": 17.595,
-      "text": "um paciente,"
+      "start": 16.829,
+      "end": 17.342,
+      "text": "um paciente"
     },
     {
-      "start": 17.595,
-      "end": 18.035,
+      "start": 17.342,
+      "end": 17.854,
       "text": "que nunca"
     },
     {
-      "start": 18.035,
-      "end": 18.545,
-      "text": "acenou o"
+      "start": 17.854,
+      "end": 19.084,
+      "text": "assinou consentimento:"
     },
     {
-      "start": 18.545,
-      "end": 19.055,
-      "text": "consentimento."
+      "start": 19.084,
+      "end": 19.665,
+      "text": "o vizinho"
     },
     {
-      "start": 19.635,
-      "end": 20.135,
-      "text": "O vizinho"
-    },
-    {
-      "start": 20.135,
-      "end": 20.635,
+      "start": 19.665,
+      "end": 20.245,
       "text": "que reclamava"
     },
     {
-      "start": 20.635,
-      "end": 21.135,
+      "start": 20.245,
+      "end": 20.826,
       "text": "do barulho"
     },
     {
-      "start": 21.135,
-      "end": 21.755,
-      "text": "da cafetera."
+      "start": 20.826,
+      "end": 21.723,
+      "text": "da cafeteira."
     },
     {
       "start": 21.943,
-      "end": 22.43,
+      "end": 22.53,
       "text": "Misturei um",
       "speaker": "RADIO"
     },
     {
-      "start": 22.43,
-      "end": 22.916,
+      "start": 22.53,
+      "end": 23.117,
       "text": "bloqueador no",
       "speaker": "RADIO"
     },
     {
-      "start": 22.916,
-      "end": 23.403,
+      "start": 23.117,
+      "end": 23.704,
       "text": "café diário",
       "speaker": "RADIO"
     },
     {
-      "start": 23.403,
-      "end": 23.903,
-      "text": "do pedrinho,",
+      "start": 23.704,
+      "end": 24.489,
+      "text": "do Pedrinho.",
       "speaker": "RADIO"
     },
     {
-      "start": 24.363,
-      "end": 24.876,
-      "text": "a água",
+      "start": 24.489,
+      "end": 24.933,
+      "text": "A água",
       "speaker": "RADIO"
     },
     {
-      "start": 24.876,
-      "end": 25.39,
-      "text": "indo infectou,",
+      "start": 24.933,
+      "end": 25.377,
+      "text": "ainda o",
       "speaker": "RADIO"
     },
     {
-      "start": 25.39,
-      "end": 25.903,
-      "text": "mas o",
+      "start": 25.377,
+      "end": 25.821,
+      "text": "infectou, mas",
       "speaker": "RADIO"
     },
     {
-      "start": 25.903,
-      "end": 26.793,
-      "text": "composto preservou",
+      "start": 25.821,
+      "end": 26.558,
+      "text": "o composto",
       "speaker": "RADIO"
     },
     {
-      "start": 26.793,
-      "end": 27.683,
-      "text": "memória, linguagem",
+      "start": 26.558,
+      "end": 27.296,
+      "text": "preservou memória,",
       "speaker": "RADIO"
     },
     {
-      "start": 27.683,
-      "end": 28.503,
-      "text": "e consciência.",
+      "start": 27.296,
+      "end": 27.974,
+      "text": "linguagem e",
       "speaker": "RADIO"
     },
     {
-      "start": 28.883,
-      "end": 29.196,
-      "text": "Por isso,",
+      "start": 27.974,
+      "end": 28.652,
+      "text": "consciência.",
       "speaker": "RADIO"
     },
     {
-      "start": 29.196,
-      "end": 29.51,
+      "start": 28.652,
+      "end": 29.001,
+      "text": "Por isso",
+      "speaker": "RADIO"
+    },
+    {
+      "start": 29.001,
+      "end": 29.35,
       "text": "ele é",
       "speaker": "RADIO"
     },
     {
-      "start": 29.51,
-      "end": 29.823,
+      "start": 29.35,
+      "end": 29.699,
       "text": "o único",
       "speaker": "RADIO"
     },
     {
-      "start": 29.823,
-      "end": 30.473,
-      "text": "zumbilúce do",
+      "start": 29.699,
+      "end": 30.401,
+      "text": "zumbi lúcido",
       "speaker": "RADIO"
     },
     {
-      "start": 30.473,
-      "end": 31.123,
+      "start": 30.401,
+      "end": 31.103,
       "text": "que conheço.",
       "speaker": "RADIO"
     },
     {
       "start": 31.323,
-      "end": 31.733,
-      "text": "Então, era"
+      "end": 31.858,
+      "text": "Então era"
     },
     {
-      "start": 31.733,
-      "end": 32.142,
+      "start": 31.858,
+      "end": 32.393,
       "text": "isso."
     },
     {
-      "start": 32.702,
-      "end": 33.175,
+      "start": 32.393,
+      "end": 32.942,
       "text": "O café"
     },
     {
-      "start": 33.175,
-      "end": 33.649,
+      "start": 32.942,
+      "end": 33.49,
       "text": "sem açúcar"
     },
     {
-      "start": 33.649,
-      "end": 34.122,
-      "text": "que pedrinho"
+      "start": 33.49,
+      "end": 34.039,
+      "text": "que Pedrinho"
     },
     {
-      "start": 34.122,
-      "end": 34.542,
+      "start": 34.039,
+      "end": 34.57,
       "text": "tomava na"
     },
     {
-      "start": 34.542,
-      "end": 34.962,
+      "start": 34.57,
+      "end": 35.1,
       "text": "casa da"
     },
     {
-      "start": 34.962,
-      "end": 35.382,
-      "text": "Tia Marlene,"
+      "start": 35.1,
+      "end": 35.631,
+      "text": "tia Marlene"
     },
     {
-      "start": 35.542,
-      "end": 35.862,
+      "start": 35.631,
+      "end": 36.244,
       "text": "não era"
     },
     {
-      "start": 35.862,
-      "end": 36.182,
-      "text": "a gente"
+      "start": 36.244,
+      "end": 36.857,
+      "text": "gentileza de"
     },
     {
-      "start": 36.182,
-      "end": 36.502,
-      "text": "leza de"
-    },
-    {
-      "start": 36.502,
-      "end": 36.802,
+      "start": 36.857,
+      "end": 37.47,
       "text": "vizinha."
     },
     {
-      "start": 37.202,
-      "end": 37.772,
+      "start": 37.47,
+      "end": 38.307,
       "text": "Era um"
     },
     {
-      "start": 37.772,
-      "end": 38.342,
+      "start": 38.307,
+      "end": 39.144,
       "text": "experimento diário."
     },
     {
-      "start": 39.102,
-      "end": 39.635,
-      "text": "A regra"
+      "start": 39.144,
+      "end": 39.62,
+      "text": "A Regra"
     },
     {
-      "start": 39.635,
-      "end": 40.169,
-      "text": "1, cheiro"
+      "start": 39.62,
+      "end": 40.095,
+      "text": "Um, cheiro"
     },
     {
-      "start": 40.169,
-      "end": 40.702,
+      "start": 40.095,
+      "end": 40.571,
       "text": "de café"
     },
     {
-      "start": 40.702,
-      "end": 41.349,
+      "start": 40.571,
+      "end": 41.23,
       "text": "e rotina"
     },
     {
-      "start": 41.349,
-      "end": 41.995,
+      "start": 41.23,
+      "end": 41.888,
       "text": "calma, tinha"
     },
     {
-      "start": 41.995,
-      "end": 42.642,
+      "start": 41.888,
+      "end": 42.547,
       "text": "uma explicação"
     },
     {
-      "start": 42.642,
-      "end": 43.102,
+      "start": 42.547,
+      "end": 43.233,
       "text": "química."
     },
     {
-      "start": 43.822,
-      "end": 44.509,
+      "start": 43.233,
+      "end": 43.892,
       "text": "E Tony,"
     },
     {
-      "start": 44.509,
-      "end": 45.195,
-      "text": "que sobreviva"
+      "start": 43.892,
+      "end": 44.55,
+      "text": "que sobrevivia"
     },
     {
-      "start": 45.195,
-      "end": 45.882,
+      "start": 44.55,
+      "end": 45.209,
       "text": "de cafeína,"
     },
     {
-      "start": 46.142,
-      "end": 46.495,
+      "start": 45.209,
+      "end": 45.739,
       "text": "acabou de"
     },
     {
-      "start": 46.495,
-      "end": 46.849,
+      "start": 45.739,
+      "end": 46.27,
       "text": "descobrir que"
     },
     {
-      "start": 46.849,
-      "end": 47.202,
+      "start": 46.27,
+      "end": 46.8,
       "text": "era o"
     },
     {
-      "start": 47.202,
-      "end": 47.812,
+      "start": 46.8,
+      "end": 47.61,
       "text": "único sem"
     },
     {
-      "start": 47.812,
-      "end": 48.422,
+      "start": 47.61,
+      "end": 48.42,
       "text": "receita médica."
     },
     {
-      "start": 48.64,
-      "end": 49.22,
-      "text": "eu era",
+      "start": 48.58,
+      "end": 49.273,
+      "text": "Eu era",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 49.22,
-      "end": 49.8,
-      "text": "teste,",
+      "start": 49.273,
+      "end": 49.966,
+      "text": "teste?",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 50.62,
-      "end": 51.367,
-      "text": "ela me",
+      "start": 49.966,
+      "end": 50.824,
+      "text": "Ela me",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 51.367,
-      "end": 52.113,
+      "start": 50.824,
+      "end": 51.682,
       "text": "dava café",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 52.113,
-      "end": 52.86,
-      "text": "toda tarde,",
+      "start": 51.682,
+      "end": 52.54,
+      "text": "toda tarde.",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 53.48,
-      "end": 53.98,
-      "text": "se sabia",
+      "start": 52.54,
+      "end": 53.2,
+      "text": "Se sabia",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 53.98,
-      "end": 54.48,
+      "start": 53.2,
+      "end": 53.86,
       "text": "da água,",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 54.96,
-      "end": 55.454,
-      "text": "porque não",
+      "start": 53.86,
+      "end": 54.52,
+      "text": "por que",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 55.454,
-      "end": 55.949,
-      "text": "avisou a",
+      "start": 54.52,
+      "end": 55.371,
+      "text": "não avisou",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 55.949,
-      "end": 56.443,
-      "text": "rua,",
+      "start": 55.371,
+      "end": 56.223,
+      "text": "a rua?",
       "speaker": "PEDRINHO"
     }
   ]

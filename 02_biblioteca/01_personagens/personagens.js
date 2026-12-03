@@ -1,7 +1,6 @@
 /**
  * 02_biblioteca/01_personagens/personagens.js
- * Catálogo de 10 personagens originais reutilizáveis (arquétipos versáteis para
- * qualquer tema: história, futebol, ciência, negócios, mistério, agricultura, curiosidades).
+ * Catálogo de personagens originais reutilizáveis para diferentes séries e temas.
  */
 
 export const PERSONAGENS = {
@@ -214,6 +213,68 @@ export const PERSONAGENS = {
     corCalca: '#2D3748',
     estiloRoupa: 'casaco_historico',
     acessorio: 'faixa_testa',
+  },
+  tony_bruxo: {
+    id: 'tony_bruxo',
+    nome: 'Tony (Aprendiz de Bruxo)',
+    papel: 'Protagonista de Tony no Mundo Bruxo',
+    corPele: '#F3C7A3',
+    corCabelo: '#3D2618',
+    cabelo: 'espetado_rebelde',
+    corRoupa: '#1E1B2E',
+    corDetalhe: '#B91C1C',
+    corAcabamento: '#FACC15',
+    corCalca: '#171525',
+    estiloRoupa: 'terno_gravata',
+    tunicaBruxa: true,
+    acessorio: 'nenhum',
+  },
+  diretor_bruxo: {
+    id: 'diretor_bruxo',
+    nome: 'Diretor (Sábio do Castelo)',
+    papel: 'Diretor ancião de Tony no Mundo Bruxo',
+    corPele: '#F2CEB4',
+    corCabelo: '#CBD5E1',
+    cabelo: 'longo_prateado',
+    barba: 'longa',
+    corRoupa: '#312E81',
+    corDetalhe: '#A5B4FC',
+    corAcabamento: '#FACC15',
+    corCalca: '#25215B',
+    estiloRoupa: 'terno_gravata',
+    tunicaBruxa: true,
+    estampaRoupa: 'estrelas',
+    acessorio: 'oculos_redondos',
+  },
+  colega_bruxa: {
+    id: 'colega_bruxa',
+    nome: 'Clara (Colega Bruxa)',
+    papel: 'Aluna inteligente e sarcástica de Tony no Mundo Bruxo',
+    corPele: '#D9AA89',
+    corCabelo: '#5B382D',
+    cabelo: 'ondulado_longo',
+    corRoupa: '#1F2937',
+    corDetalhe: '#2563EB',
+    corAcabamento: '#FACC15',
+    corCalca: '#182230',
+    estiloRoupa: 'terno_gravata',
+    tunicaBruxa: true,
+    acessorio: 'nenhum',
+  },
+  rival_bruxo: {
+    id: 'rival_bruxo',
+    nome: 'Vitor (Rival Bruxo)',
+    papel: 'Aluno rival convencido de Tony no Mundo Bruxo',
+    corPele: '#F1CCAD',
+    corCabelo: '#E5DDD0',
+    cabelo: 'penteado_para_tras',
+    corRoupa: '#18181B',
+    corDetalhe: '#15803D',
+    corAcabamento: '#D4AF37',
+    corCalca: '#151518',
+    estiloRoupa: 'terno_gravata',
+    tunicaBruxa: true,
+    acessorio: 'nenhum',
   },
   vizinho_zumbi: {
     id: 'vizinho_zumbi',

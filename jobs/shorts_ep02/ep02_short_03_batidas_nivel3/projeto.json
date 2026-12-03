@@ -8,17 +8,485 @@
     {
       "cenario": "nivel2_camara_cura",
       "camera": "impacto_shake",
-      "transicao": "zoom_punch",
+      "transicao": "corte_seco",
       "personagens": [
         {
           "personagem": "tony_sobrevivente",
           "pos": [
             -0.42,
             0,
-            0.8
+            0.7
           ],
           "expressao": "choque",
-          "pose": "idle_respirando",
+          "pose": "caindo_susto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.42,
+            0,
+            0.7
+          ],
+          "expressao": "choque",
+          "pose": "caindo_susto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "grafico": {
+        "tipo": "mapa_bunker",
+        "titulo": "NÍVEL MENOS TRÊS",
+        "x": 0.5,
+        "y": 0.22,
+        "largura": 0.34,
+        "nivelAtual": 2,
+        "alertaNivel": 3,
+        "rotulos": [
+          "QUINTAL · INVASORES",
+          "NÍVEL -1 · SAÍDA",
+          "NÍVEL -2 · VOCÊ AQUI",
+          "NÍVEL -3 · ESCOTILHA"
+        ]
+      },
+      "id": "b039_c03_nivel2_camara_cura",
+      "start": 0.0,
+      "end": 2.121
+    },
+    {
+      "cenario": "nivel2_camara_cura",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.78,
+            0,
+            0.6
+          ],
+          "expressao": "triste_desolado",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.42,
+            0,
+            0.4
+          ],
+          "expressao": "suspeita",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "radio",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b040_c01_nivel2_camara_cura",
+      "start": 2.121,
+      "end": 6.794
+    },
+    {
+      "cenario": "nivel2_camara_cura",
+      "camera": "diagonal_3_4_esq",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.54,
+            0,
+            0.2
+          ],
+          "expressao": "choque",
+          "pose": "maos_cabeca_panico",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.84,
+            0,
+            0.7
+          ],
+          "expressao": "suspeita",
+          "pose": "bracos_cruzados",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b040_c02_nivel2_camara_cura",
+      "start": 6.794,
+      "end": 11.467
+    },
+    {
+      "cenario": "nivel2_camara_cura",
+      "camera": "impacto_shake",
+      "transicao": "corte_seco",
+      "personagens": [],
+      "ilustracao": {
+        "tipo": "batidas_escotilha",
+        "legenda": "terceira batida",
+        "modo": "destaque",
+        "x": 0.78,
+        "y": 0.33,
+        "largura": 0.32
+      },
+      "id": "b040_c03_nivel2_camara_cura",
+      "start": 11.467,
+      "end": 16.14
+    },
+    {
+      "cenario": "nivel2_camara_cura",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.78,
+            0,
+            0.6
+          ],
+          "expressao": "triste_desolado",
+          "pose": "pensativo_queixo",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.54,
+            0,
+            0.2
+          ],
+          "expressao": "choque",
+          "pose": "maos_cabeca_panico",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b041_c01_nivel2_camara_cura",
+      "start": 16.14,
+      "end": 18.902
+    },
+    {
+      "cenario": "nivel2_camara_cura",
+      "camera": "diagonal_3_4_dir",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.66,
+            0,
+            0.7
+          ],
+          "expressao": "determinado",
+          "pose": "apontando",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq"
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.48,
+            0,
+            0.8
+          ],
+          "expressao": "determinado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "frasco_cura",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b041_c02_nivel2_camara_cura",
+      "start": 18.902,
+      "end": 21.665
+    },
+    {
+      "cenario": "nivel2_camara_cura",
+      "camera": "handheld_tensao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            1.02,
+            0,
+            0.7
+          ],
+          "expressao": "determinado",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": true,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_esq",
+          "moverPara": [
+            0.12,
+            0,
+            0.7
+          ]
+        },
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -1.05,
+            0,
+            0.8
+          ],
+          "expressao": "panico",
+          "pose": "correndo",
+          "animacao": "caminhada_alegre",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "perfil_dir",
+          "moverPara": [
+            0.36,
+            0,
+            0.8
+          ]
+        }
+      ],
+      "id": "b041_c03_nivel2_camara_cura",
+      "start": 21.665,
+      "end": 24.427
+    },
+    {
+      "cenario": "nivel2_camara_cura",
+      "camera": "aereo_plongee",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.48,
+            0,
+            0.8
+          ],
+          "expressao": "determinado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "frasco_cura",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "ilustracao": {
+        "tipo": "frasco_cura",
+        "legenda": "frasco incompleto",
+        "modo": "lateral",
+        "x": 0.78,
+        "y": 0.33,
+        "largura": 0.32
+      },
+      "id": "b042_c01_nivel2_camara_cura",
+      "start": 24.427,
+      "end": 30.122
+    },
+    {
+      "cenario": "nivel2_camara_cura",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.42,
+            0,
+            0.4
+          ],
+          "expressao": "suspeita",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "radio",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "ilustracao": {
+        "tipo": "cafe_antidoto",
+        "legenda": "preparou o café",
+        "modo": "lateral",
+        "x": 0.78,
+        "y": 0.33,
+        "largura": 0.32
+      },
+      "id": "b042_c02_nivel2_camara_cura",
+      "start": 30.122,
+      "end": 35.816
+    },
+    {
+      "cenario": "nivel2_camara_cura",
+      "camera": "insert_objeto_macro",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.48,
+            0,
+            0.4
+          ],
+          "expressao": "determinado",
+          "pose": "segurando_objeto",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "chave_bunker",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        },
+        {
+          "personagem": "vizinho_zumbi",
+          "pos": [
+            0.84,
+            0,
+            0.5
+          ],
+          "expressao": "panico",
+          "pose": "maos_cabeca_panico",
+          "animacao": "respiracao_viva",
+          "overlay": "nenhum",
+          "itemMao": "nenhum",
+          "falando": false,
+          "virarX": false,
+          "nuvemPessoal": false,
+          "escala": 0.92,
+          "fase": 0,
+          "emFrenteFg": false,
+          "orientacaoCorpo": "auto"
+        }
+      ],
+      "id": "b042_c03_nivel2_camara_cura",
+      "start": 35.816,
+      "end": 41.511
+    },
+    {
+      "cenario": "nivel2_camara_cura",
+      "camera": "close_up_reacao",
+      "transicao": "corte_seco",
+      "personagens": [
+        {
+          "personagem": "tony_sobrevivente",
+          "pos": [
+            -0.42,
+            0,
+            0.4
+          ],
+          "expressao": "suspeita",
+          "pose": "segurando_objeto",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "radio",
@@ -33,12 +501,12 @@
         {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.42,
+            0.78,
             0,
-            -0.35
+            0.6
           ],
           "expressao": "triste_desolado",
-          "pose": "idle_respirando",
+          "pose": "pensativo_queixo",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -51,376 +519,9 @@
           "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          0.2,
-          3.5,
-          6.5
-        ],
-        "alvo": [
-          0.0,
-          1.65,
-          -2.4
-        ],
-        "fov": 48
-      },
-      "grafico": {
-        "tipo": "mapa_bunker",
-        "titulo": "ALERTA SOB O PISO",
-        "x": 0.5,
-        "y": 0.22,
-        "largura": 0.34,
-        "cor": "#EF4444",
-        "nivelAtual": -2,
-        "alertaNivel": -3,
-        "rotulos": [
-          "QUINTAL · INVASÃO",
-          "NÍVEL -1 · ENTRADA",
-          "NÍVEL -2 · CÂMARA",
-          "NÍVEL -3 · NÃO ABRIR"
-        ]
-      },
-      "id": "b039_c03_nivel2_camara_cura",
-      "start": 0.0,
-      "end": 2.121
-    },
-    {
-      "cenario": "nivel2_camara_cura",
-      "camera": "close_up_reacao",
-      "transicao": "corte_seco",
-      "personagens": [
-        {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -1.02,
-            0,
-            0.65
-          ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
-          "personagem": "vizinho_zumbi",
-          "pos": [
-            0.96,
-            0,
-            -0.1
-          ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        }
-      ],
-      "cameraOpts": {
-        "pos": [
-          -3.4,
-          2.6,
-          5.9
-        ],
-        "alvo": [
-          0.0,
-          2.0,
-          -2.6
-        ],
-        "fov": 47
-      },
-      "id": "b040_c01_nivel2_camara_cura",
-      "start": 2.121,
-      "end": 6.794
-    },
-    {
-      "cenario": "nivel2_camara_cura",
-      "camera": "diagonal_3_4_esq",
-      "transicao": "corte_seco",
-      "personagens": [
-        {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -1.02,
-            0,
-            0.65
-          ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
-          "personagem": "vizinho_zumbi",
-          "pos": [
-            0.96,
-            0,
-            -0.1
-          ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        }
-      ],
-      "cameraOpts": {
-        "pos": [
-          3.1,
-          2.55,
-          5.2
-        ],
-        "alvo": [
-          0.2,
-          1.9,
-          -1.6
-        ],
-        "fov": 43
-      },
-      "id": "b040_c02_nivel2_camara_cura",
-      "start": 6.794,
-      "end": 11.467
-    },
-    {
-      "cenario": "nivel2_camara_cura",
-      "camera": "pull_out_revelacao",
-      "transicao": "corte_seco",
-      "personagens": [
-        {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -0.42,
-            0,
-            0.8
-          ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
-          "personagem": "vizinho_zumbi",
-          "pos": [
-            0.42,
-            0,
-            -0.35
-          ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        }
-      ],
-      "cameraOpts": {
-        "pos": [
-          0.2,
-          3.5,
-          6.5
-        ],
-        "alvo": [
-          0.0,
-          1.65,
-          -2.4
-        ],
-        "fov": 48
-      },
-      "grafico": {
-        "tipo": "card_regras",
-        "titulo": "3 AMEAÇAS SIMULTÂNEAS",
-        "x": 0.5,
-        "y": 0.22,
-        "largura": 0.34,
-        "cor": "#F87171",
-        "itens": [
-          {
-            "icone": "1",
-            "texto": "AR ACABANDO",
-            "destaque": true
-          },
-          {
-            "icone": "2",
-            "texto": "HOMENS NO QUINTAL"
-          },
-          {
-            "icone": "3",
-            "texto": "NÍVEL -3 EM ALERTA"
-          }
-        ]
-      },
-      "id": "b040_c03_nivel2_camara_cura",
-      "start": 11.467,
-      "end": 16.14
-    },
-    {
-      "cenario": "nivel2_camara_cura",
-      "camera": "close_up_reacao",
-      "transicao": "corte_seco",
-      "personagens": [
-        {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -1.02,
-            0,
-            0.65
-          ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
-          "personagem": "vizinho_zumbi",
-          "pos": [
-            0.96,
-            0,
-            -0.1
-          ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        }
-      ],
-      "cameraOpts": {
-        "pos": [
-          -3.4,
-          2.6,
-          5.9
-        ],
-        "alvo": [
-          0.0,
-          2.0,
-          -2.6
-        ],
-        "fov": 47
-      },
-      "id": "b041_c01_nivel2_camara_cura",
-      "start": 16.14,
-      "end": 18.902
-    },
-    {
-      "cenario": "nivel2_camara_cura",
-      "camera": "diagonal_3_4_dir",
-      "transicao": "corte_seco",
-      "personagens": [
-        {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -1.02,
-            0,
-            0.65
-          ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
-          "personagem": "vizinho_zumbi",
-          "pos": [
-            0.96,
-            0,
-            -0.1
-          ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        }
-      ],
-      "cameraOpts": {
-        "pos": [
-          3.1,
-          2.55,
-          5.2
-        ],
-        "alvo": [
-          0.2,
-          1.9,
-          -1.6
-        ],
-        "fov": 43
-      },
-      "id": "b041_c02_nivel2_camara_cura",
-      "start": 18.902,
-      "end": 21.665
+      "id": "b043_c01_nivel2_camara_cura",
+      "start": 41.511,
+      "end": 46.128
     },
     {
       "cenario": "nivel2_camara_cura",
@@ -430,12 +531,12 @@
         {
           "personagem": "tony_sobrevivente",
           "pos": [
-            -0.42,
+            -0.54,
             0,
-            0.8
+            0.2
           ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
+          "expressao": "choque",
+          "pose": "maos_cabeca_panico",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -450,342 +551,38 @@
         {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.42,
+            0.78,
             0,
-            -0.35
+            0.6
           ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
+          "expressao": "triste_desolado",
+          "pose": "pensativo_queixo",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
-          "falando": true,
+          "falando": false,
           "virarX": false,
           "nuvemPessoal": false,
           "escala": 0.92,
           "fase": 0,
           "emFrenteFg": false,
-          "orientacaoCorpo": "perfil_esq"
+          "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          0.2,
-          3.5,
-          6.5
-        ],
-        "alvo": [
-          0.0,
-          1.65,
-          -2.4
-        ],
-        "fov": 48
-      },
       "grafico": {
         "tipo": "mapa_bunker",
-        "titulo": "ALERTA SOB O PISO",
+        "titulo": "NÍVEL MENOS TRÊS",
         "x": 0.5,
         "y": 0.22,
         "largura": 0.34,
-        "cor": "#EF4444",
-        "nivelAtual": -2,
-        "alertaNivel": -3,
+        "nivelAtual": 2,
+        "alertaNivel": 3,
         "rotulos": [
-          "QUINTAL · INVASÃO",
-          "NÍVEL -1 · ENTRADA",
-          "NÍVEL -2 · CÂMARA",
-          "NÍVEL -3 · NÃO ABRIR"
+          "QUINTAL · INVASORES",
+          "NÍVEL -1 · SAÍDA",
+          "NÍVEL -2 · VOCÊ AQUI",
+          "NÍVEL -3 · ESCOTILHA"
         ]
-      },
-      "id": "b041_c03_nivel2_camara_cura",
-      "start": 21.665,
-      "end": 24.427
-    },
-    {
-      "cenario": "nivel2_camara_cura",
-      "camera": "aereo_plongee",
-      "transicao": "corte_seco",
-      "personagens": [
-        {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -1.02,
-            0,
-            0.65
-          ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
-          "personagem": "vizinho_zumbi",
-          "pos": [
-            0.96,
-            0,
-            -0.1
-          ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        }
-      ],
-      "cameraOpts": {
-        "pos": [
-          -3.4,
-          2.6,
-          5.9
-        ],
-        "alvo": [
-          0.0,
-          2.0,
-          -2.6
-        ],
-        "fov": 47
-      },
-      "id": "b042_c01_nivel2_camara_cura",
-      "start": 24.427,
-      "end": 30.122
-    },
-    {
-      "cenario": "nivel2_camara_cura",
-      "camera": "insert_objeto_macro",
-      "transicao": "corte_seco",
-      "personagens": [],
-      "cameraOpts": {
-        "pos": [
-          0.3,
-          2.6,
-          2.3
-        ],
-        "alvo": [
-          4.55,
-          0.25,
-          1.95
-        ],
-        "fov": 39
-      },
-      "id": "b042_c02_nivel2_camara_cura",
-      "start": 30.122,
-      "end": 35.816
-    },
-    {
-      "cenario": "nivel2_camara_cura",
-      "camera": "contra_plongee_epico",
-      "transicao": "corte_seco",
-      "personagens": [
-        {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -0.42,
-            0,
-            0.8
-          ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
-          "personagem": "vizinho_zumbi",
-          "pos": [
-            0.42,
-            0,
-            -0.35
-          ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        }
-      ],
-      "cameraOpts": {
-        "pos": [
-          0.2,
-          3.5,
-          6.5
-        ],
-        "alvo": [
-          0.0,
-          1.65,
-          -2.4
-        ],
-        "fov": 48
-      },
-      "grafico": {
-        "tipo": "mapa_bunker",
-        "titulo": "ALERTA SOB O PISO",
-        "x": 0.5,
-        "y": 0.22,
-        "largura": 0.34,
-        "cor": "#EF4444",
-        "nivelAtual": -2,
-        "alertaNivel": -3,
-        "rotulos": [
-          "QUINTAL · INVASÃO",
-          "NÍVEL -1 · ENTRADA",
-          "NÍVEL -2 · CÂMARA",
-          "NÍVEL -3 · NÃO ABRIR"
-        ]
-      },
-      "id": "b042_c03_nivel2_camara_cura",
-      "start": 35.816,
-      "end": 41.511
-    },
-    {
-      "cenario": "nivel2_camara_cura",
-      "camera": "close_up_reacao",
-      "transicao": "corte_seco",
-      "personagens": [
-        {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -1.02,
-            0,
-            0.65
-          ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
-          "personagem": "vizinho_zumbi",
-          "pos": [
-            0.96,
-            0,
-            -0.1
-          ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        }
-      ],
-      "cameraOpts": {
-        "pos": [
-          -3.4,
-          2.6,
-          5.9
-        ],
-        "alvo": [
-          0.0,
-          2.0,
-          -2.6
-        ],
-        "fov": 47
-      },
-      "id": "b043_c01_nivel2_camara_cura",
-      "start": 41.511,
-      "end": 46.128
-    },
-    {
-      "cenario": "nivel2_camara_cura",
-      "camera": "impacto_shake",
-      "transicao": "zoom_punch",
-      "personagens": [
-        {
-          "personagem": "tony_sobrevivente",
-          "pos": [
-            -1.02,
-            0,
-            0.65
-          ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        },
-        {
-          "personagem": "vizinho_zumbi",
-          "pos": [
-            0.96,
-            0,
-            -0.1
-          ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
-          "animacao": "respiracao_viva",
-          "overlay": "nenhum",
-          "itemMao": "nenhum",
-          "falando": false,
-          "virarX": false,
-          "nuvemPessoal": false,
-          "escala": 0.92,
-          "fase": 0,
-          "emFrenteFg": false,
-          "orientacaoCorpo": "auto"
-        }
-      ],
-      "cameraOpts": {
-        "pos": [
-          3.1,
-          2.55,
-          5.2
-        ],
-        "alvo": [
-          0.2,
-          1.9,
-          -1.6
-        ],
-        "fov": 43
       },
       "id": "b043_c02_nivel2_camara_cura",
       "start": 46.128,
@@ -799,15 +596,15 @@
         {
           "personagem": "tony_sobrevivente",
           "pos": [
-            -0.42,
+            -0.48,
             0,
-            0.8
+            0.4
           ],
-          "expressao": "suspeita",
-          "pose": "idle_respirando",
+          "expressao": "determinado",
+          "pose": "segurando_objeto",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
-          "itemMao": "nenhum",
+          "itemMao": "chave_bunker",
           "falando": false,
           "virarX": false,
           "nuvemPessoal": false,
@@ -819,12 +616,12 @@
         {
           "personagem": "vizinho_zumbi",
           "pos": [
-            0.42,
+            0.66,
             0,
-            -0.35
+            0.7
           ],
-          "expressao": "sorriso_feliz",
-          "pose": "idle_respirando",
+          "expressao": "determinado",
+          "pose": "apontando",
           "animacao": "respiracao_viva",
           "overlay": "nenhum",
           "itemMao": "nenhum",
@@ -837,41 +634,12 @@
           "orientacaoCorpo": "auto"
         }
       ],
-      "cameraOpts": {
-        "pos": [
-          0.2,
-          3.5,
-          6.5
-        ],
-        "alvo": [
-          0.0,
-          1.65,
-          -2.4
-        ],
-        "fov": 48
-      },
       "badge": {
         "icone": "🎬",
         "texto": "EP 02 COMPLETO NO CANAL!",
         "x": 0.5,
         "y": 0.11,
         "tamanho": 36
-      },
-      "grafico": {
-        "tipo": "mapa_bunker",
-        "titulo": "ALERTA SOB O PISO",
-        "x": 0.5,
-        "y": 0.22,
-        "largura": 0.34,
-        "cor": "#EF4444",
-        "nivelAtual": -2,
-        "alertaNivel": -3,
-        "rotulos": [
-          "QUINTAL · INVASÃO",
-          "NÍVEL -1 · ENTRADA",
-          "NÍVEL -2 · CÂMARA",
-          "NÍVEL -3 · NÃO ABRIR"
-        ]
       },
       "id": "b043_c03_nivel2_camara_cura",
       "start": 50.744,
@@ -881,226 +649,220 @@
   "subtitles": [
     {
       "start": 0.0,
-      "end": 0.079,
-      "text": "de cima,",
+      "end": 0.148,
+      "text": "de cima",
       "speaker": "RADIO"
     },
     {
-      "start": 0.079,
-      "end": 0.159,
+      "start": 0.148,
+      "end": 0.295,
       "text": "sabotou a",
       "speaker": "RADIO"
     },
     {
-      "start": 0.159,
-      "end": 0.238,
+      "start": 0.295,
+      "end": 0.443,
       "text": "água.",
       "speaker": "RADIO"
     },
     {
-      "start": 0.238,
-      "end": 0.771,
-      "text": "Abri um",
+      "start": 0.443,
+      "end": 0.908,
+      "text": "Abre o",
       "speaker": "RADIO"
     },
     {
-      "start": 0.771,
-      "end": 1.305,
-      "text": "nível menos",
+      "start": 0.908,
+      "end": 1.373,
+      "text": "Nível Menos",
       "speaker": "RADIO"
     },
     {
-      "start": 1.305,
+      "start": 1.373,
       "end": 1.838,
-      "text": "três.",
+      "text": "Três!",
       "speaker": "RADIO"
     },
     {
       "start": 2.181,
-      "end": 2.561,
+      "end": 2.671,
       "text": "Pedrinho reconheceu"
     },
     {
-      "start": 2.561,
-      "end": 2.941,
+      "start": 2.671,
+      "end": 3.161,
       "text": "o jeito"
     },
     {
-      "start": 2.941,
-      "end": 3.321,
+      "start": 3.161,
+      "end": 3.651,
       "text": "que"
     },
     {
-      "start": 3.321,
-      "end": 3.788,
+      "start": 3.651,
+      "end": 4.244,
       "text": "Marlene dizia"
     },
     {
-      "start": 3.788,
-      "end": 4.254,
+      "start": 4.244,
+      "end": 4.836,
       "text": "o nome"
     },
     {
-      "start": 4.254,
-      "end": 4.721,
-      "text": "do subrinho."
+      "start": 4.836,
+      "end": 5.429,
+      "text": "do sobrinho."
     },
     {
-      "start": 5.461,
-      "end": 5.894,
+      "start": 5.429,
+      "end": 5.919,
       "text": "Tony também"
     },
     {
-      "start": 5.894,
-      "end": 6.328,
-      "text": "reconheceu ao"
+      "start": 5.919,
+      "end": 6.409,
+      "text": "reconheceu a"
     },
     {
-      "start": 6.328,
-      "end": 6.761,
+      "start": 6.409,
+      "end": 6.899,
       "text": "voz do"
     },
     {
-      "start": 6.761,
-      "end": 7.161,
+      "start": 6.899,
+      "end": 7.413,
       "text": "rádio que"
     },
     {
-      "start": 7.161,
-      "end": 7.561,
-      "text": "os guiar"
+      "start": 7.413,
+      "end": 7.926,
+      "text": "os guiara"
     },
     {
-      "start": 7.561,
-      "end": 7.961,
+      "start": 7.926,
+      "end": 8.44,
       "text": "até ali."
     },
     {
-      "start": 8.501,
-      "end": 8.961,
+      "start": 8.44,
+      "end": 8.883,
       "text": "O problema"
     },
     {
-      "start": 8.961,
-      "end": 9.421,
+      "start": 8.883,
+      "end": 9.325,
       "text": "era que"
     },
     {
-      "start": 9.421,
-      "end": 9.881,
+      "start": 9.325,
+      "end": 9.768,
       "text": "uma podia"
     },
     {
-      "start": 9.881,
-      "end": 10.361,
-      "text": "estar emitando"
+      "start": 9.768,
+      "end": 10.42,
+      "text": "estar imitando"
     },
     {
-      "start": 10.361,
-      "end": 10.841,
+      "start": 10.42,
+      "end": 11.072,
       "text": "a outra."
     },
     {
-      "start": 10.841,
-      "end": 11.454,
+      "start": 11.072,
+      "end": 11.546,
       "text": "E a"
     },
     {
-      "start": 11.454,
-      "end": 12.068,
+      "start": 11.546,
+      "end": 12.021,
       "text": "terceira batida"
     },
     {
-      "start": 12.068,
-      "end": 12.681,
-      "text": "acaba de"
+      "start": 12.021,
+      "end": 12.495,
+      "text": "acabara de"
     },
     {
-      "start": 12.681,
-      "end": 13.181,
+      "start": 12.495,
+      "end": 13.016,
       "text": "mostrar que"
     },
     {
-      "start": 13.181,
-      "end": 13.681,
+      "start": 13.016,
+      "end": 13.538,
       "text": "esperar pela"
     },
     {
-      "start": 13.681,
-      "end": 14.181,
+      "start": 13.538,
+      "end": 14.059,
       "text": "resposta"
     },
     {
-      "start": 14.181,
-      "end": 14.788,
+      "start": 14.059,
+      "end": 14.699,
       "text": "talvez fosse"
     },
     {
-      "start": 14.788,
-      "end": 15.394,
+      "start": 14.699,
+      "end": 15.34,
       "text": "uma escolha"
     },
     {
-      "start": 15.394,
-      "end": 16.001,
+      "start": 15.34,
+      "end": 15.98,
       "text": "impossível."
     },
     {
       "start": 16.14,
-      "end": 16.415,
-      "text": "açúcar,",
+      "end": 16.857,
+      "text": "É ela,",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 17.335,
-      "end": 17.695,
-      "text": "ela,",
+      "start": 16.857,
+      "end": 17.574,
+      "text": "Tony?",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 18.215,
-      "end": 18.265,
-      "text": "Tony,",
+      "start": 17.574,
+      "end": 18.66,
+      "text": "Não sei.",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 18.815,
-      "end": 19.375,
-      "text": "não sei,",
+      "start": 18.66,
+      "end": 19.486,
+      "text": "Se abrir,",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 19.995,
-      "end": 20.608,
-      "text": "se abri,",
-      "speaker": "PEDRINHO"
-    },
-    {
-      "start": 20.608,
-      "end": 21.222,
+      "start": 19.486,
+      "end": 20.311,
       "text": "fico com",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 21.222,
-      "end": 21.835,
-      "text": "você,",
+      "start": 20.311,
+      "end": 21.137,
+      "text": "você.",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 22.515,
-      "end": 23.055,
-      "text": "se não",
+      "start": 21.137,
+      "end": 22.136,
+      "text": "Se não,",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 23.055,
-      "end": 23.595,
+      "start": 22.136,
+      "end": 23.136,
       "text": "precisamos sair",
       "speaker": "PEDRINHO"
     },
     {
-      "start": 23.595,
+      "start": 23.136,
       "end": 24.135,
       "text": "agora.",
       "speaker": "PEDRINHO"
@@ -1108,260 +870,265 @@
     {
       "start": 24.487,
       "end": 25.114,
-      "text": "Em cima"
+      "text": "Em cima,"
     },
     {
       "start": 25.114,
-      "end": 25.74,
+      "end": 25.741,
       "text": "homens armados"
     },
     {
-      "start": 25.74,
-      "end": 26.367,
+      "start": 25.741,
+      "end": 26.368,
       "text": "procuravam a"
     },
     {
-      "start": 26.367,
-      "end": 26.567,
+      "start": 26.368,
+      "end": 27.021,
       "text": "entrada."
     },
     {
-      "start": 26.967,
-      "end": 27.434,
+      "start": 27.021,
+      "end": 27.456,
       "text": "Na mão"
     },
     {
-      "start": 27.434,
-      "end": 27.9,
+      "start": 27.456,
+      "end": 27.892,
       "text": "de Tony,"
     },
     {
-      "start": 27.9,
-      "end": 28.367,
+      "start": 27.892,
+      "end": 28.327,
       "text": "um frasco"
     },
     {
-      "start": 28.367,
-      "end": 29.307,
-      "text": "ainda encompleto."
+      "start": 28.327,
+      "end": 29.45,
+      "text": "ainda incompleto."
     },
     {
-      "start": 29.607,
-      "end": 30.194,
-      "text": "Em baixo,"
+      "start": 29.45,
+      "end": 30.007,
+      "text": "Embaixo, uma"
     },
     {
-      "start": 30.194,
-      "end": 30.78,
-      "text": "uma voz"
+      "start": 30.007,
+      "end": 30.564,
+      "text": "voz pedia"
     },
     {
-      "start": 30.78,
-      "end": 31.367,
-      "text": "pedia liberdade"
+      "start": 30.564,
+      "end": 31.121,
+      "text": "liberdade"
     },
     {
-      "start": 31.367,
-      "end": 31.767,
+      "start": 31.121,
+      "end": 31.704,
       "text": "usando o"
     },
     {
-      "start": 31.767,
-      "end": 32.167,
+      "start": 31.704,
+      "end": 32.288,
       "text": "nome da"
     },
     {
-      "start": 32.167,
-      "end": 32.567,
-      "text": "chamarlene."
+      "start": 32.288,
+      "end": 32.871,
+      "text": "tia Marlene."
     },
     {
-      "start": 32.967,
-      "end": 33.377,
+      "start": 32.871,
+      "end": 33.306,
       "text": "A mesma"
     },
     {
-      "start": 33.377,
-      "end": 33.787,
+      "start": 33.306,
+      "end": 33.742,
       "text": "tia que"
     },
     {
-      "start": 33.787,
-      "end": 34.197,
+      "start": 33.742,
+      "end": 34.177,
       "text": "assinou o"
     },
     {
-      "start": 34.187,
-      "end": 34.834,
-      "text": "crachar, preparou"
+      "start": 34.177,
+      "end": 34.717,
+      "text": "crachá, preparou"
     },
     {
-      "start": 34.834,
-      "end": 35.48,
+      "start": 34.717,
+      "end": 35.256,
       "text": "o café"
     },
     {
-      "start": 35.48,
-      "end": 36.127,
+      "start": 35.256,
+      "end": 35.796,
       "text": "e sabia"
     },
     {
-      "start": 36.127,
-      "end": 36.807,
+      "start": 35.796,
+      "end": 36.488,
       "text": "quem envenenou"
     },
     {
-      "start": 36.807,
-      "end": 37.487,
+      "start": 36.488,
+      "end": 37.181,
       "text": "a água."
     },
     {
-      "start": 38.107,
-      "end": 38.447,
+      "start": 37.181,
+      "end": 37.703,
       "text": "Tony encostou"
     },
     {
-      "start": 38.447,
-      "end": 38.787,
+      "start": 37.703,
+      "end": 38.226,
       "text": "a mão"
     },
     {
-      "start": 38.787,
-      "end": 39.127,
+      "start": 38.226,
+      "end": 38.748,
       "text": "no volante"
     },
     {
-      "start": 39.127,
-      "end": 39.707,
-      "text": "da escutilha."
+      "start": 38.748,
+      "end": 39.662,
+      "text": "da escotilha."
     },
     {
-      "start": 40.187,
-      "end": 40.56,
+      "start": 39.662,
+      "end": 40.21,
       "text": "O painel"
     },
     {
-      "start": 40.56,
-      "end": 40.934,
+      "start": 40.21,
+      "end": 40.759,
       "text": "pediu uma"
     },
     {
-      "start": 40.934,
+      "start": 40.759,
       "end": 41.307,
       "text": "decisão."
     },
     {
       "start": 41.571,
-      "end": 41.958,
-      "text": "Você tá"
+      "end": 42.099,
+      "text": "Você está"
     },
     {
-      "start": 41.958,
-      "end": 42.344,
+      "start": 42.099,
+      "end": 42.626,
       "text": "no lugar"
     },
     {
-      "start": 42.344,
-      "end": 42.731,
-      "text": "do Tony."
+      "start": 42.626,
+      "end": 43.154,
+      "text": "do Tony:"
     },
     {
-      "start": 43.311,
-      "end": 43.658,
-      "text": "Confia na"
+      "start": 43.154,
+      "end": 43.609,
+      "text": "confia na"
     },
     {
-      "start": 43.658,
-      "end": 44.004,
+      "start": 43.609,
+      "end": 44.064,
       "text": "voz do"
     },
     {
-      "start": 44.004,
-      "end": 44.351,
+      "start": 44.064,
+      "end": 44.519,
       "text": "rádio lá"
     },
     {
-      "start": 44.351,
-      "end": 44.858,
-      "text": "de cima,"
+      "start": 44.519,
+      "end": 44.992,
+      "text": "de cima"
     },
     {
-      "start": 44.858,
-      "end": 45.364,
+      "start": 44.992,
+      "end": 45.465,
       "text": "ou na"
     },
     {
-      "start": 45.364,
-      "end": 45.871,
+      "start": 45.465,
+      "end": 45.938,
       "text": "mulher presa"
     },
     {
-      "start": 45.871,
-      "end": 46.361,
-      "text": "no nível"
+      "start": 45.938,
+      "end": 46.606,
+      "text": "no Nível"
     },
     {
-      "start": 46.361,
-      "end": 46.851,
-      "text": "menos 3."
+      "start": 46.606,
+      "end": 47.275,
+      "text": "Menos Três?"
     },
     {
-      "start": 47.531,
-      "end": 48.271,
+      "start": 47.275,
+      "end": 47.857,
       "text": "Comenta quem"
     },
     {
-      "start": 48.271,
-      "end": 49.011,
-      "text": "tá mentindo"
+      "start": 47.857,
+      "end": 48.44,
+      "text": "está mentindo"
     },
     {
-      "start": 49.011,
-      "end": 49.751,
-      "text": "e porquê."
+      "start": 48.44,
+      "end": 49.022,
+      "text": "e por"
     },
     {
-      "start": 50.031,
-      "end": 50.544,
-      "text": "No episódio"
+      "start": 49.022,
+      "end": 49.486,
+      "text": "quê."
     },
     {
-      "start": 50.544,
-      "end": 51.058,
-      "text": "3, Tony"
+      "start": 49.486,
+      "end": 50.068,
+      "text": "No Episódio"
     },
     {
-      "start": 51.058,
-      "end": 51.571,
+      "start": 50.068,
+      "end": 50.65,
+      "text": "Três, Tony"
+    },
+    {
+      "start": 50.65,
+      "end": 51.232,
       "text": "vai girar"
     },
     {
-      "start": 51.571,
-      "end": 52.071,
+      "start": 51.232,
+      "end": 52.078,
       "text": "um volante."
     },
     {
-      "start": 52.711,
-      "end": 53.044,
+      "start": 52.078,
+      "end": 52.497,
       "text": "A pergunta"
     },
     {
-      "start": 53.044,
-      "end": 53.378,
+      "start": 52.497,
+      "end": 52.915,
       "text": "é se"
     },
     {
-      "start": 53.378,
-      "end": 53.711,
+      "start": 52.915,
+      "end": 53.334,
       "text": "ele vai"
     },
     {
-      "start": 53.711,
-      "end": 54.191,
+      "start": 53.334,
+      "end": 54.002,
       "text": "abrir a"
     },
     {
-      "start": 54.191,
+      "start": 54.002,
       "end": 54.671,
       "text": "porta certa."
     }

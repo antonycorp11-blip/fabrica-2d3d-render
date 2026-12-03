@@ -219,22 +219,23 @@ export function construirCenarioNivel2Lazaro(scene, root, cenarioId, opts = {}) 
     for (const x of [-3.5, 3.5]) {
       addProp(root, new THREE.BoxGeometry(2.7, 0.12, 0.28), mBrilho('#D9F8FF'), [x, 7.52, -1.8], { cast: false });
     }
-    // Três cápsulas com líquido ciano, bolhas e invólucro de vidro.
-    for (const x of [-4.2, 0, 4.2]) {
-      addProp(root, new THREE.CylinderGeometry(1.02, 1.02, 0.28, 20), mLamb('#344957'), [x, 0.72, -4.65], { outline: true });
-      addProp(root, new THREE.CylinderGeometry(0.78, 0.78, 3.5, 20), mBrilho('#0891B2', 0.5), [x, 2.6, -4.65], { cast: false });
-      addProp(root, new THREE.CylinderGeometry(0.98, 0.98, 3.95, 24),
-        new THREE.MeshPhongMaterial({ color: '#BDF4FF', transparent: true, opacity: 0.28, shininess: 120, depthWrite: false, side: THREE.DoubleSide }),
-        [x, 2.65, -4.65], { cast: false });
-      addProp(root, new THREE.SphereGeometry(0.18, 12, 10), mBrilho('#D9FFFF', 0.75),
-        [x + 0.27, 3.2, -3.98], { cast: false });
+    // Três cápsulas ao fundo contra a parede traseira (piso central z=-1.5..+3.5 100% LIVRE!)
+    for (const x of [-4.4, 0, 4.4]) {
+      addProp(root, new THREE.CylinderGeometry(0.98, 0.98, 0.28, 20), mLamb('#344957'), [x, 0.65, -5.25], { outline: true });
+      addProp(root, new THREE.CylinderGeometry(0.75, 0.75, 3.4, 20), mBrilho('#0891B2', 0.45), [x, 2.55, -5.25], { cast: false });
+      addProp(root, new THREE.CylinderGeometry(0.95, 0.95, 3.85, 24),
+        new THREE.MeshPhongMaterial({ color: '#BDF4FF', transparent: true, opacity: 0.26, shininess: 120, depthWrite: false, side: THREE.DoubleSide }),
+        [x, 2.6, -5.25], { cast: false });
+      addProp(root, new THREE.SphereGeometry(0.16, 12, 10), mBrilho('#D9FFFF', 0.75),
+        [x + 0.25, 3.1, -4.65], { cast: false });
     }
-    addProp(root, new THREE.BoxGeometry(5.7, 0.28, 1.7), mLamb('#9CAEB9'), [0, 1.55, 0.4], { outline: true });
-    for (const x of [-2.55, 2.55]) addProp(root, new THREE.BoxGeometry(0.3, 1.45, 1.4), mLamb('#334155'), [x, 0.75, 0.4]);
-    for (const [x, title, detail] of [[-1.38, 'AMOSTRA 00', 'PEDRINHO'], [1.38, 'ANTÍDOTO: 87%', 'SÍNTESE ATIVA']]) {
-      addProp(root, new THREE.BoxGeometry(2.45, 1.38, 0.16), mLamb('#192D37'), [x, 2.55, -0.08], { outline: true });
+    // Bancada e monitores recuados (z = -3.35) para personagens ficarem no piso livre SEM parecer em cima da mesa!
+    addProp(root, new THREE.BoxGeometry(5.6, 0.24, 1.45), mLamb('#9CAEB9'), [0, 1.32, -3.35], { outline: true });
+    for (const x of [-2.45, 2.45]) addProp(root, new THREE.BoxGeometry(0.28, 1.25, 1.25), mLamb('#334155'), [x, 0.64, -3.35]);
+    for (const [x, title, detail] of [[-1.42, 'AMOSTRA 00', 'PEDRINHO'], [1.42, 'ANTÍDOTO: 87%', 'SÍNTESE ATIVA']]) {
+      addProp(root, new THREE.BoxGeometry(2.45, 1.38, 0.16), mLamb('#192D37'), [x, 2.42, -3.65], { outline: true });
       addProp(root, new THREE.PlaneGeometry(2.28, 1.2), new THREE.MeshBasicMaterial({ map: telaTexture(title, detail) }),
-        [x, 2.55, 0.015], { cast: false });
+        [x, 2.42, -3.55], { cast: false });
     }
     addProp(root, new THREE.BoxGeometry(0.35, 3.8, 1.3), mLamb('#334155'), [-6.7, 2.1, -2.8], { outline: true });
     addProp(root, new THREE.BoxGeometry(1.5, 0.18, 1.3), mLamb('#475569'), [-6.1, 2.1, -2.8]);
@@ -244,8 +245,8 @@ export function construirCenarioNivel2Lazaro(scene, root, cenarioId, opts = {}) 
     addProp(root, new THREE.PlaneGeometry(3.3, 1.65), new THREE.MeshBasicMaterial({ map: quadroTexture() }),
       [5.35, 4.95, -5.86], { cast: false });
     addProp(root, new THREE.CylinderGeometry(0.18, 0.24, 0.42, 10), mBrilho('#FDE68A'),
-      [2.25, 1.91, 1.05], { cast: false });
-    addProp(root, new THREE.BoxGeometry(1.5, 0.9, 1.05), mLamb('#475569'), [-5.3, 0.45, 3.2], { outline: true, fg: true });
+      [2.2, 1.66, -2.85], { cast: false });
+    addProp(root, new THREE.BoxGeometry(1.3, 0.8, 0.9), mLamb('#475569'), [-5.6, 0.4, 3.2], { outline: true, fg: true });
     return true;
   }
 
@@ -269,18 +270,15 @@ export function construirCenarioNivel2Lazaro(scene, root, cenarioId, opts = {}) 
       addProp(root, new THREE.PlaneGeometry(2.47, 1.48), new THREE.MeshBasicMaterial({ map: cftvTexture(name, i) }),
         [x, y, -5.64], { cast: false });
     });
-    addProp(root, new THREE.BoxGeometry(4.8, 0.24, 1.55), mLamb('#475569'), [0, 1.27, 1.5], { outline: true });
-    addProp(root, new THREE.BoxGeometry(4.35, 1.1, 1.2), mLamb('#1E293B'), [0, 0.61, 1.5], { outline: true });
-    addProp(root, new THREE.BoxGeometry(1.65, 0.06, 0.52), mLamb('#9CA3AF'), [-0.7, 1.43, 1.55], { outline: true });
-    addProp(root, new THREE.CylinderGeometry(0.045, 0.045, 0.85, 8), mLamb('#334155'), [1.35, 1.85, 1.35], { rot: [0, 0, -0.36] });
-    addProp(root, new THREE.SphereGeometry(0.12, 10, 8), mLamb('#111827'), [1.49, 2.25, 1.35]);
-    addProp(root, new THREE.CylinderGeometry(0.29, 0.36, 0.42, 14), mBrilho('#EF4444'), [0, 7.35, 0.3], { cast: false });
-    for (const x of [-4.6, 4.6]) {
-      addProp(root, new THREE.BoxGeometry(0.14, 3.4, 0.14), mLamb('#94A3B8'), [x, 1.7, 3.7], { outline: true, fg: true });
-    }
-    for (const y of [0.72, 2.52]) {
-      addProp(root, new THREE.BoxGeometry(9.35, 0.12, 0.14), mLamb('#64748B'),
-        [0, y, 3.7], { outline: true, fg: true });
+    // Console recuado em z = -3.1 (piso central livre!) e ZERO barras horizontais fg cortando cabeças!
+    addProp(root, new THREE.BoxGeometry(4.6, 0.22, 1.35), mLamb('#475569'), [0, 1.18, -3.1], { outline: true });
+    addProp(root, new THREE.BoxGeometry(4.15, 1.05, 1.1), mLamb('#1E293B'), [0, 0.56, -3.1], { outline: true });
+    addProp(root, new THREE.BoxGeometry(1.65, 0.06, 0.52), mLamb('#9CA3AF'), [-0.7, 1.33, -3.05], { outline: true });
+    addProp(root, new THREE.CylinderGeometry(0.045, 0.045, 0.85, 8), mLamb('#334155'), [1.35, 1.74, -3.15], { rot: [0, 0, -0.36] });
+    addProp(root, new THREE.SphereGeometry(0.12, 10, 8), mLamb('#111827'), [1.49, 2.14, -3.15]);
+    addProp(root, new THREE.CylinderGeometry(0.29, 0.36, 0.42, 14), mBrilho('#EF4444'), [0, 7.35, -1.2], { cast: false });
+    for (const x of [-5.8, 5.8]) {
+      addProp(root, new THREE.BoxGeometry(0.42, 6.8, 0.42), mLamb('#475569'), [x, 3.4, 3.5], { outline: true, fg: true });
     }
     // O construtor principal incorpora esta atualização ao update(t) do cenário.
     root.userData.update = (t) => { for (const update of rackUpdates) update(t); };
@@ -290,11 +288,11 @@ export function construirCenarioNivel2Lazaro(scene, root, cenarioId, opts = {}) 
   if (cenarioId === 'nivel2_camara_cura') {
     iluminar(root, '#FBBF24', '#34D399');
     const floorMat = new THREE.MeshLambertMaterial({ map: criarTextura('piso_azulejo', { cor: '#334155', repeatX: 8, repeatY: 8 }) });
-    addProp(root, new THREE.CylinderGeometry(6.55, 6.55, 0.16, 8), floorMat, [0, -0.06, -0.7], { cast: false });
-    paredesEP(root, '#506271', -6.5);
+    addProp(root, new THREE.CylinderGeometry(6.8, 6.8, 0.16, 8), floorMat, [0, -0.06, -0.8], { cast: false });
+    paredesEP(root, '#506271', -6.8);
     // Facetas reforçadas sugerem a câmara circular além do piso octogonal.
     for (const [x, a] of [[-5.9, -0.32], [-3.5, -0.14], [3.5, 0.14], [5.9, 0.32]]) {
-      addProp(root, new THREE.BoxGeometry(0.33, 7.1, 0.58), mLamb('#758699'), [x, 3.55, -6.04], { rot: [0, a, 0], outline: true });
+      addProp(root, new THREE.BoxGeometry(0.33, 7.1, 0.58), mLamb('#758699'), [x, 3.55, -6.3], { rot: [0, a, 0], outline: true });
     }
     const ringTex = canvasTexture(1024, 1024, (ctx, w, h) => {
       const cx = w / 2, cy = h / 2;
@@ -305,38 +303,39 @@ export function construirCenarioNivel2Lazaro(scene, root, cenarioId, opts = {}) 
         ctx.closePath(); ctx.fill();
       }
     });
-    addProp(root, new THREE.PlaneGeometry(8.1, 8.1), new THREE.MeshBasicMaterial({ map: ringTex, transparent: true, depthWrite: false }),
-      [0, 0.035, -0.7], { rot: [-Math.PI / 2, 0, 0], cast: false });
-    addProp(root, new THREE.CylinderGeometry(1.33, 1.5, 0.9, 8), mLamb('#52677A'), [0, 0.47, -0.7], { outline: true });
-    addProp(root, new THREE.CylinderGeometry(1.12, 1.12, 0.18, 20), mBrilho('#34D399'), [0, 0.99, -0.7], { cast: false });
-    addProp(root, new THREE.CylinderGeometry(0.69, 0.69, 2.65, 20),
+    // Pedestal da cura recuado em z = -2.85 para os personagens ficarem no piso livre em frente!
+    addProp(root, new THREE.PlaneGeometry(6.8, 6.8), new THREE.MeshBasicMaterial({ map: ringTex, transparent: true, depthWrite: false }),
+      [0, 0.035, -2.85], { rot: [-Math.PI / 2, 0, 0], cast: false });
+    addProp(root, new THREE.CylinderGeometry(1.25, 1.42, 0.9, 8), mLamb('#52677A'), [0, 0.47, -2.85], { outline: true });
+    addProp(root, new THREE.CylinderGeometry(1.06, 1.06, 0.18, 20), mBrilho('#34D399'), [0, 0.99, -2.85], { cast: false });
+    addProp(root, new THREE.CylinderGeometry(0.68, 0.68, 2.65, 20),
       new THREE.MeshPhongMaterial({ color: '#CFFAFE', transparent: true, opacity: 0.32, shininess: 120, depthWrite: false, side: THREE.DoubleSide }),
-      [0, 2.4, -0.7], { cast: false });
+      [0, 2.4, -2.85], { cast: false });
     for (const y of [1.1, 3.76]) {
-      addProp(root, new THREE.CylinderGeometry(0.79, 0.79, 0.17, 20), mLamb('#64748B'), [0, y, -0.7], { outline: true });
+      addProp(root, new THREE.CylinderGeometry(0.78, 0.78, 0.17, 20), mLamb('#64748B'), [0, y, -2.85], { outline: true });
     }
     // Frasco da cura suspenso no centro do cilindro blindado.
-    addProp(root, new THREE.CylinderGeometry(0.23, 0.23, 0.68, 14), mBrilho('#4ADE80'), [0, 2.15, -0.7], { cast: false });
-    addProp(root, new THREE.CylinderGeometry(0.29, 0.29, 0.14, 12), mLamb('#FDE68A'), [0, 2.57, -0.7]);
-    addProp(root, new THREE.SphereGeometry(0.24, 14, 10), mBrilho('#A7F3D0', 0.65), [0, 2.17, -0.7], { cast: false });
-    const spot = new THREE.SpotLight('#FDE68A', 5, 13, Math.PI / 7, 0.55);
-    spot.position.set(0, 7.1, -0.7); spot.target.position.set(0, 1.5, -0.7);
+    addProp(root, new THREE.CylinderGeometry(0.24, 0.24, 0.7, 14), mBrilho('#4ADE80'), [0, 2.15, -2.85], { cast: false });
+    addProp(root, new THREE.CylinderGeometry(0.3, 0.3, 0.14, 12), mLamb('#FDE68A'), [0, 2.58, -2.85]);
+    addProp(root, new THREE.SphereGeometry(0.25, 14, 10), mBrilho('#A7F3D0', 0.65), [0, 2.17, -2.85], { cast: false });
+    const spot = new THREE.SpotLight('#FDE68A', 5, 14, Math.PI / 7, 0.55);
+    spot.position.set(0, 7.1, -2.85); spot.target.position.set(0, 1.5, -2.85);
     root.add(spot, spot.target);
-    addProp(root, new THREE.ConeGeometry(1.55, 4.9, 20), mBrilho('#FDE68A', 0.1),
-      [0, 4.7, -0.7], { cast: false });
+    addProp(root, new THREE.ConeGeometry(1.5, 4.9, 20), mBrilho('#FDE68A', 0.1),
+      [0, 4.7, -2.85], { cast: false });
     addProp(root, new THREE.PlaneGeometry(6.1, 0.95),
       new THREE.MeshBasicMaterial({ map: placaTexture('PROJETO LÁZARO', 'CÂMARA CENTRAL', '#A7F3D0') }),
-      [0, 6.7, -6.24], { cast: false });
-    // Escotilha selada, fresta vermelha e aviso no piso à direita/frente.
-    addProp(root, new THREE.CylinderGeometry(1.35, 1.35, 0.13, 8), mLamb('#17212B'), [4.55, 0.055, 1.95], { outline: true });
-    addProp(root, new THREE.CylinderGeometry(1.17, 1.17, 0.17, 8), mLamb('#718092'), [4.55, 0.14, 1.95], { outline: true });
-    addProp(root, new THREE.BoxGeometry(1.75, 0.045, 0.11), mBrilho('#EF4444'), [4.55, 0.24, 1.94], { cast: false });
-    addProp(root, new THREE.TorusGeometry(0.37, 0.07, 8, 16), mLamb('#1E293B'),
-      [4.55, 0.28, 1.95], { rot: [-Math.PI / 2, 0, 0], outline: true });
-    addProp(root, new THREE.PlaneGeometry(2.35, 0.58),
+      [0, 6.7, -6.54], { cast: false });
+    // Escotilha selada bem visível à direita no piso (z = -0.35), sem colidir com o centro!
+    addProp(root, new THREE.CylinderGeometry(1.3, 1.3, 0.12, 8), mLamb('#17212B'), [3.4, 0.055, -0.35], { outline: true });
+    addProp(root, new THREE.CylinderGeometry(1.12, 1.12, 0.16, 8), mLamb('#718092'), [3.4, 0.13, -0.35], { outline: true });
+    addProp(root, new THREE.BoxGeometry(1.65, 0.045, 0.11), mBrilho('#EF4444'), [3.4, 0.23, -0.36], { cast: false });
+    addProp(root, new THREE.TorusGeometry(0.35, 0.07, 8, 16), mLamb('#1E293B'),
+      [3.4, 0.27, -0.35], { rot: [-Math.PI / 2, 0, 0], outline: true });
+    addProp(root, new THREE.PlaneGeometry(2.3, 0.56),
       new THREE.MeshBasicMaterial({ map: placaTexture('NÍVEL -3 · NÃO ABRIR', '', '#F87171') }),
-      [4.55, 0.245, 3.05], { rot: [-Math.PI / 2, 0, 0], cast: false });
-    for (const x of [-5.4, 5.4]) {
+      [3.4, 0.235, 0.75], { rot: [-Math.PI / 2, 0, 0], cast: false });
+    for (const x of [-5.6, 5.6]) {
       addProp(root, new THREE.CylinderGeometry(0.37, 0.43, 6.7, 10), mLamb('#475569'),
         [x, 3.35, 3.7], { outline: true, fg: true });
     }

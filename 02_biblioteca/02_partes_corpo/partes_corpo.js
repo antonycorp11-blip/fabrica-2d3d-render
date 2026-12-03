@@ -17,14 +17,15 @@ export const PARTES_CORPO_CATALOGO = {
   cabelos: [
     'curto_classico', 'executivo_penteado', 'afro_cachos', 'franja_lateral',
     'coque_elegante', 'espetado_rebelde', 'grisalho_topete', 'careca_brilho',
-    'chapeu_explorador', 'bone_esportivo',
+    'chapeu_explorador', 'bone_esportivo', 'longo_prateado',
+    'ondulado_longo', 'penteado_para_tras',
   ],
   roupas: [
     'camiseta_lisa', 'terno_gravata', 'camisa_xadrez', 'jaleco_cientista',
     'uniforme_futebol', 'avental_trabalho', 'casaco_historico', 'macacao_agricola',
   ],
   acessorios: ['nenhum', 'oculos_redondos', 'oculos_escuros', 'faixa_testa', 'bigode', 'barba_curta', 'gravata_borboleta'],
-  itens_mao: ['nenhum', 'caneca', 'celular', 'dinheiro', 'lupa', 'microfone', 'pergaminho', 'bola', 'apito', 'chave', 'cartao_vermelho'],
+  itens_mao: ['nenhum', 'caneca', 'celular', 'dinheiro', 'lupa', 'microfone', 'pergaminho', 'bola', 'apito', 'chave', 'cartao_vermelho', 'varinha_magica', 'carta_selo', 'chapeu_seletor'],
 };
 
 /**
@@ -187,6 +188,47 @@ export function desenharTorso2D(ctx, cx, cy, w, h, cfg, opts = {}) {
   if (perfil) ctx.translate(26, 0);
 
   if (estiloRoupa === 'terno_gravata') {
+    if (cfg.tunicaBruxa) {
+      const acabamento = cfg.corAcabamento || '#FACC15';
+      // Túnica aberta, gola escolar, gravata e acabamento da casa.
+      ctx.fillStyle = '#F5F0E7';
+      ctx.beginPath();
+      ctx.moveTo(-35, -h / 2); ctx.lineTo(35, -h / 2);
+      ctx.lineTo(19, h * 0.32); ctx.lineTo(-19, h * 0.32);
+      ctx.closePath(); ctx.fill();
+      ctx.fillStyle = corDetalhe;
+      ctx.beginPath();
+      ctx.moveTo(-10, -h / 2 + 12); ctx.lineTo(10, -h / 2 + 12);
+      ctx.lineTo(13, 30); ctx.lineTo(0, 48); ctx.lineTo(-13, 30);
+      ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = INK; ctx.lineWidth = 5; ctx.stroke();
+      ctx.fillStyle = corRoupa;
+      ctx.strokeStyle = INK; ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.moveTo(-w / 2, -h / 2); ctx.lineTo(-28, -h / 2);
+      ctx.lineTo(-8, h / 2); ctx.lineTo(-w / 2, h / 2);
+      ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(w / 2, -h / 2); ctx.lineTo(28, -h / 2);
+      ctx.lineTo(8, h / 2); ctx.lineTo(w / 2, h / 2);
+      ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.strokeStyle = acabamento; ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.moveTo(-28, -h / 2); ctx.lineTo(-8, h / 2);
+      ctx.moveTo(28, -h / 2); ctx.lineTo(8, h / 2);
+      ctx.stroke();
+      ctx.fillStyle = acabamento;
+      ctx.beginPath(); ctx.arc(w * 0.3, 7, 7, 0, Math.PI * 2); ctx.fill();
+      if (cfg.estampaRoupa === 'estrelas') {
+        ctx.strokeStyle = acabamento; ctx.lineWidth = 3;
+        for (const [sx, sy] of [[-65, -54], [67, -35], [-55, 49], [57, 66]]) {
+          ctx.beginPath();
+          ctx.moveTo(sx, sy - 9); ctx.lineTo(sx, sy + 9);
+          ctx.moveTo(sx - 9, sy); ctx.lineTo(sx + 9, sy);
+          ctx.stroke();
+        }
+      }
+    } else {
     // White shirt V-neck + bold tie (Ref 01 Boss)
     ctx.fillStyle = '#F7F7FA';
     ctx.beginPath();
@@ -213,6 +255,7 @@ export function desenharTorso2D(ctx, cx, cy, w, h, cfg, opts = {}) {
     ctx.beginPath();
     ctx.moveTo(32, -8); ctx.lineTo(58, -14); ctx.lineTo(54, 4); ctx.lineTo(32, 4);
     ctx.closePath(); ctx.fill();
+    }
   } else if (estiloRoupa === 'camisa_xadrez') {
     // Plaid pattern (Ref 01 Tiozinho)
     ctx.strokeStyle = 'rgba(25, 15, 20, 0.38)';
@@ -311,6 +354,7 @@ export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts = {}) {
     corCabelo = '#4A2C1D',
     cabelo = 'curto_classico',
     acessorio = 'nenhum',
+    barba = 'nenhuma',
     corDetalhe = '#D94E4E',
   } = cfg;
   const perfil = exprOpts.perfil || 0;
@@ -319,17 +363,8 @@ export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts = {}) {
   ctx.translate(cx, cy);
   const headPath = () => {
     ctx.beginPath();
-    if (!perfil) {
-      ctx.ellipse(0, 0, raio * 1.04, raio * 0.96, 0, 0, Math.PI * 2);
-    } else {
-      ctx.moveTo(0, -raio * 0.96);
-      ctx.bezierCurveTo(-raio * 0.78, -raio * 1.02, -raio * 1.04, -raio * 0.55, -raio * 1.04, 0);
-      ctx.bezierCurveTo(-raio * 1.02, raio * 0.6, -raio * 0.55, raio * 0.98, 0, raio * 0.96);
-      ctx.bezierCurveTo(raio * 0.72, raio * 0.96, raio * 1.02, raio * 0.55, raio * 1.02, raio * 0.19);
-      ctx.bezierCurveTo(raio * 1.22, raio * 0.18, raio * 1.27, raio * 0.10, raio * 1.08, raio * 0.04);
-      ctx.bezierCurveTo(raio * 1.06, -raio * 0.55, raio * 0.7, -raio * 0.98, 0, -raio * 0.96);
-      ctx.closePath();
-    }
+    // Clean round/oval 2D head silhouette in BOTH frontal and 3/4 profile views (ZERO pointy nose beak!)
+    ctx.ellipse(0, 0, raio * (perfil ? 1.01 : 1.04), raio * 0.96, 0, 0, Math.PI * 2);
   };
 
   // Back hair layer for curly afro or bun
@@ -347,6 +382,18 @@ export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts = {}) {
   } else if (cabelo === 'coque_elegante') {
     ctx.fillStyle = corCabelo; ctx.strokeStyle = INK; ctx.lineWidth = 8;
     ctx.beginPath(); ctx.arc(0, -raio - 26, 48, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  } else if (cabelo === 'longo_prateado' || cabelo === 'ondulado_longo') {
+    ctx.fillStyle = shadeColor(corCabelo, -25);
+    ctx.strokeStyle = INK; ctx.lineWidth = 8;
+    ctx.beginPath();
+    ctx.moveTo(-raio * 0.8, -raio * 0.72);
+    ctx.quadraticCurveTo(-raio * 1.3, -raio * 0.1, -raio * 1.04, raio * 0.7);
+    ctx.quadraticCurveTo(-raio * 1.15, raio * 1.02, -raio * 0.75, raio * 1.22);
+    ctx.quadraticCurveTo(-raio * 0.45, raio * 0.98, 0, raio * 0.99);
+    ctx.quadraticCurveTo(raio * 0.45, raio * 0.98, raio * 0.75, raio * 1.22);
+    ctx.quadraticCurveTo(raio * 1.15, raio * 1.02, raio * 1.04, raio * 0.7);
+    ctx.quadraticCurveTo(raio * 1.3, -raio * 0.1, raio * 0.8, -raio * 0.72);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
   }
 
   // Main head sphere with rich 3-tone directional 2D cel shading
@@ -429,6 +476,27 @@ export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts = {}) {
     ctx.closePath();
     ctx.fill();
     ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.stroke();
+  } else if (cabelo === 'longo_prateado' || cabelo === 'ondulado_longo') {
+    ctx.fillStyle = corCabelo;
+    ctx.beginPath();
+    ctx.moveTo(-raio * 1.1, -raio * 0.15);
+    ctx.quadraticCurveTo(-raio * 0.86, -raio * 0.78, -raio * 0.2, -raio * 0.66);
+    ctx.quadraticCurveTo(raio * 0.18, -raio * 0.94, raio * 0.54, -raio * 0.61);
+    ctx.quadraticCurveTo(raio * 0.84, -raio * 0.55, raio * 1.1, -raio * 0.18);
+    ctx.lineTo(raio * 1.1, -raio * 1.2);
+    ctx.lineTo(-raio * 1.1, -raio * 1.2);
+    ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.stroke();
+  } else if (cabelo === 'penteado_para_tras') {
+    ctx.fillStyle = corCabelo;
+    ctx.beginPath();
+    ctx.moveTo(-raio * 1.1, -raio * 0.28);
+    ctx.bezierCurveTo(-raio * 0.9, -raio * 0.77, -raio * 0.34, -raio * 0.9, raio * 0.18, -raio * 0.77);
+    ctx.quadraticCurveTo(raio * 0.8, -raio * 0.66, raio * 1.1, -raio * 0.26);
+    ctx.lineTo(raio * 1.1, -raio * 1.2);
+    ctx.lineTo(-raio * 1.1, -raio * 1.2);
+    ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.stroke();
   } else if (cabelo === 'careca_brilho') {
     // Cute specular shine on bald forehead
     ctx.fillStyle = 'rgba(255,255,255,0.45)';
@@ -454,15 +522,6 @@ export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts = {}) {
   ctx.stroke();
 
   // Hats on top of head
-  if (perfil) {
-    ctx.strokeStyle = 'rgba(31,24,41,0.75)';
-    ctx.lineWidth = 4;
-    ctx.lineCap = 'round';
-    ctx.beginPath();
-    ctx.moveTo(raio * 0.88, raio * 0.08);
-    ctx.quadraticCurveTo(raio * 1.03, raio * 0.15, raio * 1.11, raio * 0.11);
-    ctx.stroke();
-  }
   if (cabelo === 'chapeu_explorador') {
     ctx.fillStyle = '#D8BA7E'; ctx.strokeStyle = INK; ctx.lineWidth = 8;
     // Crown
@@ -532,6 +591,24 @@ export function desenharCabeca2D(ctx, cx, cy, raio, cfg, exprOpts = {}) {
     ctx.quadraticCurveTo(18, 60, 44, 52);
     ctx.quadraticCurveTo(28, 34, 0, 44);
     ctx.fill(); ctx.stroke();
+  }
+  if (barba === 'longa') {
+    ctx.fillStyle = shadeColor(corCabelo, -8);
+    ctx.strokeStyle = INK; ctx.lineWidth = 6;
+    ctx.beginPath();
+    ctx.moveTo(-raio * 0.72, 48);
+    ctx.quadraticCurveTo(-raio * 0.85, raio * 0.65, -raio * 0.48, raio * 0.83);
+    ctx.quadraticCurveTo(-raio * 0.34, raio * 1.13, 0, raio * 1.34);
+    ctx.quadraticCurveTo(raio * 0.34, raio * 1.13, raio * 0.48, raio * 0.83);
+    ctx.quadraticCurveTo(raio * 0.85, raio * 0.65, raio * 0.72, 48);
+    ctx.quadraticCurveTo(raio * 0.31, 72, 0, 59);
+    ctx.quadraticCurveTo(-raio * 0.31, 72, -raio * 0.72, 48);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.strokeStyle = shadeColor(corCabelo, 22); ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.moveTo(-raio * 0.32, 90); ctx.quadraticCurveTo(-raio * 0.22, raio * 0.96, -8, raio * 1.13);
+    ctx.moveTo(raio * 0.32, 90); ctx.quadraticCurveTo(raio * 0.22, raio * 0.96, 8, raio * 1.13);
+    ctx.stroke();
   }
   if (perfil) ctx.restore();
 
@@ -637,6 +714,66 @@ export function desenharItemMao2D(ctx, x, y, item = 'nenhum') {
     ctx.beginPath(); ctx.arc(0, -24, 18, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
     ctx.fillRect(-5, -6, 10, 44); ctx.strokeRect(-5, -6, 10, 44);
     ctx.fillRect(5, 14, 14, 7); ctx.fillRect(5, 26, 12, 7);
+  } else if (item === 'varinha_magica') {
+    ctx.rotate(0.3);
+    ctx.fillStyle = '#4A2C1D';
+    ctx.beginPath();
+    ctx.moveTo(-8, 39); ctx.lineTo(-4, -46);
+    ctx.lineTo(4, -46); ctx.lineTo(8, 39);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.strokeStyle = '#9A6B3F'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(-2, 27); ctx.lineTo(-1, -35); ctx.stroke();
+    ctx.fillStyle = 'rgba(34,211,238,0.24)';
+    ctx.beginPath(); ctx.arc(0, -57, 24, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#FACC15';
+    ctx.beginPath();
+    ctx.moveTo(0, -77); ctx.lineTo(5, -63); ctx.lineTo(19, -57);
+    ctx.lineTo(5, -52); ctx.lineTo(0, -37); ctx.lineTo(-5, -52);
+    ctx.lineTo(-19, -57); ctx.lineTo(-5, -63);
+    ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = '#22D3EE'; ctx.lineWidth = 3; ctx.stroke();
+    ctx.fillStyle = '#FFFFFF';
+    ctx.beginPath(); ctx.arc(0, -57, 4, 0, Math.PI * 2); ctx.fill();
+  } else if (item === 'carta_selo') {
+    ctx.fillStyle = '#FEF3C7';
+    ctx.beginPath(); ctx.roundRect(-38, -27, 76, 54, 5); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#F8E7AA';
+    ctx.beginPath();
+    ctx.moveTo(-35, -24); ctx.lineTo(0, 5); ctx.lineTo(35, -24);
+    ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = INK; ctx.lineWidth = 4; ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(-35, 24); ctx.lineTo(-12, 4);
+    ctx.moveTo(35, 24); ctx.lineTo(12, 4);
+    ctx.stroke();
+    ctx.fillStyle = '#DC2626';
+    ctx.beginPath(); ctx.arc(0, 5, 12, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.stroke();
+    ctx.fillStyle = '#FCA5A5';
+    ctx.beginPath(); ctx.arc(-3, 1, 3, 0, Math.PI * 2); ctx.fill();
+  } else if (item === 'chapeu_seletor') {
+    ctx.fillStyle = '#6B442C';
+    ctx.beginPath();
+    ctx.moveTo(-26, 15);
+    ctx.quadraticCurveTo(-26, -3, -15, -29);
+    ctx.quadraticCurveTo(-8, -48, 4, -69);
+    ctx.quadraticCurveTo(6, -43, 18, -39);
+    ctx.quadraticCurveTo(27, -26, 25, 15);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#8B5E3C';
+    ctx.beginPath();
+    ctx.moveTo(-23, 4); ctx.quadraticCurveTo(-3, -8, 22, 1);
+    ctx.lineTo(25, 15); ctx.lineTo(-26, 15); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = INK; ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.moveTo(-13, -30); ctx.quadraticCurveTo(3, -22, 13, -35);
+    ctx.moveTo(-16, 3); ctx.quadraticCurveTo(-1, -5, 16, 2);
+    ctx.stroke();
+    ctx.fillStyle = '#5A3826';
+    ctx.beginPath(); ctx.ellipse(0, 18, 42, 11, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.stroke();
+    ctx.fillStyle = '#9B6A45';
+    ctx.beginPath(); ctx.ellipse(0, 15, 27, 5, 0, 0, Math.PI * 2); ctx.fill();
   }
 
   ctx.restore();
