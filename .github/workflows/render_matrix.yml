@@ -59,8 +59,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Install dependencies + Playwright Chromium
+      - name: Install dependencies + Playwright Chromium + FFmpeg
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           npm install --no-audit --no-fund
           npx playwright install chromium --with-deps
       - name: Render chunk ${{ matrix.idx }} (frames ${{ matrix.start }}..${{ matrix.end }})
@@ -88,6 +89,7 @@ jobs:
           merge-multiple: true
       - name: Concat chunks + Mux audio
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           ls -lh downloaded_chunks/
           for f in $(ls downloaded_chunks/chunk_*.mp4 | sort); do
             echo "file '$PWD/$f'" >> concat_list.txt
